@@ -28,6 +28,9 @@ add_action(
 		$dir = get_template_directory();
 		wp_enqueue_style( 'mawja', get_stylesheet_uri(), array(), (string) filemtime( $dir . '/style.css' ) );
 		wp_enqueue_script( 'mawja', get_template_directory_uri() . '/assets/site.js', array(), (string) filemtime( $dir . '/assets/site.js' ), array( 'strategy' => 'defer' ) );
+		if ( MAWJA_GTM && ! is_user_logged_in() ) {
+			wp_enqueue_script( 'mawja-tag', get_template_directory_uri() . '/assets/tag.js', array(), (string) filemtime( $dir . '/assets/tag.js' ), array( 'strategy' => 'defer' ) );
+		}
 		if ( 'verify' === mawja_slug() ) {
 			wp_enqueue_script( 'mawja-verify', get_template_directory_uri() . '/assets/verify.js', array(), (string) filemtime( $dir . '/assets/verify.js' ), array( 'strategy' => 'defer' ) );
 		}
@@ -49,6 +52,15 @@ add_action(
 		);
 	},
 	5
+);
+
+add_filter(
+	'script_loader_tag',
+	function ( $tag, $handle ) {
+		return 'mawja-tag' === $handle ? str_replace( '<script ', '<script data-id="' . esc_attr( MAWJA_GTM ) . '" ', $tag ) : $tag;
+	},
+	10,
+	2
 );
 
 add_filter(

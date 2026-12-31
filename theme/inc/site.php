@@ -15,6 +15,8 @@ const MAWJA_PAY = array(
 );
 /** أكواد إثبات الملكية لمحركات البحث: 'google-site-verification' => 'xxxx' */
 const MAWJA_VERIFY = array();
+/** حاوية Google Tag Manager، وفيها أناليتكس G-BR6CYEY005. الفارغة تعني بلا قياس. */
+const MAWJA_GTM = 'GTM-KMLXHLZQ';
 
 /** صفحات الميزات بترتيب القائمة: المسار => (الأيقونة، العربي، الإنجليزي، الوصف العربي، الوصف الإنجليزي). */
 function mawja_all_features() {
