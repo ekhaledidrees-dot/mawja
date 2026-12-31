@@ -170,6 +170,7 @@ private fun App(state: AppState, model: AppViewModel, router: RouterModel, wifiC
         override fun component2(): (Tab) -> Unit = { value = it }
     } }
     var tour by rememberSaveable { mutableStateOf(!state.toured) }
+    var ownerPage by rememberSaveable { mutableStateOf<OwnerPage?>(null) }
     var settings by rememberSaveable { mutableStateOf(false) }
     var setup by rememberSaveable { mutableStateOf(false) }
     /** صفحة الراوتر الأصلية مفتوحة فوق لوحته. */
@@ -363,9 +364,11 @@ private fun App(state: AppState, model: AppViewModel, router: RouterModel, wifiC
                 model.improve(router)
             }
         }
+    } else if (settings && ownerPage != null) {
+        OwnerPages(ownerPage!!) { ownerPage = it }
     } else if (settings) {
         BackHandler { settings = false }
-        SettingsScreen(state.theme, power, model::setTheme, onControl = { setup = true }, onStop = model::stopControl, onBack = { settings = false }, onTour = { tour = true },
+        SettingsScreen(state.theme, power, model::setTheme, onControl = { setup = true }, onStop = model::stopControl, onBack = { settings = false }, onOwner = { ownerPage = it },
             onUpdate = {
                 scope.launch {
                     val text = Updates.read()

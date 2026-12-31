@@ -572,7 +572,6 @@
     <plurals name="hold_back"><item quantity="one">Back on %1$s %2$s minute ago</item><item quantity="other">Back on %1$s %2$s minutes ago</item></plurals>
     <plurals name="hold_retry"><item quantity="one">Weak %1$s here, trying again in %2$s minute</item><item quantity="other">Weak %1$s here, trying again in %2$s minutes</item></plurals>
     <plurals name="hold_retry5"><item quantity="one">No %1$s without 4G here, trying again in %2$s minute</item><item quantity="other">No %1$s without 4G here, trying again in %2$s minutes</item></plurals>
-    <string name="tour">App tour</string>
     <string name="tour_next">Next</string>
     <string name="tour_skip">Skip</string>
     <string name="tour_start">Check my internet</string>
@@ -761,4 +760,107 @@
     <string name="language">Language</string>
     <string name="language_phone">Phone language</string>
     <string name="not_now">Not now</string>
+    <string name="cards">Mawja cards</string>
+    <string name="cards_close">Close</string>
+    <string name="cards_done">Done</string>
+    <string name="about">About me</string>
+    <string name="support">Support Mawja</string>
+    <string name="support_page">Support page</string>
+    <string name="privacy">Privacy</string>
+    <string name="owner_name">Eng. Khaled Idrees</string>
+    <string name="owner_role">AI and SEO expert</string>
+    <string name="owner_bio">More than 7 years in digital marketing, over 90 websites, and consulting for companies. I work on turning paid, ad-filled apps into free apps, because a good tool should be simple, clean and open to everyone.</string>
+    <string name="mother_title">My zakat, and for my mother</string>
+    <string name="mother_text">This app, and every free app I make, is the zakat of my knowledge and is for the soul of my mother, Jahida Al-Sawadi, may God have mercy on her.</string>
+    <string name="mother_dua">O God, forgive her, have mercy on her, and make her grave a garden of Paradise.</string>
+    <string name="mother_ask">If you cannot donate, a prayer for her is enough. If the app helped you, share it.</string>
+    <string name="mother_short">If you cannot donate, a prayer for my mother is enough: O God, forgive her and have mercy on her.</string>
+    <string name="my_site">My website</string>
+    <string name="linkedin">LinkedIn</string>
+    <string name="facebook">Facebook</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="support_free">Mawja is completely free and will never charge you</string>
+    <string name="support_why">Support is optional. It funds AI tools, Mawja development and other free apps.</string>
+    <string name="inside_syria">Inside Syria · Sham Cash</string>
+    <string name="outside_syria">Outside Syria · PayPal</string>
+    <string name="sham_code">Sham Cash code</string>
+    <string name="donate_note">Write in the message field: %1$s</string>
+    <string name="donate_message">Support for Mawja app</string>
+    <string name="paypal_friend">A friend receives it for me</string>
+    <string name="open_paypal">Open PayPal</string>
+    <string name="send_receipt">Send the receipt on WhatsApp</string>
+    <string name="receipt_message">Hello, this is the receipt: %1$s (%2$d$)</string>
+    <string name="privacy_none">Mawja does not collect your data</string>
+    <string name="privacy_local_title">What stays on your phone</string>
+    <string name="privacy_local">Usage, measurements, the outage log, names of people at home, and the router password if you save it. No account, no sign-in.</string>
+    <string name="privacy_out_title">Connections the app needs</string>
+    <string name="privacy_out">Speed test servers when you measure, public addresses when you check the connection, a family DNS service when you turn on site blocking, and github.com once a week for new versions. These services see your IP address, like any site you open.</string>
+    <string name="privacy_ask_title">Why the permissions?</string>
+    <string name="privacy_ask">Phone to read your SIMs, location because Android requires it to read nearby Wi-Fi, and usage access to count data per app. All are optional.</string>
+    <string name="privacy_send">Reports are never sent by themselves: you choose who gets them and see what is inside first.</string>
+    <string-array name="cards_titles">
+        <item>Welcome to Mawja</item>
+        <item>Eng. Khaled Idrees</item>
+        <item>From paid to free</item>
+        <item>My zakat, and for my mother</item>
+        <item>Support Mawja</item>
+        <item>Nothing to give?</item>
+        <item>Lock to 4G or 5G</item>
+        <item>Fast data, calls still arrive</item>
+        <item>Your choice stays</item>
+        <item>Two SIMs, one tap</item>
+        <item>Test each SIM\'s speed</item>
+        <item>Which mode is fastest here?</item>
+        <item>Where is the problem?</item>
+        <item>Improve in one tap</item>
+        <item>Outage log</item>
+        <item>Wi-Fi check</item>
+        <item>Which room is weak?</item>
+        <item>Share Wi-Fi with a code</item>
+        <item>Open your router</item>
+        <item>Tune the router</item>
+        <item>Change the passwords</item>
+        <item>Who is on your network?</item>
+        <item>A share for each person</item>
+        <item>Link phones at home</item>
+        <item>Which app eats your data?</item>
+        <item>Internet for what matters</item>
+        <item>Protect your home</item>
+        <item>Block apps and lock it</item>
+        <item>Direct control, set up once</item>
+        <item>Your data stays with you</item>
+    </string-array>
+    <string-array name="cards_texts">
+        <item>Your phone, Wi-Fi and router in one place. No ads, no account.</item>
+        <item>AI and SEO expert, and the maker of Mawja and Dalw.</item>
+        <item>More than 7 years in digital marketing and over 90 websites.\n\nI work on turning paid, ad-filled apps into free, clean ones.</item>
+        <item>This app, and every free app I make, is the zakat of my knowledge and is for the soul of my mother, Jahida Al-Sawadi, may God have mercy on her.\n\nO God, forgive her, have mercy on her, and make her grave a garden of Paradise.</item>
+        <item>Mawja is free. If it helped you, support it with $5 or whatever you can, through Sham Cash inside Syria or PayPal elsewhere.</item>
+        <item>That is perfectly fine. A prayer for my mother is enough, and if the app helped you, share it.</item>
+        <item>Pick “4G only” or “5G only” for each SIM with one tap.</item>
+        <item>“4G + calls” drops to 3G for a call, then goes back to 4G by itself.</item>
+        <item>If the phone changes the network type by itself, Mawja puts your choice back.</item>
+        <item>Switch the SIM used for internet from the home screen.</item>
+        <item>Every SIM gets its own test, even while Wi-Fi is on. You see the data cost first.</item>
+        <item>Tries 4G, 5G and 3G where you are, names the fastest, then puts your phone back.</item>
+        <item>A quick check tells you: the phone, the router, your provider or a VPN.</item>
+        <item>Renews the connection, fixes what it can, then shows before and after.</item>
+        <item>When the internet dropped and for how long, in a report for your provider.</item>
+        <item>Checks 46 things that affect speed and stability. Problems first, each with its fix.</item>
+        <item>Walk around and measure each room, so you know where the router should go.</item>
+        <item>Guests scan it and connect, with no password to type.</item>
+        <item>Right from the app, with the router page password. It is often on its label.</item>
+        <item>Reads the settings, suggests better ones, and lets you undo. What it can do depends on the model.</item>
+        <item>The Wi-Fi password, and the factory password of the router page.</item>
+        <item>See each connected device and its type, and block strangers on supported routers.</item>
+        <item>A gigabyte limit for each person, and a bedtime when the internet stops.</item>
+        <item>If the router cannot count usage, each Android phone counts its own, with its owner\'s consent.</item>
+        <item>Usage per app, today and this month, on mobile data and Wi-Fi.</item>
+        <item>Choose which apps may use the internet and pause the rest. Set a daily data limit too.</item>
+        <item>Block adult sites on the phone, and on the router if it allows.</item>
+        <item>Choose the blocked apps, and set a PIN that is needed to unblock them.</item>
+        <item>Changing the network type and blocking apps need a one-time setup inside Mawja, on Android 11 or later. No root, no other app.</item>
+        <item>No account and no server collecting your data. The code is public for anyone to check.</item>
+    </string-array>
 </resources>

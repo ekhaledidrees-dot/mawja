@@ -27,7 +27,7 @@ import androidx.compose.ui.unit.dp
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun SettingsScreen(theme: ThemeMode, power: PowerState, onTheme: (ThemeMode) -> Unit, onControl: () -> Unit, onStop: () -> Unit, onBack: () -> Unit, onTour: () -> Unit = {}, onUpdate: () -> Unit = {}, onSite: () -> Unit = {}, language: Language = Language.System, onLanguage: (Language) -> Unit = {}, snackbar: @Composable () -> Unit = {}) {
+fun SettingsScreen(theme: ThemeMode, power: PowerState, onTheme: (ThemeMode) -> Unit, onControl: () -> Unit, onStop: () -> Unit, onBack: () -> Unit, onOwner: (OwnerPage) -> Unit = {}, onUpdate: () -> Unit = {}, onSite: () -> Unit = {}, language: Language = Language.System, onLanguage: (Language) -> Unit = {}, snackbar: @Composable () -> Unit = {}) {
     Scaffold(
         snackbarHost = snackbar,
         topBar = {
@@ -84,7 +84,9 @@ fun SettingsScreen(theme: ThemeMode, power: PowerState, onTheme: (ThemeMode) -> 
                     Text(stringResource(R.string.control_stop), color = MaterialTheme.colorScheme.error)
                 }
             }
-            ListItem(modifier = Modifier.clickable(role = Role.Button, onClick = onTour)) { Text(stringResource(R.string.tour)) }
+            listOf(OwnerPage.Cards to R.string.cards, OwnerPage.About to R.string.about, OwnerPage.Support to R.string.support, OwnerPage.Privacy to R.string.privacy).forEach { (page, name) ->
+                ListItem(modifier = Modifier.clickable(role = Role.Button, onClick = { onOwner(page) })) { Text(stringResource(name)) }
+            }
             ListItem(modifier = Modifier.clickable(role = Role.Button, onClick = onUpdate), trailingContent = { Text(ltr(BuildConfig.VERSION_NAME)) }) {
                 Text(stringResource(R.string.update_check))
             }

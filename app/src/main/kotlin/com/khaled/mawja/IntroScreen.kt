@@ -91,7 +91,7 @@ private fun CardPage(card: Card) = BoxWithConstraints(Modifier.fillMaxSize()) {
 }
 
 @Composable
-private fun Badge(@DrawableRes icon: Int) {
+fun Badge(@DrawableRes icon: Int) {
     val scheme = MaterialTheme.colorScheme
     Box(Modifier.size(136.dp).background(scheme.surfaceContainer, CircleShape), Alignment.Center) {
         Icon(painterResource(icon), null, Modifier.size(72.dp), tint = scheme.primary)

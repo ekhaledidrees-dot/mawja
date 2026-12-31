@@ -149,4 +149,49 @@ class SpeedShotTest {
         assertEquals(null, Updates.parse("""{"code":9,"name":"1.7.0"}""", 9))
         assertEquals(null, Updates.parse("<html>", 9))
     }
+
+    private fun full(name: String, dark: Boolean = false, content: @Composable () -> Unit) {
+        rule.setContent { AppTheme(dark) { Surface { content() } } }
+        save(name)
+    }
+
+    @Test fun thirtyCards() {
+        var support = 0
+        full("o-card-1") { CardsScreen(4, { support++ }) {} }
+        rule.onNodeWithText("صفحة الدعم").performScrollTo().performSemanticsAction(androidx.compose.ui.semantics.SemanticsActions.OnClick)
+        assertEquals(1, support)
+        rule.onNodeWithText("5 / 30", substring = true).assertExists()
+    }
+    @Test fun ownerCard() = full("o-card-2") { CardsScreen(1, {}) {} }
+    @Test @Config(fontScale = 1.6f) fun motherCard() = full("o-card-4", dark = true) { CardsScreen(3, {}) {} }
+    @Test fun everyCardOpens() {
+        var done = false
+        full("o-card-30") { CardsScreen(29, {}) { done = true } }
+        rule.onNodeWithText("تم").performSemanticsAction(androidx.compose.ui.semantics.SemanticsActions.OnClick)
+        assertEquals(true, done)
+    }
+    @Test @Config(qualifiers = "ar-w360dp-h1300dp-xhdpi") fun about() = full("o-about") { OwnerPages(OwnerPage.About) {} }
+    @Test @Config(qualifiers = "ar-w360dp-h1500dp-xhdpi") fun support() = full("o-support") { OwnerPages(OwnerPage.Support) {} }
+    @Test @Config(qualifiers = "ar-w360dp-h1000dp-xhdpi") fun privacy() = full("o-privacy") { OwnerPages(OwnerPage.Privacy) {} }
+    @Test @Config(qualifiers = "en-w360dp-h1500dp-xhdpi") fun enSupport() = full("en-support") { OwnerPages(OwnerPage.Support) {} }
+
+    @Test @Config(qualifiers = "en-w360dp-h780dp-xhdpi") fun enOutage() = page("en-outage", "More") {
+        CheckMore(CheckActions(), logging = true, outages = listOf(Outage(1_766_660_000_000, 1_766_660_600_000, wifi = true, open = true), Outage(1_766_560_000_000, 1_766_567_900_000, wifi = true), Outage(1_766_460_000_000, 1_766_460_020_000, wifi = false)))
+    }
+    @Test @Config(qualifiers = "en-w360dp-h780dp-xhdpi") fun enOnly() = page("en-only", "Selected apps only") {
+        OnlyScreen(Only(allowed = setOf("b")), PickState(listOf(AppChoice("a", "TikTok", false), AppChoice("b", "WhatsApp", false), AppChoice("c", "Facebook", false))), { _, _ -> }, {})
+    }
+    @Test @Config(qualifiers = "en-w360dp-h780dp-xhdpi") fun enSetup() = full("en-setup1") { Column { SetupContent(PowerState.NeedsDeveloper, false, SetupLabels("Build number", "Wireless debugging", "Pair device with pairing code", samsung = true), SetupActions()) } }
+    @Test @Config(qualifiers = "en-w360dp-h780dp-xhdpi") fun enSetupCode() = full("en-setup3") { Column { SetupContent(PowerState.NeedsCode, false, SetupLabels("Build number", "Wireless debugging", "Pair device with pairing code", samsung = true), SetupActions()) } }
+    @Test @Config(qualifiers = "en-w360dp-h780dp-xhdpi") fun enHold() = tab("en-hold", Tab.Network) {
+        NetworkScreen(net("Syriatel").copy(sims = sims("Syriatel").mapIndexed { i, sim -> if (i == 0) sim.copy(mode = NetMode.Keep4) else sim }, onWifi = false, wifiOn = false, onCell = true), NetworkActions())
+    }
+    @Test @Config(qualifiers = "en-w360dp-h780dp-xhdpi") fun enImproved() = tab("en-improved", Tab.Network) {
+        val before = CheckResult(true, true, quality = Quality.Good, routerMs = 4, internetMs = 180, lossPercent = 30, dnsMs = null)
+        val after = before.copy(internetMs = 74, lossPercent = 0, dnsMs = 38, mbps = 7.4)
+        QuickCheck(CheckState(result = after, improvement = Improvement(before, after, listOf(Step(R.string.step_reconnected), Step(R.string.step_dns)))), onWifi = true, CheckActions())
+    }
+    @Test @Config(qualifiers = "en-w360dp-h780dp-xhdpi") fun enCheck() = tab("en-check", Tab.Network) {
+        QuickCheck(CheckState(result = CheckResult(true, true, quality = Quality.Good, routerMs = 3, internetMs = null, lossPercent = 100)), true, CheckActions())
+    }
 }

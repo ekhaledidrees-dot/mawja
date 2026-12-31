@@ -12,13 +12,13 @@ import java.util.concurrent.Executors
 import java.util.concurrent.atomic.AtomicLong
 
 class SpeedTestTest {
-    private fun <T> server(status: Int, bytesPerSecond: Int, block: (String, AtomicLong) -> T): T {
+    private fun <T> server(status: Int, bytesPerSecond: Int, bursts: Boolean = false, block: (String, AtomicLong) -> T): T {
         val served = AtomicLong()
         val http = HttpServer.create(InetSocketAddress("127.0.0.1", 0), 0)
         http.executor = Executors.newCachedThreadPool()
         val line = Any() // خط واحد يتقاسمه كل الاتصالات، كالخط الحقيقي.
         fun pass(bytes: Int) {
-            synchronized(line) { Thread.sleep(bytes * 1_000L / bytesPerSecond, ((bytes * 1_000_000_000L / bytesPerSecond) % 1_000_000).toInt()) }
+            synchronized(line) { while (bursts && System.currentTimeMillis() % 1_000 > 250) Thread.sleep(5); Thread.sleep(bytes * 1_000L / bytesPerSecond, ((bytes * 1_000_000_000L / bytesPerSecond) % 1_000_000).toInt()) }
             served.addAndGet(bytes.toLong())
         }
         http.createContext("/__down") { call ->
@@ -77,5 +77,11 @@ class SpeedTestTest {
             val speed = runBlocking { SpeedTest(4_000_000, listOf(Server.cloudflare(closed), Server.cloudflare(open)), duration = 3_000).measure {} }
             assertTrue("${speed?.down}", speed!!.down!! > 5)
         }
+    }
+
+    /** بيانات الهاتف بعد تبديل الوضع تصل دفعات. الوسيط وحده كان يقول 0.0 والتنزيل ماشٍ. */
+    @Test fun aLineThatComesInBurstsIsNotZero() = server(200, 4_000_000, bursts = true) { url, _ ->
+        val speed = runBlocking { SpeedTest(40_000_000, listOf(Server.cloudflare(url)), duration = 6_000).measure {} }
+        assertTrue("${speed?.down}", speed!!.down!! in 4.0..16.0)
     }
 }

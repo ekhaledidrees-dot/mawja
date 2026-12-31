@@ -583,7 +583,6 @@
     <plurals name="hold_back"><item quantity="zero">عاد إلى %1$s قبل %2$s دقيقة</item><item quantity="one">عاد إلى %1$s قبل دقيقة</item><item quantity="two">عاد إلى %1$s قبل دقيقتين</item><item quantity="few">عاد إلى %1$s قبل %2$s دقائق</item><item quantity="many">عاد إلى %1$s قبل %2$s دقيقة</item><item quantity="other">عاد إلى %1$s قبل %2$s دقيقة</item></plurals>
     <plurals name="hold_retry"><item quantity="zero">إشارة %1$s ضعيفة هنا، نعيد المحاولة بعد %2$s دقيقة</item><item quantity="one">إشارة %1$s ضعيفة هنا، نعيد المحاولة بعد دقيقة</item><item quantity="two">إشارة %1$s ضعيفة هنا، نعيد المحاولة بعد دقيقتين</item><item quantity="few">إشارة %1$s ضعيفة هنا، نعيد المحاولة بعد %2$s دقائق</item><item quantity="many">إشارة %1$s ضعيفة هنا، نعيد المحاولة بعد %2$s دقيقة</item><item quantity="other">إشارة %1$s ضعيفة هنا، نعيد المحاولة بعد %2$s دقيقة</item></plurals>
     <plurals name="hold_retry5"><item quantity="zero">لا %1$s بلا 4G هنا، نعيد المحاولة بعد %2$s دقيقة</item><item quantity="one">لا %1$s بلا 4G هنا، نعيد المحاولة بعد دقيقة</item><item quantity="two">لا %1$s بلا 4G هنا، نعيد المحاولة بعد دقيقتين</item><item quantity="few">لا %1$s بلا 4G هنا، نعيد المحاولة بعد %2$s دقائق</item><item quantity="many">لا %1$s بلا 4G هنا، نعيد المحاولة بعد %2$s دقيقة</item><item quantity="other">لا %1$s بلا 4G هنا، نعيد المحاولة بعد %2$s دقيقة</item></plurals>
-    <string name="tour">جولة في التطبيق</string>
     <string name="tour_next">التالي</string>
     <string name="tour_skip">تخطي</string>
     <string name="tour_start">ابدأ بفحص النت</string>
@@ -772,4 +771,107 @@
     <string name="language">اللغة</string>
     <string name="language_phone">لغة الهاتف</string>
     <string name="not_now">ليس الآن</string>
+    <string name="cards">بطاقات موجة</string>
+    <string name="cards_close">إغلاق</string>
+    <string name="cards_done">تم</string>
+    <string name="about">من أنا</string>
+    <string name="support">ادعم موجة</string>
+    <string name="support_page">صفحة الدعم</string>
+    <string name="privacy">الخصوصية</string>
+    <string name="owner_name">م. خالد ادريس</string>
+    <string name="owner_role">خبير ذكاء اصطناعي (AI) وتحسين محركات البحث (SEO)</string>
+    <string name="owner_bio">أكثر من 7 سنوات في التسويق الرقمي، وعملت على أكثر من 90 موقعًا، وأقدّم الاستشارات للشركات. أعمل على تحويل التطبيقات المدفوعة المليئة بالإعلانات إلى تطبيقات مجانية، لأن الأداة الجيدة يجب أن تكون بسيطة ونظيفة ومتاحة للجميع.</string>
+    <string name="mother_title">زكاة علمي وعن روح والدتي</string>
+    <string name="mother_text">هذا التطبيق وكل تطبيق مجاني أصنعه زكاة عن علمي، وعن روح والدتي جهيدة السوادي رحمها الله.</string>
+    <string name="mother_dua">اللهم اغفر لها وارحمها، واجعل قبرها روضة من رياض الجنة.</string>
+    <string name="mother_ask">إن لم تملك ما تتبرع به فيكفي أن تدعو لها، وإن استفدت من التطبيق فانشره.</string>
+    <string name="mother_short">وإن لم تملك التبرع فيكفي دعاؤك لوالدتي: اللهم اغفر لها وارحمها.</string>
+    <string name="my_site">موقعي</string>
+    <string name="linkedin">لينكد إن</string>
+    <string name="facebook">فيسبوك</string>
+    <string name="copy">نسخ</string>
+    <string name="copied">تم النسخ</string>
+    <string name="support_free">موجة مجاني بالكامل، ولا يُسحب منك شيء</string>
+    <string name="support_why">الدعم اختياري. يموّل أدوات الذكاء الاصطناعي، وتطوير موجة، وتطبيقات مجانية أخرى.</string>
+    <string name="inside_syria">داخل سوريا · شام كاش</string>
+    <string name="outside_syria">خارج سوريا · باي بال</string>
+    <string name="sham_code">رمز شام كاش</string>
+    <string name="donate_note">اكتب في خانة الرسالة: %1$s</string>
+    <string name="donate_message">دعم تطبيق موجة</string>
+    <string name="paypal_friend">يستلمه صديق نيابة عني</string>
+    <string name="open_paypal">فتح باي بال</string>
+    <string name="send_receipt">أرسل صورة الوصل على واتساب</string>
+    <string name="receipt_message">السلام عليكم، هذه صورة وصل %1$s (%2$d$)</string>
+    <string name="privacy_none">موجة لا يجمع بياناتك</string>
+    <string name="privacy_local_title">ما يبقى على هاتفك</string>
+    <string name="privacy_local">الاستهلاك والقياسات وسجل الانقطاع وأسماء أهل البيت، وكلمة سر الراوتر إن حفظتها. لا حساب ولا تسجيل دخول.</string>
+    <string name="privacy_out_title">اتصالات يحتاجها التطبيق</string>
+    <string name="privacy_out">خوادم قياس السرعة حين تقيس، وعناوين عامة عند فحص الاتصال، وخادم أسماء عائلي حين تشغّل حجب المواقع، وفحص النسخ الجديدة من github.com مرة في الأسبوع. ترى هذه الخدمات عنوانك على الإنترنت كأي موقع تفتحه.</string>
+    <string name="privacy_ask_title">لماذا الأذونات؟</string>
+    <string name="privacy_ask">الهاتف لقراءة الشرائح، والموقع لأن أندرويد يشترطه لقراءة الواي فاي القريب، والاستهلاك لعدّ بيانات كل تطبيق. كلها اختيارية.</string>
+    <string name="privacy_send">التقارير لا تُرسل وحدها: تختار أنت لمن، وترى ما فيها قبل ذلك.</string>
+    <string-array name="cards_titles">
+        <item>أهلًا بك في موجة</item>
+        <item>م. خالد ادريس</item>
+        <item>من مدفوع إلى مجاني</item>
+        <item>زكاة علمي وعن روح والدتي</item>
+        <item>ادعم موجة</item>
+        <item>ما عندك مبلغ؟</item>
+        <item>ثبّت شبكتك على 4G</item>
+        <item>نت سريع والمكالمات تصل</item>
+        <item>اختيارك لا يتبدّل</item>
+        <item>شريحتان، ضغطة واحدة</item>
+        <item>قِس سرعة الشريحة</item>
+        <item>أي وضع أسرع عندك؟</item>
+        <item>أين المشكلة؟</item>
+        <item>تحسين بلمسة</item>
+        <item>سجل الانقطاع</item>
+        <item>فحص الواي فاي</item>
+        <item>أي غرفة إشارتها ضعيفة؟</item>
+        <item>شارك الواي فاي برمز</item>
+        <item>ادخل إلى الراوتر</item>
+        <item>صحّح إعدادات الراوتر</item>
+        <item>غيّر كلمات السر</item>
+        <item>من على شبكتك؟</item>
+        <item>حصة لكل شخص</item>
+        <item>اربط هواتف البيت</item>
+        <item>أي تطبيق يسحب باقتك؟</item>
+        <item>النت لتطبيقاتك المهمة</item>
+        <item>احمِ بيتك</item>
+        <item>امنع تطبيقات واقفلها</item>
+        <item>التحكم المباشر مرة واحدة</item>
+        <item>بياناتك تبقى عندك</item>
+    </string-array>
+    <string-array name="cards_texts">
+        <item>الهاتف والواي فاي والراوتر من مكان واحد، بلا إعلانات ولا حساب.</item>
+        <item>خبير ذكاء اصطناعي (AI) وتحسين محركات البحث (SEO)، وصاحب تطبيقي موجة ودلو.</item>
+        <item>أكثر من 7 سنوات في التسويق الرقمي، وأكثر من 90 موقعًا.\n\nأعمل على تحويل التطبيقات المدفوعة المليئة بالإعلانات إلى تطبيقات مجانية ونظيفة.</item>
+        <item>هذا التطبيق وكل تطبيق مجاني أصنعه زكاة عن علمي، وعن روح والدتي جهيدة السوادي رحمها الله.\n\nاللهم اغفر لها وارحمها، واجعل قبرها روضة من رياض الجنة.</item>
+        <item>موجة مجاني. إن أفادك فادعمه بـ 5 دولارات أو بما تقدر عليه، عبر شام كاش داخل سوريا أو باي بال خارجها.</item>
+        <item>لا مشكلة أبدًا. يكفي أن تدعو لوالدتي، وإن استفدت من التطبيق فانشره.</item>
+        <item>اختر «فقط 4G» أو «فقط 5G» لكل شريحة بضغطة واحدة.</item>
+        <item>وضع «نت 4G ومكالمات» ينزل إلى 3G وقت المكالمة، ثم يعود إلى 4G وحده.</item>
+        <item>إن غيّر الهاتف نوع الشبكة وحده، أعاده موجة كما اخترت.</item>
+        <item>بدّل شريحة الإنترنت من الشاشة الأولى.</item>
+        <item>لكل شريحة قياسها، ولو كان الواي فاي يعمل. ترى حجم البيانات قبل أن تبدأ.</item>
+        <item>يجرّب 4G و5G و3G في مكانك، ويقول لك الأسرع، ثم يعود الهاتف إلى وضعه.</item>
+        <item>فحص سريع يقول لك: من الهاتف، أو الراوتر، أو شركة الإنترنت، أو VPN.</item>
+        <item>يجدّد الاتصال ويصلح ما يقدر عليه، ثم يعرض الفرق قبل وبعد.</item>
+        <item>متى انقطع النت وكم دام، في تقرير ترسله إلى شركة الإنترنت.</item>
+        <item>يفحص 46 بندًا للسرعة والثبات. المشاكل أولًا، ومع كل مشكلة حلّها.</item>
+        <item>امشِ في البيت وقِس كل غرفة، فتعرف أين تضع الراوتر.</item>
+        <item>يصوّر الضيف الرمز فيتصل، بلا كتابة كلمة السر.</item>
+        <item>من التطبيق مباشرة، بكلمة سر صفحة الراوتر. غالبًا مكتوبة على ملصقه.</item>
+        <item>يقرأ الإعدادات ويقترح الأفضل، وتقدر أن ترجع عمّا تغيّر. ما يقدر عليه يختلف حسب الموديل.</item>
+        <item>كلمة سر الواي فاي، وكلمة سر المصنع لصفحة الراوتر.</item>
+        <item>ترى كل جهاز متصل ونوعه، وتوقف من لا تعرفه في الراوترات المدعومة.</item>
+        <item>حد بالغيغا لكل فرد، ووقت نوم يتوقف فيه النت.</item>
+        <item>إن لم يعدّ الراوتر الاستهلاك، يعدّ كل هاتف أندرويد نفسه بموافقة صاحبه.</item>
+        <item>استهلاك كل تطبيق اليوم وهذا الشهر، على البيانات والواي فاي.</item>
+        <item>اختر من يستعمل النت، ويتوقف عن الباقي. وضع حدًّا يوميًا للبيانات.</item>
+        <item>احجب المواقع الإباحية من الهاتف، ومن الراوتر إن كان يسمح.</item>
+        <item>اختر التطبيقات الممنوعة، وضع رمزًا لا يفتح المنع إلا به.</item>
+        <item>تغيير نوع الشبكة ومنع التطبيقات يحتاجان تفعيلًا من داخل موجة، على أندرويد 11 فأحدث، بلا روت ولا تطبيق آخر.</item>
+        <item>لا حساب ولا خادم يجمع بياناتك، والكود منشور لمن يريد فحصه.</item>
+    </string-array>
 </resources>

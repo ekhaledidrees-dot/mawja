@@ -164,10 +164,13 @@ class HoldAppTest {
         rule.activityRule.scenario.recreate()
         rule.onNodeWithText("تخطي").assertDoesNotExist()
         rule.onNodeWithContentDescription("الإعدادات").performClick()
-        rule.onNodeWithText("جولة في التطبيق").performScrollTo().performClick()
-        repeat(4) { rule.onNodeWithText("التالي").performClick() }
-        rule.onNodeWithText("ابدأ بفحص النت").performClick()
-        rule.onNodeWithText("قياس السرعة", substring = true).assertExists()
+        rule.onNodeWithText("بطاقات موجة").performScrollTo().performClick()
+        rule.onNodeWithText("التالي").performClick()
+        rule.onNodeWithText("2 / 30", substring = true).assertExists()
+        rule.onNodeWithText("إغلاق").performClick()
+        rule.onNodeWithText("من أنا").performScrollTo().performClick()
+        rule.onNodeWithText("ادعم موجة").performScrollTo().performClick()
+        rule.onNodeWithText("داخل سوريا", substring = true).assertExists()
     }
 
     @Test fun choiceIsKeptAndStartsTheServiceAfterBoot() {

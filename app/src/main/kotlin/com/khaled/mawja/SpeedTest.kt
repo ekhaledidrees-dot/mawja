@@ -145,7 +145,7 @@ class SpeedTest(
                 // قطعة تكفي نحو نصف ثانية لكل اتصال.
                 size.set((live / 8 * 1_000_000 / workers.size / 2).toInt().coerceIn(if (confirmed) 32_000 else 100_000, 25_000_000))
                 if (elapsed() > warmUp) rates += rate
-                progress(if (rates.isEmpty() || confirmed) live else median(rates), total)
+                progress(if (rates.isEmpty() || confirmed) live else settled(rates), total)
                 stable = !confirmed && rates.size >= 16 && steady(rates)
             }
         } finally {
@@ -158,7 +158,7 @@ class SpeedTest(
         if (total == 0L) return@coroutineScope null
         val rate = when {
             confirmed && marks.size > 2 -> (marks.last().second - marks.first().second) * 8_000.0 / (marks.last().first - marks.first().first)
-            !confirmed && rates.size >= 3 -> median(rates)
+            !confirmed && rates.size >= 3 -> settled(rates)
             else -> total * 8_000.0 / (System.nanoTime() - start)
         }
         val busy = delays.sorted()
@@ -173,6 +173,9 @@ class SpeedTest(
     }
 
     private fun median(values: List<Double>) = values.sorted().let { it[it.size / 2] }
+
+    /** خط يصل دفعات (بيانات الهاتف بعد التبديل): أغلب نوافذه أصفار، فالوسيط صفر والتنزيل ماشٍ. عندها المتوسط هو الصادق. */
+    private fun settled(rates: List<Double>) = median(rates).let { if (it < rates.average() / 2) rates.average() else it }
 
     private fun ping(): Int? = runCatching {
         val http = connect(server.ping)
