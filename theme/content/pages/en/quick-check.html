@@ -1,0 +1,149 @@
+<!--
+{
+ "slug": "quick-check",
+ "title": "Quick internet check: find the fault and fix it",
+ "description": "One button checks the path from your phone to the router to the internet, finds the fault (router, provider or VPN), fixes what it can and shows it.",
+ "h1": "Quick check and fix",
+ "lead": "One tap tells you where the fault is, then fixes what a phone can fix.",
+ "shot": [
+  "check",
+  "Quick check in Mawja: phone and router are fine, the internet isn’t"
+ ],
+ "related": [
+  "wifi-check",
+  "outage-log",
+  "router",
+  "troubleshooting"
+ ],
+ "faq": [
+  {
+   "q": "Does the quick check need any setup?",
+   "a": "No. The check runs on Android 8 or newer as it is. Reconnecting and repairing from inside the app need direct control."
+  },
+  {
+   "q": "How much data does it use?",
+   "a": "Very little on mobile data, because it doesn’t test speed there. On Wi-Fi it adds a short test of roughly 4 MB at most."
+  },
+  {
+   "q": "How is it different from the Wi-Fi check?",
+   "a": "The quick check answers one question: where’s the fault? The Wi-Fi check goes through 46 items such as signal, channel and loss."
+  },
+  {
+   "q": "Why does it blame my VPN when the VPN works?",
+   "a": "Everything was measured through the VPN and the result was poor. The router or provider can’t be blamed until you turn it off and check again."
+  },
+  {
+   "q": "Does it change anything in my router?",
+   "a": "Only if you’ve signed in to the router from Mawja and the channel or Wi-Fi mode is unsuitable. You can undo changes from the router page."
+  },
+  {
+   "q": "It says all is well but my internet is slow. Why?",
+   "a": "It looks for faults, not for ideal speed. Run a speed test, then the Wi-Fi check from where you’re sitting."
+  }
+ ]
+}
+-->
+<p>When the internet drops or crawls, tap “Quick check and fix” on Mawja’s home screen. The app follows the path from your phone to the router or cell tower and on to the internet, and stops at the first broken link.</p>
+<p>Then it tells you in one line: it’s the router, the provider, the VPN, or nothing at all. If the phone can repair it, the app tries, and shows what changed.</p>
+<aside class="cta"></aside>
+<ul class="facts"><li><i data-i="search"></i><strong>One tap</strong><span>No questions asked</span></li><li><i data-i="router"></i><strong>Where’s the fault?</strong><span>Phone, router or provider</span></li><li><i data-i="check"></i><strong>Repairs</strong><span>What it can</span></li><li><i data-i="chart"></i><strong>Before and after</strong><span>In numbers</span></li></ul>
+<h2>What does it check?</h2>
+<ol class="flow"><li><i data-i="phone"></i><strong>Phone</strong><span>Is it connected?</span></li><li><i data-i="router"></i><strong>Router or tower</strong><span>Does it answer?</span></li><li><i data-i="globe"></i><strong>Internet</strong><span>Does a reply come back?</span></li><li><i data-i="dns"></i><strong>Site names</strong><span>Do they resolve?</span></li></ol>
+<ul>
+<li><strong>Connection:</strong> is there Wi-Fi or mobile data, and does the network want a sign-in?</li>
+<li><strong>Router:</strong> how long it takes to answer your phone.</li>
+<li><strong>Internet:</strong> six attempts to each of two well-known servers, which give the response time and the share that got lost.</li>
+<li><strong>Site names:</strong> whether names turn into addresses within three seconds.</li>
+<li><strong>Speed:</strong> a short test, on Wi-Fi only, to spare your mobile plan.</li>
+</ul>
+<p>If one server fails completely while the other works, that isn’t counted as loss. Your provider may simply block it.</p>
+<figure class="phone" data-shot="check" data-alt="Quick check result with a green phone and router and a red internet circle"></figure>
+<h2>What does each result mean?</h2>
+<table><thead><tr><th scope="col">What you read</th><th scope="col">Why</th><th scope="col">Next step</th></tr></thead><tbody>
+<tr><th scope="row">Not connected to any network</th><td>No Wi-Fi and no mobile data</td><td>“Open networks”</td></tr>
+<tr><th scope="row">This network needs a sign-in</th><td>A hotel or café network</td><td>“Sign in”</td></tr>
+<tr><th scope="row">The signal is weak where you are</th><td>Weak signal along with delay or loss</td><td>Move toward the router or a window</td></tr>
+<tr><th scope="row">The VPN is probably the cause</th><td>A poor result measured through the VPN</td><td>“Turn off VPN”</td></tr>
+<tr><th scope="row">The problem is the router</th><td>It doesn’t answer, or answers very late</td><td>Turn it off for a minute, then on</td></tr>
+<tr><th scope="row">The phone line is down</th><td>The router itself reports it</td><td>Check the cable, then call the provider</td></tr>
+<tr><th scope="row">The problem is the internet provider</th><td>The router is fine and nothing answers beyond it</td><td>Send your <a href="/en/outage-log/">outage log</a></td></tr>
+<tr><th scope="row">Your bundle ended or the operator has a fault</th><td>Nothing gets through on mobile data</td><td>Check your balance first</td></tr>
+<tr><th scope="row">Websites do not open</th><td>The internet works but names don’t resolve</td><td>“Network settings”</td></tr>
+<tr><th scope="row">The connection keeps dropping</th><td>A fifth of the attempts or more were lost</td><td>“Reconnect”</td></tr>
+<tr><th scope="row">Responses are slow</th><td>Replies take over a quarter of a second</td><td>Reconnect, then try later</td></tr>
+</tbody></table>
+<h2>Where do these verdicts come from?</h2>
+<p>The thresholds are fixed in the app’s published code. These are the main ones:</p>
+<table><thead><tr><th scope="col">Measured</th><th scope="col">Verdict</th></tr></thead><tbody>
+<tr><th scope="row">20% loss or more</th><td>The connection keeps dropping</td></tr>
+<tr><th scope="row">Replies slower than 250 ms</th><td>Responses are slow</td></tr>
+<tr><th scope="row">Router slower than 80 ms</th><td>The problem is the router</td></tr>
+<tr><th scope="row">Download under 1 Mbps</th><td>Slow internet</td></tr>
+<tr><th scope="row">Noise margin under 6 dB, with trouble</th><td>The phone line is noisy</td></tr>
+</tbody></table>
+<p>Order matters too. The app questions whatever is nearest to you first, and doesn’t accuse the provider until your signal looks good enough and the router has answered. The last row appears only if you’ve signed in to the router from Mawja, because only the router knows that figure.</p>
+<p>Some routers ignore this kind of question on purpose. A silent router isn’t blamed as long as the internet gets through it.</p>
+<h2>What can it fix by itself?</h2>
+<div class="cards"><div class="card"><i data-i="repeat"></i><strong>The connection</strong><span>Turns Wi-Fi off for two seconds and on again, or renews the mobile link</span></div><div class="card"><i data-i="dns"></i><strong>Site lookup</strong><span>Sets DNS back to automatic if the chosen server has stopped answering</span></div><div class="card"><i data-i="tune"></i><strong>A quieter channel</strong><span>Moves your router there, if you’re signed in and it’s clearly quieter</span></div><div class="card"><i data-i="wifi"></i><strong>Newer settings</strong><span>Corrects channel width and an outdated Wi-Fi mode</span></div></div>
+<p>Each step needs a fault that was actually measured. If all is well, you’ll read “Nothing was changed” and your phone is left as it was. The first two need <a href="/en/guide/">direct control</a>. The other two need you to be signed in to the <a href="/en/router/">router</a> from the app.</p>
+<figure class="phone" data-shot="improved" data-alt="Repair result in Mawja listing each step with response time before and after"></figure>
+<p>The screenshot is an example from the app, not a promise that you’ll see the same drop.</p>
+<aside class="tip warn"><p>Reconnecting interrupts the internet for a moment. It won’t start during a phone call, but pause any upload or online meeting first.</p></aside>
+<h2>How to use it properly</h2>
+<ol class="steps">
+<li>Stay where the problem happens. A check beside the router hides a weak bedroom.</li>
+<li>Tap “Quick check and fix” and let it finish.</li>
+<li>Read the coloured line: green is healthy, amber is struggling, red is broken. The red circle marks the spot.</li>
+<li>Tap the button under the line, if there is one.</li>
+<li>Check again after the repair. If the same result returns, use the table above.</li>
+</ol>
+<h2>Wi-Fi is connected but there’s no internet</h2>
+<p>Full Wi-Fi bars, and nothing opens. Run the check and you’ll land on one of these:</p>
+<ul>
+<li>Router green, internet red: the fault is past the router. Look at its DSL or internet light, then call your provider.</li>
+<li>Router red: the router has frozen. Leave it off for a full minute.</li>
+<li>All green, with “Websites do not open”: it’s DNS, which you can fix on the phone. If you once typed in a private DNS server and then moved to a network that blocks it, that’s probably why.</li>
+</ul>
+<p><a href="/en/blog/wifi-connected-no-internet/">Connected without internet</a> covers every case.</p>
+<h2>Mobile data isn’t working</h2>
+<p>There’s no router here, so the tower takes its place. “Your bundle ended or the operator has a fault” means the app can’t tell which, because operators don’t share your balance with the phone. Check your plan first. If there’s data left, tap “Reconnect”. If you have <a href="/en/two-sims/">a second SIM</a>, move your data to it until the fault clears.</p>
+<p>Glance at the large line at the top of the home screen before anything else. “Airplane mode is on” or “Mobile data is off” may be the whole story.</p>
+<h2>Only one room is slow</h2>
+<p>The living room is fine, yet video stalls in the bedroom. Check once in each and compare:</p>
+<table><thead><tr><th scope="col">What you compare</th><th scope="col">Living room</th><th scope="col">Bedroom</th><th scope="col">What it means</th></tr></thead><tbody>
+<tr><th scope="row">Router time</th><td>4 ms</td><td>95 ms</td><td>The Wi-Fi link is at fault</td></tr>
+<tr><th scope="row">Router time</th><td>4 ms</td><td>6 ms</td><td>The router’s fine, so look beyond it</td></tr>
+<tr><th scope="row">Verdict</th><td>Healthy</td><td>Weak signal</td><td>Distance or walls</td></tr>
+</tbody></table>
+<p>These figures are only an illustration. In the first case neither your provider nor a faster plan will help. Measure each room with the <a href="/en/room-signal/">room signal tool</a> to see where the router should go.</p>
+<h2>When should I run it again?</h2>
+<p>One check describes one moment. Repeat it:</p>
+<ul>
+<li>While the fault is happening, not after it clears.</li>
+<li>After stopping downloads, if it said responses are slow. One big file on another device is enough to cause that.</li>
+<li>Next to the router, if it said the connection keeps dropping. If the drops vanish there, Wi-Fi is the cause.</li>
+<li>After you change a cable, router or provider, to compare with an earlier screenshot.</li>
+</ul>
+<h2>Does it replace restarting everything?</h2>
+<p>Sometimes. Reconnecting does what switching airplane mode on and off does, without restarting the phone. It never restarts your router by itself, since that cuts off the whole house for about two minutes.</p>
+<p>A sensible order before you call anyone: run the check, restart the router, try a second device. If both devices fail, call your provider with the result in hand.</p>
+<h2>What can’t it tell me?</h2>
+<div class="can"><div class="yes"><h3>It can tell you</h3><ul><li>Where the fault is right now</li><li>Whether the VPN is involved</li><li>Whether site names fail to resolve</li><li>Whether the router is slow to answer</li></ul></div><div class="no"><h3>It can’t tell you</h3><ul><li>How much data you have left</li><li>What went wrong yesterday</li><li>Why one site or app is down</li><li>The speed you ought to be getting</li></ul></div></div>
+<p>It won’t raise the speed you pay for or change the signal around you. It frees a stuck setting or a stalled connection. Those are common causes, but not the only ones.</p>
+<aside class="tip"><p>Take a screenshot while the fault is there. Three coloured circles explain more to a support agent than any description.</p></aside>
+<h2>Which tool do I need?</h2>
+<table><thead><tr><th scope="col">Your question</th><th scope="col">Tool</th></tr></thead><tbody>
+<tr><th scope="row">Is it working, and where’s the fault?</th><td>Quick check and fix</td></tr>
+<tr><th scope="row">How fast is it?</th><td>Measure speed</td></tr>
+<tr><th scope="row">When does it drop, and for how long?</th><td>Outage log</td></tr>
+<tr><th scope="row">Why is the Wi-Fi weak or patchy?</th><td><a href="/en/wifi-check/">Check Wi-Fi</a></td></tr>
+</tbody></table>
+<h2>Can I do the same by hand?</h2>
+<p>Yes, in about five minutes:</p>
+<ul>
+<li>Open your router’s page at an address like <code dir="ltr">192.168.1.1</code>. If it loads, the path to it works.</li>
+<li>Open two different sites on Wi-Fi, then on mobile data. If only mobile works, the fault is at home or on its line.</li>
+<li>Turn off any VPN and set Private DNS back to automatic.</li>
+<li>Ask someone at home whether their device is online.</li>
+</ul>
+<p>The button does this in one go and adds what you can’t see: response time and loss. It contacts well-known servers and looks up two public site names. Your network’s name, location and result aren’t sent to us. The repairs haven’t been tried on every phone and router.</p>

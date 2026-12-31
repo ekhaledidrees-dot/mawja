@@ -1,0 +1,86 @@
+<!--
+{"title": "How to Lock Your Phone to 4G Only on Android (No Root)", "slug": "lock-network-4g", "description": "Lock an Android phone to 4G only with Samsung or Xiaomi settings, the *#*#4636#*#* menu or an app, and test your calls so you stay reachable.", "h1": "How to lock your Android phone to 4G (LTE) only", "category": "Mobile network", "faq": [{"q": "Does locking to 4G make the internet faster?", "a": "Only if your phone kept dropping to 3G, or held on to weak 5G. It doesn’t speed up a crowded tower or a data plan that has been slowed down."}, {"q": "Will I still receive calls on 4G only?", "a": "Yes, if VoLTE works on your line. If it doesn’t, callers will hear that you can’t be reached. Ask someone to ring you before you rely on it."}, {"q": "Why does my phone go back to 3G by itself?", "a": "The normal setting is 4G preferred, not 4G only, so the phone may step down for a call or in a weak spot. Some phones also reset the choice after a restart or a SIM swap."}, {"q": "Do I need root to force LTE only?", "a": "No. The hidden menu needs no root where it opens, and Mawja uses Android’s own wireless debugging on Android 11 or later."}, {"q": "Does 4G only save battery?", "a": "It can help where the phone keeps searching for 5G or jumping between networks. Where 4G is weak, it may do the opposite."}], "related": ["4g-only", "5g-only", "two-sims", "sim-speed-test"], "lang": "en"}
+-->
+<p>To lock an Android phone to 4G, open the mobile network settings, find Network mode or Preferred network type, and pick the option that starts with LTE or 4G. On most phones that means 4G preferred, so the phone can still fall to 3G. For true 4G only, you need the hidden test menu or an app such as Mawja.</p>
+<aside class="cta"></aside>
+
+<h2>“4G preferred” isn’t “4G only”</h2>
+<table>
+<thead><tr><th scope="col">Setting</th><th scope="col">What the phone does</th><th scope="col">Calls</th></tr></thead>
+<tbody>
+<tr><th scope="row">Auto (5G/4G/3G/2G)</th><td>Takes the newest network and steps down when it’s weak</td><td>Always work</td></tr>
+<tr><th scope="row">4G preferred</th><td>Skips 5G, still drops from 4G when it needs to</td><td>Always work</td></tr>
+<tr><th scope="row">4G only</th><td>Stays on 4G or loses signal</td><td>Need VoLTE</td></tr>
+</tbody>
+</table>
+<p>The middle row is enough for many people, and it’s in the normal settings. Makers hide the last one because it can silence your phone.</p>
+
+<h2>When is locking to 4G a good idea?</h2>
+<div class="can"><div class="yes"><h3>It helps when</h3><ul><li>The phone stays on 3G for minutes after each call</li><li>The icon keeps switching between 4G and 3G in one spot</li><li>5G is weak at home and the phone clings to it</li><li>You share a hotspot and want it steady</li></ul></div><div class="no"><h3>It won’t help when</h3><ul><li>4G doesn’t reach you</li><li>The tower is crowded</li><li>Your data has run out or been slowed</li><li>Your line has no VoLTE and you need every call</li></ul></div></div>
+<p>Full bars, a 4G icon and slow internet point to a crowded tower. That case has <a href="/en/blog/weak-internet-full-signal/">its own article</a>.</p>
+
+<h2>How to lock 4G on Samsung</h2>
+<ol class="steps">
+<li>Open Settings, then Connections.</li>
+<li>Tap Mobile networks.</li>
+<li>Tap Network mode under the SIM you use for internet.</li>
+<li>Choose “LTE/3G/2G (auto connect)”. It drops 5G and puts 4G first.</li>
+</ol>
+<p>Samsung doesn’t normally list LTE only here. What you see also depends on the country the phone was made for and on the operator.</p>
+
+<h2>How to lock 4G on Xiaomi, Redmi and POCO</h2>
+<ol class="steps">
+<li>Open Settings, then SIM cards &amp; mobile networks.</li>
+<li>Tap the SIM that carries your data.</li>
+<li>Open Preferred network type.</li>
+<li>Choose Prefer LTE or Prefer 4G.</li>
+</ol>
+
+<h2>The hidden menu: *#*#4636#*#* and LTE only</h2>
+<p>Android has a test screen with a real LTE only option. On phones that allow it:</p>
+<ol class="steps">
+<li>Open the dialler and type *#*#4636#*#*. Don’t press call.</li>
+<li>Tap Phone information. With two SIMs, check which one you’re looking at.</li>
+<li>Open the list under Set preferred network type.</li>
+<li>Choose LTE only and leave the screen.</li>
+<li>Get someone to call you right away.</li>
+</ol>
+<p>To go back, open the same screen and pick the first option that lists NR, LTE and GSM together, or choose the automatic mode again in the normal settings.</p>
+<aside class="tip"><p>On many Samsung phones this screen doesn’t open, and on others the choice quietly reverts. A lot of “4G only” apps are just a shortcut to it, so if the code does nothing, those apps won’t either.</p></aside>
+<h3>What about locking a band?</h3>
+<p>Band locking ties the phone to one frequency. It normally needs root or special tools, and it suits a device that never moves, such as a home SIM router. On a phone, you could lose service on a street where everyone else has it. Start with the network type.</p>
+
+<h2>Test your calls before you trust it</h2>
+<ol class="flow">
+<li><i data-i="lock"></i><strong>Lock to 4G</strong><span>On the SIM you use for calls</span></li>
+<li><i data-i="call"></i><strong>Get two calls</strong><span>One minute apart</span></li>
+<li><i data-i="check"></i><strong>It rang?</strong><span>VoLTE works, keep the lock</span></li>
+<li><i data-i="undo"></i><strong>It didn’t?</strong><span>Go back to the previous mode</span></li>
+</ol>
+<p>This matters most on a parent’s phone or a work phone. The steps for turning on VoLTE are in <a href="/en/blog/volte/">what is VoLTE</a>.</p>
+<aside class="tip warn"><p>Don’t leave 4G only on while you travel between cities. Where there’s no 4G, it can also get in the way of an emergency call.</p></aside>
+
+<h2>How Mawja locks each SIM</h2>
+<p>Mawja changes the network type from inside the app, for each SIM on its own. It offers two answers to the call problem:</p>
+<ul>
+<li><strong>“4G + calls”</strong> leaves 3G open for a call, then brings the phone back to 4G. You might miss a call in the seconds of that return.</li>
+<li><strong>“4G only”</strong> is a full lock, with a warning that calls may not reach you.</li>
+</ul>
+<figure class="phone" data-shot="modes" data-alt="Network mode buttons in Mawja with 4G only locked and connected"></figure>
+<p>If the phone changes the setting on its own, Mawja puts your choice back. If there’s no network in the mode you picked, you’ll see “No network here in this mode, went back” and you’re online again on the old one.</p>
+<p>There’s one condition. Android doesn’t let an ordinary app change the network, so you turn on “Direct control” once, inside Mawja. That needs Android 11 or later and a Wi-Fi connection at that moment, with no root and no computer. After a restart it may need one tap. The <a href="/en/guide/">guide</a> covers it.</p>
+
+<h2>I locked 4G and lost signal</h2>
+<ol class="steps">
+<li>Wait a full minute. The phone needs time to find a tower after the change.</li>
+<li>Turn airplane mode on for ten seconds, then off.</li>
+<li>Go back to the network menu and choose the automatic mode.</li>
+<li>Restart the phone if “No service” stays.</li>
+</ol>
+<p>If the signal returns on automatic and vanishes on 4G, then 4G doesn’t reach that spot, or your SIM has no 4G. Try the same lock near a window or in another street before you blame the phone.</p>
+<h3>It worked yesterday and today it’s back on 3G</h3>
+<p>Three things usually undo a manual choice: a restart, a SIM swap and a system update. Open the same menu and look at what’s selected. If it says automatic, the phone reset it, so choose 4G again. If it still says 4G and the icon shows 3G, you have 4G preferred and not 4G only.</p>
+
+<h2>How do I know the lock helped?</h2>
+<p>Measure it. Test the speed three times on automatic and three times on 4G, from the same chair in the same ten minutes. Compare the middle results, and look at response time as well as download.</p>
+<p>In Mawja, “Compare modes” does the round for you: it tries the modes on your SIM, measures each, then puts the phone back. It tells you the most data it could use before you start. If it says “The modes are about the same here”, leave the phone on Auto. The lock keeps your phone off slower networks. It doesn’t make 4G itself any faster. More on this in the <a href="/en/sim-speed-test/">SIM speed test</a> page.</p>

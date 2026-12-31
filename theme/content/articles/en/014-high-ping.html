@@ -1,0 +1,96 @@
+<!--
+{"title": "How to Lower Ping: Causes of High Ping and Real Fixes", "slug": "high-ping", "description": "Why ping is high, what counts as good for games and calls, how to stop it jumping when someone downloads, and which fixes work on Wi-Fi and mobile data.", "h1": "Why is my ping so high, and how do I lower it?", "category": "Speed", "faq": [{"q": "Is 50 ms ping good?", "a": "Yes, for almost everything, including most online games. A steady 50 feels better than a number that jumps between 20 and 150."}, {"q": "Why is my ping high when my speed is good?", "a": "They measure different things. Speed is how much fits through at once. Ping is how long one small message takes, so a fast line can still have a long delay."}, {"q": "Does a VPN lower ping?", "a": "Rarely. It adds a stop along the way. It can help only when your provider sends game traffic on a very poor route."}, {"q": "Will 5G lower my ping?", "a": "It can, where 5G is strong and steady. If the phone keeps switching between 5G and 4G, staying on 4G is often smoother."}, {"q": "Do ping booster apps work?", "a": "Most only close other apps or pass you through a VPN. They can’t shorten the distance to the game’s server."}], "related": ["sim-speed-test", "wifi-check", "4g-only", "download"], "lang": "en"}
+-->
+<p>High ping means a message takes too long to reach the server and come back. The usual causes are weak Wi-Fi, a download filling the line, or a server that’s far away. To lower it, use a network cable or 5 GHz Wi-Fi, stop downloads and uploads, and choose the nearest server in the game.</p>
+<aside class="cta"></aside>
+
+<h2>What’s the difference between ping and speed?</h2>
+<p>Picture a road between two cities. Speed, in Mbps, is the number of lanes. Ping is how long one car needs to drive there and back. Ten more lanes don’t make the cities any closer.</p>
+<p>That’s why a 100 Mbps line can feel terrible in a game while someone on 8 Mbps plays happily. A game sends very little data. It only needs that data on time.</p>
+
+<h2>What is a good ping?</h2>
+<table>
+<thead><tr><th scope="col">Ping</th><th scope="col">Fast games</th><th scope="col">Video calls</th></tr></thead>
+<tbody>
+<tr><th scope="row">Under 30 ms</th><td>Excellent</td><td>Excellent</td></tr>
+<tr><th scope="row">30 to 60 ms</th><td>Very good</td><td>Excellent</td></tr>
+<tr><th scope="row">60 to 100 ms</th><td>Playable, with a small disadvantage</td><td>Good</td></tr>
+<tr><th scope="row">100 to 150 ms</th><td>Tiring in shooters</td><td>Acceptable</td></tr>
+<tr><th scope="row">Over 150 ms</th><td>Clear delay</td><td>People start talking over each other</td></tr>
+</tbody>
+</table>
+<p>This is a working guide and not an official standard. Turn-based games don’t care much, while shooters and fighting games care a lot.</p>
+<h3>Jitter and packet loss</h3>
+<p>A steady 80 beats a number that swings between 30 and 200. That swing is called jitter, and it’s why an opponent seems to jump across the screen. Packet loss is worse: some messages never arrive. If the game shows a loss symbol, fix the Wi-Fi or the line before anything else.</p>
+
+<h2>Why does my ping spike when someone downloads?</h2>
+<p>The router puts messages in a queue. A big download fills it, and your tiny game message waits at the back. It’s called <a href="https://en.wikipedia.org/wiki/Bufferbloat" rel="nofollow">bufferbloat</a>, and it lies behind a familiar complaint: “it’s fine until my brother comes home”.</p>
+<p>Check it yourself. Run the test at <a href="https://speed.cloudflare.com" rel="nofollow">speed.cloudflare.com</a> and compare the response time on a quiet line with the one during the download.</p>
+<figure class="bars"><figcaption>An example of a line with a queue problem</figcaption><ul>
+<li><span class="k">Quiet line</span><span class="bar"><i style="inline-size:10%"></i></span><span class="v">30 ms</span></li>
+<li><span class="k">While downloading</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">300 ms</span></li>
+</ul><p class="note">Made-up numbers to show the pattern: a tenfold jump. A healthy line rises only a little.</p></figure>
+
+<h2>How do I fix bufferbloat?</h2>
+<ol class="steps">
+<li>Look for QoS in the router settings and give the console or laptop priority.</li>
+<li>If there’s a Smart Queue or SQM option, turn it on. It’s designed for exactly this.</li>
+<li>If the router can cap the whole line, set it to about 90 percent of your real speed. The queue then stays short.</li>
+<li>With none of those, limit the speed inside Steam, the console or the cloud backup.</li>
+<li>Move updates and backups to hours when nobody plays.</li>
+</ol>
+<aside class="tip"><p>Watch uploads first. Most lines have far less upload, so one phone backing up its photos can fill it on its own.</p></aside>
+
+<h2>Eight ways to lower ping, biggest first</h2>
+<ol class="steps">
+<li><strong>Use a network cable.</strong> Nothing else helps a fixed PC or console as much.</li>
+<li><strong>Use 5 GHz Wi-Fi in the router’s room</strong> if a cable isn’t possible.</li>
+<li><strong>Choose the nearest server by hand.</strong> The automatic choice sometimes gets it wrong.</li>
+<li><strong>Stop downloads and uploads</strong> on every device at home.</li>
+<li><strong>Turn off the VPN,</strong> unless the game won’t run without it.</li>
+<li><strong>Turn off battery saver.</strong> On phones it slows the Wi-Fi’s response.</li>
+<li><strong>Change the Wi-Fi channel</strong> in a crowded building. <a href="/en/blog/improve-wifi-signal/">Here’s how</a>.</li>
+<li><strong>Restart the router</strong> if ping has crept up over weeks.</li>
+</ol>
+<p>Do one, play two matches, then do the next. You’ll soon see which one was yours.</p>
+
+<h2>How to lower ping on mobile data</h2>
+<p>Mobile ping is harder to hold steady, because you share the tower and the phone moves between cells.</p>
+<div class="cards">
+<div class="card"><i data-i="home"></i><strong>Stay still</strong><span>Play near a window, not in a moving car.</span></div>
+<div class="card"><i data-i="lock"></i><strong>Stop the switching</strong><span>If the icon flips between 5G and 4G, stay on 4G.</span></div>
+<div class="card"><i data-i="clock"></i><strong>Avoid the busy hour</strong><span>Evenings are the hardest time on most towers.</span></div>
+<div class="card"><i data-i="x"></i><strong>Leave 3G</strong><span>Its response time is much longer than 4G.</span></div>
+</div>
+<p>The steps for the second one are in <a href="/en/blog/lock-network-4g/">how to lock your phone to 4G</a>.</p>
+<p>In Mawja, <a href="/en/sim-speed-test/">Measure speed</a> shows “Response time” and the same figure “While the line is full”. “Compare modes” does this for each network type where you’re sitting. For games, take the mode with the lowest response time, even if its download number is smaller.</p>
+<figure class="phone" data-shot="speed" data-alt="Speed test in Mawja: 38.4 Mbps down, with upload and response time"></figure>
+
+<h2>Choppy calls have the same cause</h2>
+<p>Zoom, Meet and WhatsApp send sound in small pieces, so jitter hurts them just as it hurts games. Before an important meeting:</p>
+<ul>
+<li>Pause photo backup on every phone at home.</li>
+<li>Turn off your camera if the sound breaks. Video takes most of the line.</li>
+<li>Sit in the router’s room, or use a cable.</li>
+<li>Have a mobile hotspot ready, and try it before the meeting starts.</li>
+</ul>
+
+<h2>How do I see ping inside a game?</h2>
+<p>Most games can show it. Look in the settings for Network Stats, Show ping or Performance overlay, and leave it on for a week. You’ll notice a pattern: a certain hour, a certain room, or a certain person arriving home. That pattern finds the cause faster than ten random changes.</p>
+<p>On a PC, open Command Prompt and type ping -n 50 followed by your router’s address. If that’s above a few milliseconds or keeps jumping, the trouble is in your home. If it’s steady, the delay begins beyond your router.</p>
+
+<h2>What can’t be fixed?</h2>
+<p>Distance. Light in fibre covers about 200 km per millisecond. A server 4,000 km away costs at least 40 ms for the round trip (4,000 × 2 ÷ 200), before any router adds its share. No setting, app or DNS gets below that.</p>
+<p>Satellite and very long DSL lines also add a delay of their own. If the game has no server in your region, pick a different game mode or accept the number.</p>
+
+<h2>Is it me or the provider?</h2>
+<table>
+<thead><tr><th scope="col">What you measure</th><th scope="col">Where to look</th></tr></thead>
+<tbody>
+<tr><th scope="row">Ping to the router jumps</th><td>Your Wi-Fi</td></tr>
+<tr><th scope="row">Steady to the router, high beyond it all day</th><td>The provider’s route, or distance</td></tr>
+<tr><th scope="row">High only in the evening</th><td>A crowded provider</td></tr>
+<tr><th scope="row">High only during downloads</th><td>The queue in your router</td></tr>
+</tbody>
+</table>
+<p>The <a href="/en/wifi-check/">Wi-Fi check</a> in Mawja measures both halves: “Router response time” and “Internet response time”, and each one again during a download. If the first half is clean and the second isn’t, send your provider the times and the numbers. They can change the route. You can’t, and neither can we.</p>

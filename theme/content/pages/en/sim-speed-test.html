@@ -1,0 +1,146 @@
+<!--
+{
+ "slug": "sim-speed-test",
+ "title": "Test your SIM’s speed and compare 4G with 5G",
+ "description": "Test the speed of each SIM even while Wi-Fi is on, then compare network modes to find the fastest where you are. You see the data cost before you start.",
+ "h1": "Test your SIM and compare network modes",
+ "lead": "A test for each SIM, even on Wi-Fi, then a plain answer: which mode is fastest here.",
+ "shot": [
+  "speed",
+  "The speed test screen in Mawja with a SIM selected"
+ ],
+ "related": [
+  "4g-only",
+  "5g-only",
+  "two-sims",
+  "wifi-check"
+ ],
+ "faq": [
+  {
+   "q": "How much data does a test use?",
+   "a": "Light uses up to 20 MB. Precise can reach 800 MB on a very fast network. The app shows the maximum before you start and the real amount when it’s done."
+  },
+  {
+   "q": "Do I have to turn Wi-Fi off?",
+   "a": "No. The test uses the SIM you picked even while Wi-Fi stays connected."
+  },
+  {
+   "q": "Why does it say a VPN blocks the test?",
+   "a": "A VPN sends everything through its own route, so one SIM can’t be tested alone. Turn it off, test, then turn it back on."
+  },
+  {
+   "q": "Does comparing change my network mode?",
+   "a": "Only while it’s measuring. Your mode comes back afterwards, unless you tap the button to use the faster one."
+  },
+  {
+   "q": "Where are my earlier results?",
+   "a": "On the same screen, under “Earlier results”. The last 20 are kept, on your phone only."
+  },
+  {
+   "q": "Why does another site show a different number?",
+   "a": "Every service uses its own servers and its own number of connections. Compare two results from the same tool."
+  }
+ ]
+}
+-->
+<p>To test a SIM’s speed, open “Measure speed” in Mawja, choose the SIM instead of Wi-Fi, and start. You can leave Wi-Fi on, because the test travels over the SIM alone.</p>
+<p>Want to know whether 4G, 5G or Auto is quickest where you’re sitting? Tap “Compare modes” on the same screen.</p>
+<aside class="cta"></aside>
+<ul class="facts"><li><i data-i="sim"></i><strong>Every SIM</strong><span>Gets its own test</span></li><li><i data-i="wifi"></i><strong>Wi-Fi stays on</strong><span>Nothing to switch off</span></li><li><i data-i="data"></i><strong>From 20 MB</strong><span>For a light test</span></li><li><i data-i="undo"></i><strong>Phone goes back</strong><span>After comparing</span></li></ul>
+<h2>What’s wrong with an ordinary speed test?</h2>
+<p>A speed test site measures whatever route your phone is using. With Wi-Fi connected, that’s your home line. With two SIMs, it’s only the one that carries data.</p>
+<p>To compare two SIMs you’d have to turn off Wi-Fi, switch the data SIM, run the test again, and put everything back. Mawja gives each SIM its own result from one screen. The feature arrived in version 1.7.0.</p>
+<h2>How to test a SIM</h2>
+<ol class="flow"><li><i data-i="sim"></i><strong>Choose</strong><span>The SIM, at the top</span></li><li><i data-i="data"></i><strong>Read the cost</strong><span>Before you begin</span></li><li><i data-i="speed"></i><strong>Start</strong><span>And stay put</span></li><li><i data-i="check"></i><strong>Compare</strong><span>With earlier results</span></li></ol>
+<ol class="steps">
+<li>Tap “Measure speed” under the SIM on the home screen.</li>
+<li>Check that the SIM is selected at the top, not Wi-Fi.</li>
+<li>Turn mobile data on and any VPN off.</li>
+<li>Pick “Light” to save data, or “Precise” if your network is fast.</li>
+<li>Start and wait. Each direction takes ten seconds at most.</li>
+</ol>
+<p>The SIM you use for internet can be tested without any setup. The other one needs <a href="/en/guide/">direct control</a>, because the app makes it the data SIM for a few seconds and then switches back.</p>
+<figure class="phone" data-shot="speed" data-alt="SIM result in Mawja with download, upload and response time"></figure>
+<h2>What do the numbers mean?</h2>
+<table><thead><tr><th scope="col">Number</th><th scope="col">What it tells you</th><th scope="col">When it matters</th></tr></thead><tbody>
+<tr><th scope="row">Download</th><td>How fast data reaches you</td><td>Video and browsing</td></tr>
+<tr><th scope="row">Upload</th><td>How fast data leaves you</td><td>Sending photos, live video</td></tr>
+<tr><th scope="row">Response time</th><td>The wait for a reply on an idle line</td><td>Games, opening pages</td></tr>
+<tr><th scope="row">While the line is full</th><td>The same wait during a transfer</td><td>Calls while something big downloads</td></tr>
+</tbody></table>
+<p>That last figure explains a common puzzle: great speed, yet calls break up whenever a download starts. If it’s more than 200 milliseconds above the idle figure, the app says “Calls break up while something big is loading”. <a href="/en/blog/high-ping/">High ping</a> goes further.</p>
+<h2>“Light” or “Precise”?</h2>
+<p>A light test stops at 10 MB in each direction, which is plenty for a slow or average network. On a fast one the data can run out before the number settles, and you’ll read “The real speed is higher. Choose “Precise””.</p>
+<figure class="bars"><figcaption>The most each test can use</figcaption><ul><li><span class="k">Light test</span><span class="bar"><i style="inline-size:3%"></i></span><span class="v">20 MB</span></li><li><span class="k">Comparing four modes</span><span class="bar"><i style="inline-size:6%"></i></span><span class="v">48 MB</span></li><li><span class="k">Precise test</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">800 MB</span></li></ul><p class="note">Worked out from the app’s limit per direction, counted for download and upload: 10 MB for Light, 6 MB per mode when comparing, 400 MB for Precise. Real use is usually lower.</p></figure>
+<p>A worked example: 50 Mbps for ten seconds is about 62 MB, since 8 megabits make one megabyte. A precise test only gets near its ceiling on a very fast connection.</p>
+<aside class="tip"><p>On a small plan, skip “Precise”. Two light tests at different times of day tell you more than one big one.</p></aside>
+<h2>How does Mawja work out the speed?</h2>
+<ul>
+<li>It starts with one connection and adds more as the line allows, up to eight.</li>
+<li>It ignores the first second and a half, because every connection starts slowly.</li>
+<li>It stops early once the number is steady, which saves your data.</li>
+<li>For upload it counts only what the server confirms it received.</li>
+<li>It measures response time five times before the test and takes the middle value.</li>
+</ul>
+<h2>Which network mode is fastest here?</h2>
+<figure class="phone" data-shot="compare" data-alt="Mode comparison in Mawja: 4G only is faster than Auto, with a button to use it"></figure>
+<p>“Compare modes” tries up to four modes on your SIM, depending on what the phone supports: Auto, 4G only, 3G only and 5G only. It measures each one, then restores your mode. You’ll get one of three answers:</p>
+<ul>
+<li>A mode that beats yours, with a button to use it.</li>
+<li>“Your current mode is the fastest”, so leave things alone.</li>
+<li>“The modes are about the same here”, so Auto is fine.</li>
+</ul>
+<p>The app only names a winner when it’s more than 10% ahead. Results wobble by about that much on their own, so a smaller lead could be luck.</p>
+<h2>What do I need for a comparison?</h2>
+<ul>
+<li><a href="/en/guide/">Direct control</a>, because the network type changes. That means Android 11 or newer.</li>
+<li>A few minutes. After each switch, finding the network can take over half a minute on a weak signal.</li>
+<li>A moment when you aren’t expecting a call, since some modes may block it.</li>
+</ul>
+<p>If the app is closed halfway through, it restores your mode the next time you open it with direct control available.</p>
+<h2>I know the fastest mode. Now what?</h2>
+<table><thead><tr><th scope="col">Result</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">4G only is clearly ahead</th><td>Use <a href="/en/4g-only/">4G + calls</a> on your everyday phone</td></tr>
+<tr><th scope="row">5G only is clearly ahead</th><td>Use <a href="/en/5g-only/">5G/4G + calls</a></td></tr>
+<tr><th scope="row">3G only is ahead</th><td>Your 4G signal is poor here, so try another spot first</td></tr>
+<tr><th scope="row">“No network” beside 5G only</th><td>Your 5G needs 4G, or doesn’t reach this place</td></tr>
+<tr><th scope="row">Everything is slow</th><td>It’s congestion or your plan, not the mode</td></tr>
+</tbody></table>
+<p>The button applies the strict mode exactly as it was measured. If your line has no VoLTE, choose the “+ calls” version yourself. Its speed is that of the network it holds.</p>
+<h2>How do I read the result screen?</h2>
+<p>The big figure is download speed in Mbps. Under it you’ll see the network type and signal at that moment. Look at the type first: a low number on 3G is a different problem from a low number on 4G+. For the first, try locking 4G. For the second, change your spot or the time.</p>
+<p>Then check upload. If it’s close to zero while download looks fine, your phone hears the tower but the tower barely hears your phone. Photos that won’t send are a typical sign, and moving toward a window is the first thing to try.</p>
+<p>At the bottom, “The test used” shows the actual data spent.</p>
+<h2>When can I trust a result?</h2>
+<div class="can"><div class="yes"><h3>Trust it when</h3><ul><li>You tested twice, at different times</li><li>You stayed in one place</li><li>You tested where you really use the phone</li><li>You compared with the same tool</li></ul></div><div class="no"><h3>Doubt it when</h3><ul><li>Another app was downloading in the background</li><li>You tested by the window but sit indoors</li><li>One SIM was tested at noon, the other at night</li><li>You’re judging an operator on a single test</li></ul></div></div>
+<p>Tests run against <code dir="ltr">speed.cloudflare.com</code>, with two backup servers if it doesn’t answer. Another site using a nearer or farther server can show a different figure.</p>
+<h2>How to test before changing operator</h2>
+<ol class="steps">
+<li>Borrow a SIM from the new operator and put it in your second slot.</li>
+<li>Choose three places: home, work and your commute.</li>
+<li>In each, run a light test on both SIMs once by day and once in the evening.</li>
+<li>Write down download and response time each time.</li>
+<li>Judge by the worst figure in each place. That’s what you’ll live with at peak time.</li>
+</ol>
+<p>That makes 12 tests and 240 MB at most, split between the two SIMs. It’s a small price before a monthly contract. There’s more on this in <a href="/en/two-sims/">two SIMs</a>.</p>
+<h2>Can I test Wi-Fi here too?</h2>
+<p>Yes, it’s beside the SIMs at the top. “Precise” becomes the default there, because home plans are usually larger. Test Wi-Fi and a SIM from the same spot:</p>
+<table><thead><tr><th scope="col">What you find</th><th scope="col">What it suggests</th></tr></thead><tbody>
+<tr><th scope="row">The SIM beats Wi-Fi next to the router</th><td>Your home line is the weak part</td></tr>
+<tr><th scope="row">Wi-Fi is fast by the router, slow in your room</th><td>The Wi-Fi doesn’t reach well</td></tr>
+<tr><th scope="row">Both are slow everywhere</th><td>Try another time, then ask both providers</td></tr>
+</tbody></table>
+<p>For the second case, go to the <a href="/en/wifi-check/">Wi-Fi check</a>.</p>
+<h2>What do the messages mean?</h2>
+<table><thead><tr><th scope="col">Message</th><th scope="col">Fix</th></tr></thead><tbody>
+<tr><th scope="row">Mobile data is off. Turn it on first</th><td>Switch it on from the home screen</td></tr>
+<tr><th scope="row">Direct control is needed to test the other SIM</th><td>Set it up once, or make that SIM the data SIM yourself</td></tr>
+<tr><th scope="row">No internet on this SIM now</th><td>Check the plan, coverage and APN</td></tr>
+<tr><th scope="row">The VPN blocks testing the SIM. Turn it off first</th><td>Turn it off, test, turn it on again</td></tr>
+<tr><th scope="row">This SIM was not found</th><td>Reseat the SIM or enable it in settings</td></tr>
+<tr><th scope="row">Could not reach the test server</th><td>Try another network, since this one may block it</td></tr>
+<tr><th scope="row">End the call first</th><td>Wait until the call is over</td></tr>
+</tbody></table>
+<h2>Do I need an app for this?</h2>
+<p>Not always. With one SIM and an occasional test, a speed test site gives a sound number as long as you turn Wi-Fi off first. Mawja saves you the switching, compares modes, and shows the cost up front.</p>
+<p>It only measures. It can’t raise the speed you pay for or change the signal around you, and switching SIMs hasn’t been tried on every phone. How much speed you need is covered in <a href="/en/blog/internet-speed-needed/">this guide</a>. Results stay on your phone, though the test server sees your connection’s address, as any website does.</p>

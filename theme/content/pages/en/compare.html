@@ -1,0 +1,97 @@
+<!--
+{
+ "slug": "compare",
+ "title": "Mawja vs Force LTE Only, Netmonitor and Fing",
+ "description": "An honest comparison of Mawja and four well-known network and Wi-Fi apps: what each one does and doesn’t do, based on their official pages, with sources.",
+ "h1": "Mawja or another app?",
+ "lead": "Each app is good at something. This table helps you choose, and the sources are below it.",
+ "related": [
+  "features",
+  "4g-only",
+  "wifi-check",
+  "blog/lock-network-4g"
+ ],
+ "faq": [
+  {
+   "q": "Does Mawja replace all of these?",
+   "a": "No. It covers everyday needs at home and on your phone. If you need tower maps or exported measurements, you’ll want a specialised tool."
+  },
+  {
+   "q": "Why does the LTE button do nothing in some apps?",
+   "a": "They open a hidden menu in the phone, and some makers have closed it or removed the LTE option."
+  },
+  {
+   "q": "Can I install more than one?",
+   "a": "Yes, they don’t usually clash. Just don’t change the network type from two apps."
+  },
+  {
+   "q": "Why don’t you mention store ratings?",
+   "a": "They change daily and differ by country. We describe what each app does according to its official page, with a link so you can check."
+  },
+  {
+   "q": "Is this comparison neutral?",
+   "a": "Mawja is our app, so don’t rely on our word alone. That’s why we list sources, say when another app fits better, and show how to test for yourself."
+  }
+ ]
+}
+-->
+<p>The short answer: for cell tower details and exported logs, Netmonitor suits you better. If all you want is a chart of Wi-Fi channels, the open-source WiFi Analyzer is enough. If you want a 4G lock together with Wi-Fi checks, router control and home quotas, that’s what Mawja was made for.</p>
+<h2>The comparison table</h2>
+<table><thead><tr><th scope="col">Feature</th><th scope="col">Mawja</th><th scope="col">Force LTE Only</th><th scope="col">Netmonitor</th><th scope="col">Fing</th><th scope="col">WiFi Analyzer (open source)</th></tr></thead><tbody>
+<tr><th scope="row">Main job</th><td>Mobile network, Wi-Fi and router together</td><td>Locking the network type</td><td>Watching cells and signal</td><td>Finding devices on a network</td><td>Charting Wi-Fi channels</td></tr>
+<tr><th scope="row">Switching 4G and 5G</th><td>Inside the app, after setup</td><td>Yes, not on every phone</td><td>Through the phone’s hidden menu, if it has one</td><td>Not mentioned</td><td>Not mentioned</td></tr>
+<tr><th scope="row">Wi-Fi checks</th><td>46 items with fixes</td><td>Not mentioned</td><td>Channels, security, devices</td><td>Speed, devices, security</td><td>Channels and signal strength</td></tr>
+<tr><th scope="row">Blocking a device</th><td>From the router, depending on model</td><td>Not mentioned</td><td>Not mentioned</td><td>In the paid plan</td><td>Not mentioned</td></tr>
+<tr><th scope="row">Ads</th><td>No</td><td>Yes</td><td>Yes</td><td>Not mentioned</td><td>No</td></tr>
+<tr><th scope="row">Source code</th><td>Open, GPL-3.0</td><td>Not mentioned</td><td>Not mentioned</td><td>Not mentioned</td><td>Open</td></tr>
+<tr><th scope="row">Where to get it</th><td>This site and GitHub</td><td>Google Play</td><td>Google Play</td><td>Google Play</td><td>Google Play</td></tr>
+</tbody></table>
+<p class="note">“Not mentioned” means we didn’t find it on the app’s page, not that it doesn’t exist. We gathered this between October and December 2026, and it may have changed since.</p>
+<aside class="cta"></aside>
+<h2>Choose by the job, not the name</h2>
+<table><thead><tr><th scope="col">Your job</th><th scope="col">Start with</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><th scope="row">Lock 4G with no setup at all</th><td>Force LTE Only</td><td>It opens your phone’s hidden menu, if there is one</td></tr>
+<tr><th scope="row">Lock 4G and keep calls</th><td>Mawja</td><td>“4G + calls” goes back to 4G after a call</td></tr>
+<tr><th scope="row">See the tower and neighbouring cells</th><td>Netmonitor</td><td>Exports sessions to CSV and KML</td></tr>
+<tr><th scope="row">Chart the channels around you</th><td>WiFi Analyzer</td><td>Free, open, and needs no internet</td></tr>
+<tr><th scope="row">List the devices on an office network</th><td>Fing</td><td>Finding devices is its speciality</td></tr>
+<tr><th scope="row">Find out why home internet is slow</th><td>Mawja</td><td>It separates phone, router and provider</td></tr>
+<tr><th scope="row">Give each person a limit in GB</th><td>Mawja</td><td>With a bedtime, as far as your router allows</td></tr>
+</tbody></table>
+<h2>Mawja or Force LTE Only?</h2>
+<p>They work differently. Hidden-menu apps don’t change the network themselves; they open a screen your phone already has. If the maker removed it, they can’t help, and the app’s own page says it doesn’t support every phone.</p>
+<p>Mawja changes the setting from inside the app after a <a href="/en/guide/">one-time setup</a>, watches it, and restores it if the phone changes it. The price is a couple of minutes of setup, and Android 11 or newer.</p>
+<aside class="tip"><p>Try the easiest free option first: dial <code dir="ltr">*#*#4636#*#*</code>. If you see “LTE only” and it survives a restart, you don’t need any app. We explain it in the <a href="/en/blog/secret-code-4636/">4636 article</a>.</p></aside>
+<h2>Mawja or Netmonitor?</h2>
+<p>Netmonitor is a measuring tool for people who care about towers: the current and neighbouring cells, where the tower is, and background data collection with export. Mawja does none of that. It shows signal strength and network type, then moves to the practical question: which mode is faster here, and how do I keep it?</p>
+<h2>Mawja or Fing?</h2>
+<p>Fing is strong at listing devices. According to its pricing page, the free plan allows three scans a day, and blocking devices is in the paid plan. Mawja lists devices and blocks them through the router itself for free, but that depends on your router’s model and on knowing its password.</p>
+<h2>Mawja or WiFi Analyzer?</h2>
+<p>If your question is “which channel should I use?”, both answer it. WiFi Analyzer draws you the channels. Mawja names the quietest one and switches to it in the router, if the model allows. For background, read <a href="/en/blog/best-wifi-channel/">the best Wi-Fi channel</a>.</p>
+<h2>When does another app suit you better?</h2>
+<div class="can"><div class="yes"><h3>Mawja fits better if</h3><ul><li>You don’t know where the fault is</li><li>You want calls to keep arriving on 4G</li><li>You want one app without ads</li><li>You want a limit for each person at home</li></ul></div><div class="no"><h3>Another app fits better if</h3><ul><li>You don’t want any setup</li><li>You study towers and coverage</li><li>You run a network with dozens of devices</li><li>You only install from Google Play</li></ul></div></div>
+<h2>How to compare them yourself in ten minutes</h2>
+<ol>
+<li>Install both apps, and stand where the internet bothers you.</li>
+<li>Test the speed before changing anything, and write it down.</li>
+<li>Try the first app, then test again in the same spot.</li>
+<li>Put everything back, then try the second.</li>
+<li>Restart the phone and see which one kept the setting.</li>
+</ol>
+<p>A before-and-after test in the same hour beats any table, ours included.</p>
+<h2>How do I choose a safe network app?</h2>
+<ul>
+<li>Question every permission. Why would a speed app want your contacts?</li>
+<li>Be wary of anyone promising double speed or a stronger signal at the tap of a button. No app can do that.</li>
+<li>Don’t type your router password into an app unless you know where it’s kept.</li>
+<li>Download from the official source, and compare the fingerprint if there is one.</li>
+</ul>
+<aside class="tip warn"><p>Don’t use two apps to change the network type at once. Mawja restores the mode you chose in it, so they’d fight.</p></aside>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://play.google.com/store/apps/details?id=com.xsquarestudio.forcelte">Force LTE Only on Google Play</a></li>
+<li><a href="https://play.google.com/store/apps/details?id=com.parizene.netmonitor">Netmonitor on Google Play</a></li>
+<li><a href="https://play.google.com/store/apps/details?id=com.overlook.android.fing">Fing on Google Play</a> and <a href="https://www.fing.com/pricing/">its pricing page</a></li>
+<li><a href="https://play.google.com/store/apps/details?id=com.vrem.wifianalyzer">WiFi Analyzer (open source) on Google Play</a></li>
+</ul>
+<p>Names belong to their owners, and Mawja isn’t affiliated with any of them. Spotted something out of date? Tell us on the <a href="/en/contact/">contact page</a>.</p>

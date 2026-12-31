@@ -1,0 +1,137 @@
+<!--
+{
+ "slug": "wifi-qr",
+ "title": "Share your Wi-Fi with a QR code from your phone",
+ "description": "Make a QR code for your home Wi-Fi on your phone. Guests point their camera at it and join, with no password to spell out. Works on Android and iPhone.",
+ "h1": "Share your Wi-Fi with a QR code",
+ "lead": "A code on your screen, a camera pointed at it, and your guest is online.",
+ "shot": [
+  "wifi",
+  "The Wi-Fi tab in Mawja, where “Share by code” lives next to the network check"
+ ],
+ "related": [
+  "router-password",
+  "connected-devices",
+  "wifi-check",
+  "room-signal"
+ ],
+ "faq": [
+  {
+   "q": "Does the code work with iPhones?",
+   "a": "Yes. Android and <a href=\"https://github.com/zxing/zxing/wiki/Barcode-Contents\">iOS 11 or later</a> read the same format. Your guest opens the normal camera and taps the prompt."
+  },
+  {
+   "q": "Can my guest see the password?",
+   "a": "If they want to, yes. It sits in the code unencrypted, and any code reader will print it as text. Treat the code as if it were the password."
+  },
+  {
+   "q": "Is my password sent anywhere to make the code?",
+   "a": "No. Mawja draws the code on your phone and doesn’t need the internet for it. Be wary of websites that ask for your network name and password to do the same job."
+  },
+  {
+   "q": "Does the code expire?",
+   "a": "No. It works until you change the network name or password. After that every old copy stops working, printed or saved."
+  },
+  {
+   "q": "Do I have to sign in to my router?",
+   "a": "No. Type the password once and the code appears. Signing in saves you the typing if your model lets the app read it."
+  },
+  {
+   "q": "Can it make a code for a password I don’t know?",
+   "a": "Only if you’ve signed in to your router and it reveals the password. Otherwise read it from a connected phone, as in <a href=\"/en/blog/wifi-password-connected/\">how to see your Wi-Fi password</a>."
+  }
+ ]
+}
+-->
+<p>To share your Wi-Fi with a QR code, open the “Wi-Fi” tab in Mawja while you’re connected, tap “Share by code”, and type the Wi-Fi password if you’re asked for it. The code appears on your screen. Your guest points their camera at it and joins, and you don’t spell out a single letter.</p>
+<aside class="cta"></aside>
+<ul class="facts"><li><i data-i="qr"></i><strong>Any camera</strong><span>guests install nothing</span></li><li><i data-i="phone"></i><strong>Android and iPhone</strong><span>one format for both</span></li><li><i data-i="eye-off"></i><strong>Drawn on your phone</strong><span>no website, no server</span></li><li><i data-i="clock"></i><strong>Doesn’t expire</strong><span>until the password changes</span></li></ul>
+<h2>How do I make a Wi-Fi QR code on my phone?</h2>
+<ol class="flow"><li><i data-i="wifi"></i><strong>Open</strong><span>the “Wi-Fi” tab</span></li><li><i data-i="share"></i><strong>Tap</strong><span>“Share by code”</span></li><li><i data-i="key"></i><strong>Type the password</strong><span>if it isn’t filled in</span></li><li><i data-i="qr"></i><strong>Show the code</strong><span>to your guest</span></li></ol>
+<ol class="steps">
+<li>Connect to the network you want to share. “Share by code” only shows while you’re on one.</li>
+<li>Tap it. Your network’s name is at the top, with a “Wi-Fi password” field under it.</li>
+<li>Type the password and tap the eye to check it. The code appears once you reach eight characters.</li>
+<li>Turn your screen brightness up and hold the phone out.</li>
+</ol>
+<p>The app can’t know whether you typed the right password. Try the code with a second phone at home before you print it.</p>
+<h2>Can I skip typing the password?</h2>
+<figure class="phone" data-shot="router" data-alt="The router screen in Mawja after signing in, where the app can read the Wi-Fi password on some models"></figure>
+<p>Sign in once from the <a href="/en/router/">Router</a> tab. If your model lets the app read the Wi-Fi password, the code is there as soon as you tap. Some routers return asterisks instead of the real password, and then the field stays for you to fill.</p>
+<h2>How does my guest connect?</h2>
+<h3>On Android</h3>
+<p>Open the camera, point it at the code and tap the suggestion. If the camera ignores codes, look in Wi-Fi settings for a small code icon beside “Add network”. Many recent phones have one.</p>
+<h3>On iPhone or iPad</h3>
+<p>Open the camera and point it at the code without taking a picture. Tap the prompt that offers to join the network.</p>
+<h3>On a laptop</h3>
+<p>Laptop cameras usually won’t read the code by themselves. Type the password, or hand it over from a phone that’s connected.</p>
+<h2>What’s inside a Wi-Fi QR code?</h2>
+<p>There’s no secret in it and no link. It’s one line of text in a known format. For a network called Oakwood it looks like this:</p>
+<p><code dir="ltr">WIFI:T:WPA;S:Oakwood;P:mint-4827-kepr;;</code></p>
+<table><thead><tr><th scope="col">Part</th><th scope="col">Meaning</th></tr></thead><tbody>
+<tr><th scope="row">T</th><td>Security type, WPA for a password-protected home network</td></tr>
+<tr><th scope="row">S</th><td>The network name, exactly as it appears in the list</td></tr>
+<tr><th scope="row">P</th><td>The password itself, readable as it stands</td></tr>
+</tbody></table>
+<p>Characters such as semicolons and colons mean something in this format, so they have to be <a href="https://github.com/zxing/zxing/wiki/Barcode-Contents">escaped with a backslash</a>. Mawja does that for you, and a password containing them still works.</p>
+<h2>Is it safe to share Wi-Fi this way?</h2>
+<p>As safe as giving out the password, because that’s what it is. The gain is convenience, not secrecy.</p>
+<div class="can"><div class="yes"><h3>Good for</h3><ul><li>a guest standing in front of you</li><li>a new phone or tablet of your own</li><li>a long password that’s painful to dictate</li></ul></div><div class="no"><h3>Not for</h3><ul><li>a picture in a group chat or on a public page</li><li>a sheet of paper outside your front door</li><li>somebody who should only have an hour online</li></ul></div></div>
+<p>For that last case, use a guest network. The <a href="https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network">US Federal Trade Commission</a> recommends one with its own name and password, so fewer people learn your main one. Make the code for that network and switch it off after the visit.</p>
+<h2>How do I make a code for a guest network?</h2>
+<ol class="steps">
+<li>Turn on the guest network on your router’s page and give it a different password.</li>
+<li>Join it from your phone.</li>
+<li>Open “Share by code” and type the guest password.</li>
+<li>Take a screenshot, keep the picture, and go back to your own network.</li>
+</ol>
+<aside class="tip warn"><p>Guest networks usually keep devices apart. Your guest won’t be able to print on your printer or cast to your TV, and that’s the idea.</p></aside>
+<h2>How do I print the code and put it up?</h2>
+<p>Take a screenshot, crop it around the white square and print it. Four things keep it readable:</p>
+<div class="cards"><div class="card"><i data-i="qr"></i><strong>Keep the white border</strong><span>Scanners need empty space around the code</span></div><div class="card"><i data-i="room"></i><strong>At least 4 cm wide</strong><span>Enough to read from arm’s length</span></div><div class="card"><i data-i="file"></i><strong>Black on white</strong><span>Don’t invert it or put a logo on top</span></div><div class="card"><i data-i="key"></i><strong>Write the password below</strong><span>For cameras that don’t read codes</span></div></div>
+<p>Hang it in the guest room. Avoid the window, and anywhere that ends up in the background of your photos.</p>
+<h2>Other ways to share Wi-Fi: which one fits?</h2>
+<table><thead><tr><th scope="col">Method</th><th scope="col">When it helps</th><th scope="col">Drawback</th></tr></thead><tbody>
+<tr><th scope="row">Code from Mawja</th><td>You know the password, or your router reveals it</td><td>You type it if the router won’t</td></tr>
+<tr><th scope="row">Android’s own share button</th><td>A connected phone whose password you don’t know</td><td>Asks for your screen lock, looks different on each brand</td></tr>
+<tr><th scope="row">Sharing between Apple devices</th><td>Both sides are Apple and close together</td><td>No use for Android</td></tr>
+<tr><th scope="row">WPS button on the router</th><td>A gadget with no camera or screen</td><td>Your network is safer with it off</td></tr>
+<tr><th scope="row">Reading it out</th><td>When nothing else works</td><td>Similar letters get mixed up</td></tr>
+</tbody></table>
+<p>Android makes these codes too: <a href="https://support.google.com/android/answer/9075847?hl=en">Google’s instructions</a> are to tap your network and then Share. If your phone does that, you don’t need Mawja for this job alone. It’s here because it sits beside the rest of your network tools, and because some phones lack the feature.</p>
+<p>About WPS: <a href="https://kb.cert.org/vuls/id/723755">CERT’s note</a> shows its PIN can be found in 11,000 tries or fewer. A guest isn’t a good enough reason to leave it on.</p>
+<h2>A code for a clinic, a café or a rental</h2>
+<p>Visitors ask for the Wi-Fi before they sit down, and a printed code answers them. Make it for the guest network only, since your tills and cameras are on the main one.</p>
+<ol class="steps">
+<li>Name the guest network after the place, so people recognise it.</li>
+<li>Make its code and print it with one line: “Scan to join our Wi-Fi”.</li>
+<li>Change the guest password every month and print a new sheet. Everyone with the old one drops off.</li>
+<li>Look at who’s connected after closing. If somebody still is, the password has travelled.</li>
+</ol>
+<h2>Can someone scan a code sent as a picture?</h2>
+<p>They can’t point the camera at their own screen. On many Android phones, opening the picture in the photos app and tapping the lens icon reads it. On an iPhone, press and hold the code in the picture. Delete it from the chat afterwards, because a picture of the code is the password.</p>
+<h2>A password that’s easy to say and hard to guess</h2>
+<p>If you dread dictating your password, the password is the problem. Change it once to something long with no lookalike letters, in the pattern four letters, four digits, four letters. That’s what Mawja suggests when it replaces an easy password. The steps are on the <a href="/en/router-password/">router and Wi-Fi password</a> page.</p>
+<h2>The code doesn’t show or doesn’t work</h2>
+<h3>Nothing appears under the password field</h3>
+<p>It’s shorter than eight characters. WPA networks don’t accept less, so check what you typed.</p>
+<h3>There’s a “Network name” field</h3>
+<p>Android didn’t let the app read the name, because that takes the location permission. Type it exactly. Capitals matter, and a stray space at the end will break it.</p>
+<h3>“The keyboard is in Arabic. Switch it to English”</h3>
+<p>There’s an Arabic letter in the password. The app converts Arabic digits by itself, but letters have to be typed on an English keyboard.</p>
+<h3>Your guest’s phone says the password is wrong</h3>
+<p>What you typed isn’t the current password. Test it on a second phone, or read it from the settings of one that’s connected.</p>
+<h3>The phone reads the code but can’t find the network</h3>
+<p>Either your guest is too far from the router, or your network name is hidden. Mawja’s code doesn’t carry the hidden-network flag. Show the name in your router settings: hiding it doesn’t protect you, and <a href="https://support.apple.com/102766">Apple also says</a> to leave that option off.</p>
+<h3>An older device can’t see your 5 GHz network</h3>
+<p>If you have two network names, make the code for the 2.4 GHz one. Every phone can see it.</p>
+<h2>What this feature doesn’t do</h2>
+<ul>
+<li>It’s for networks with a password. An open network doesn’t need a code.</li>
+<li>Office and university networks that ask for a user name aren’t supported.</li>
+<li>It doesn’t read other people’s codes. Your camera does that.</li>
+<li>There’s no “save picture” button, so take a screenshot.</li>
+<li>It can’t limit a guest’s time or speed. Use a guest network for that, or <a href="/en/connected-devices/">connected devices</a> to block one after they leave, if your router allows.</li>
+</ul>
+<h2>After your guest has gone</h2>
+<p>A phone that joined once will rejoin whenever it’s near. If that bothers you, block it in the list of connected devices, or change the password and make a new code. Changing the password is the surer way, because everyone goes, and your own devices come back with the same new code. For scanning on every system, see <a href="/en/blog/wifi-qr-code/">sharing Wi-Fi by QR code</a>.</p>

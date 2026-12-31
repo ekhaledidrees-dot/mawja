@@ -1,0 +1,109 @@
+<!--
+{
+ "slug": "guide",
+ "title": "How to turn on direct control in Mawja, step by step",
+ "description": "Turn on direct control in Mawja with Android’s wireless debugging, on Android 11 or newer. No root, no computer, and a fix for each step that can go wrong.",
+ "h1": "Turn on direct control",
+ "lead": "Once, on your phone. You need Wi-Fi and a six-digit code.",
+ "related": [
+  "4g-only",
+  "download",
+  "troubleshooting",
+  "blog/wireless-debugging",
+  "blog/lock-network-4g"
+ ],
+ "faq": [
+  {
+   "q": "Do I need Shizuku or a computer?",
+   "a": "No. Every step happens on your phone, inside Mawja."
+  },
+  {
+   "q": "Does this void my warranty?",
+   "a": "It doesn’t unlock or replace your phone’s system. It’s an option Android already has in its settings. If your maker has special terms, check them."
+  },
+  {
+   "q": "How long does it take?",
+   "a": "Two or three minutes if you find “Build number” quickly. Looking for it takes most of the time."
+  },
+  {
+   "q": "Does Wi-Fi have to stay on?",
+   "a": "No. You need it during setup, and for a moment when control comes back after a restart."
+  },
+  {
+   "q": "My phone runs Android 9. What do I get?",
+   "a": "Everything that doesn’t need direct control: the checks, speed, router and usage."
+  },
+  {
+   "q": "Do I repeat this after every Mawja update?",
+   "a": "Install updates over the old version without deleting it, and the pairing normally stays."
+  }
+ ]
+}
+-->
+<p>To turn on direct control, you open developer options, switch on wireless debugging, and type a code from your screen into Mawja. The 4G and 5G buttons then work from inside the app. No root, no computer, no helper app.</p>
+<ol class="flow"><li><i data-i="settings"></i><strong>Developer mode</strong><span>Seven taps</span></li><li><i data-i="wifi"></i><strong>Wi-Fi</strong><span>Even without internet</span></li><li><i data-i="key"></i><strong>Pairing code</strong><span>Six digits</span></li><li><i data-i="check"></i><strong>Enabled</strong><span>The buttons work</span></li></ol>
+<ul class="facts"><li><i data-i="phone"></i><strong>Android 11</strong><span>Or newer</span></li><li><i data-i="wifi"></i><strong>Wi-Fi</strong><span>Only during setup</span></li><li><i data-i="lock"></i><strong>No root</strong><span>Nothing is unlocked</span></li><li><i data-i="undo"></i><strong>One tap to undo</strong><span>In Settings</span></li></ul>
+<h2>Why does Mawja need this?</h2>
+<p>Android doesn’t let an ordinary app change the network type. It does have an official door for developers, called wireless debugging, that lets your phone run settings commands. Mawja uses it to talk to the phone it’s installed on. None of this goes out to the internet.</p>
+<table><thead><tr><th scope="col">Feature</th><th scope="col">Needs setup?</th></tr></thead><tbody>
+<tr><th scope="row">Quick check and Wi-Fi check</th><td>No</td></tr>
+<tr><th scope="row">Speed test for your data SIM</th><td>No</td></tr>
+<tr><th scope="row">Router, home quotas and data usage</th><td>No</td></tr>
+<tr><th scope="row">Locking 4G or 5G on each SIM</th><td>Yes</td></tr>
+<tr><th scope="row">Comparing modes, and testing the other SIM</th><td>Yes</td></tr>
+<tr><th scope="row">Blocking sites and apps, or cutting an app off</th><td>Yes</td></tr>
+</tbody></table>
+<p>If all you want is in the first three rows, you don’t need this page. New to the app? Start with the <a href="/en/cards/">thirty short cards</a>.</p>
+<h2>Step one: open developer mode</h2>
+<ol>
+<li>In Mawja, tap any network mode. The “Enable control” screen opens.</li>
+<li>Tap “Open About phone”.</li>
+<li>Go into “Software information” if you see it, and tap “Build number” seven times in a row.</li>
+<li>Enter your screen lock if asked, then return to Mawja.</li>
+</ol>
+<figure class="phone" data-shot="setup1" data-alt="Step one in Mawja: tap the build number seven times"><figcaption>Mawja ticks off each step as you finish it</figcaption></figure>
+<h2>Where is “Build number” on my phone?</h2>
+<table><thead><tr><th scope="col">Phone</th><th scope="col">Usual path</th></tr></thead><tbody>
+<tr><th scope="row">Samsung</th><td>Settings, About phone, Software information, Build number</td></tr>
+<tr><th scope="row">Pixel, Nokia, Motorola</th><td>Settings, About phone, Build number at the bottom</td></tr>
+<tr><th scope="row">Xiaomi, Redmi, Poco</th><td>Settings, About phone, then the system version (MIUI or OS)</td></tr>
+<tr><th scope="row">Oppo, Realme, OnePlus</th><td>Settings, About device, Version, Build number</td></tr>
+</tbody></table>
+<p>Names vary a little between system versions. If you can’t find it, type “build number” into the search box at the top of Settings.</p>
+<h2>Step two: join Wi-Fi</h2>
+<p>Join any Wi-Fi network. It doesn’t need internet, because the phone is only talking to itself. No Wi-Fi around? A hotspot from another phone is enough.</p>
+<aside class="tip"><p>Use your home network or a hotspot from someone you know, not a café’s. You’ll only need it for a couple of minutes.</p></aside>
+<h2>Step three: type the code</h2>
+<ol>
+<li>Tap Start. Developer options open.</li>
+<li>Go into “Wireless debugging”, turn it on, and always allow it on this network.</li>
+<li>Choose “Pair device with pairing code”. A six-digit code appears.</li>
+<li>Leave that screen open. Pull down your notifications and type the code into Mawja’s notification.</li>
+<li>Wait for “Enabled”, then go back to the app.</li>
+</ol>
+<figure class="phone" data-shot="setup3" data-alt="Step three in Mawja: the activation code"><figcaption>The code goes into Mawja’s notification, not into the app</figcaption></figure>
+<p>The buttons work straight away. Try “4G + calls” under your data SIM and wait for “Locked and connected”. The <a href="/en/4g-only/">4G page</a> explains how the modes differ.</p>
+<h2>It didn’t work: fixes by message</h2>
+<table><thead><tr><th scope="col">What happened</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">No notification from Mawja</th><td>Allow its notifications, then tap “Try again”</td></tr>
+<tr><th scope="row">Wrong code</th><td>The code changes each time that screen opens. Type the one showing now</td></tr>
+<tr><th scope="row">The code vanished when I opened notifications</th><td>Use split screen, or memorise the six digits and type them quickly</td></tr>
+<tr><th scope="row">Could not connect to the phone</th><td>Turn off your VPN, then turn wireless debugging off and on</td></tr>
+<tr><th scope="row">There’s no “Wireless debugging”</th><td>Your phone is older than Android 11, so direct control isn’t available</td></tr>
+<tr><th scope="row">Developer options disappeared</th><td>Tap “Build number” seven times again</td></tr>
+<tr><th scope="row">The phone rejected this change</th><td>Setup worked, but the maker blocks that mode. Try another</td></tr>
+</tbody></table>
+<h2>What happens after a restart?</h2>
+<p>Android turns wireless debugging off when the phone restarts. Open Mawja: it may ask for one tap, or for Wi-Fi for a moment, to bring control back. You don’t repeat the code steps. If you restart your phone every day, expect that tap.</p>
+<h2>Is this safe?</h2>
+<p>The pairing is between the app and your own phone, using a code on your own screen. It’s a powerful permission, so here are both sides:</p>
+<div class="can"><div class="yes"><h3>Reassuring</h3><ul><li>The code appears on your screen only</li><li>The app’s code is public for anyone to read</li><li>One tap in Settings cancels it</li></ul></div><div class="no"><h3>Keep in mind</h3><ul><li>Never give a pairing code to anyone who asks by message or phone</li><li>Don’t install Mawja from anywhere but its site or GitHub</li><li>Some banking apps refuse to run while developer options are on</li></ul></div></div>
+<p>If your bank’s app won’t open, switch developer options off while you use it. You can confirm your copy of Mawja on the <a href="/en/verify/">verify page</a>.</p>
+<h2>How do I turn it off?</h2>
+<ol>
+<li>In Mawja, open Settings and tap “Turn off direct control”.</li>
+<li>In your phone’s settings, open Developer options and turn off the main switch at the top.</li>
+</ol>
+<p>Your phone goes back to choosing the network by itself. The rest of Mawja keeps working.</p>
+<h2>My phone is older than Android 11. What else can I do?</h2>
+<p>The setup screen has a button, “Choose the network in the phone menu”. It opens your phone’s own menu if the maker allows it. Your normal SIM settings also have a “preferred network type”, though it rarely offers 4G alone. Our article on the <a href="/en/blog/secret-code-4636/">4636 code</a> covers the hidden menu.</p>

@@ -1,0 +1,99 @@
+<!--
+{"title": "How to Block Porn Sites on Your Phone and Router (Free)", "slug": "block-adult-sites-phone-router", "description": "Block adult sites on an Android phone with Private DNS, or for the whole home from the router. Free addresses, a safe test page and the gaps to close.", "h1": "How to block adult sites on your phone and your router", "category": "Protection and data", "faq": [{"q": "Is DNS blocking free?", "a": "Yes. The family services from Cloudflare and others cost nothing and need no app. You only change an address in the settings."}, {"q": "Does blocking adult sites slow the internet?", "a": "Usually you won’t notice it. DNS only answers the question of where a site lives. The page itself doesn’t pass through that service."}, {"q": "Can I block adult content inside Instagram, X or Telegram?", "a": "Not with DNS, because it sees the name of the app’s server and not each picture. Use the sensitive content setting inside the app, or block the whole app."}, {"q": "Does it work on iPhone?", "a": "The router method covers iPhones on your home Wi-Fi. On the iPhone itself, use Screen Time and its web content limits."}, {"q": "Can the block be bypassed?", "a": "Yes, by someone determined who knows how. A VPN or a changed setting is enough. That’s why you lock the settings and talk about it too."}], "related": ["block-adult-sites", "router", "guide", "download"], "lang": "en"}
+-->
+<p>To block adult sites on an Android phone, open the Private DNS setting and enter family.cloudflare-dns.com. The block then works on Wi-Fi and on mobile data. To cover the whole home, set the router’s DNS to 1.1.1.3 and 1.0.0.3. Both are free. After that, close the gaps listed below, or the block won’t last a week.</p>
+<aside class="cta"></aside>
+
+<h2>How does DNS blocking work?</h2>
+<p>Before your phone opens a site, it asks a service called DNS for the site’s address. A family DNS service keeps a list of adult sites and refuses to give their addresses, so the page never opens.</p>
+<p>It costs nothing, needs no app running in the background, and nobody reads your messages. Its limit is that it works on whole sites. It can’t remove one picture from a site that’s allowed.</p>
+
+<h2>Block adult sites on Android with Private DNS</h2>
+<p>Private DNS is in Android 9 and later.</p>
+<ol class="steps">
+<li>Open Settings and search for Private DNS. On Pixel it’s in <a href="https://support.google.com/android/answer/9654714?hl=en" rel="nofollow">Network &amp; internet</a>. On Samsung it’s in Connections, then More connection settings. On Xiaomi, look in Connection &amp; sharing.</li>
+<li>Choose “Private DNS provider hostname”.</li>
+<li>Type family.cloudflare-dns.com with no spaces and no https.</li>
+<li>Tap Save, then close the browser and open it again.</li>
+</ol>
+<aside class="tip warn"><p>If every site stops opening after you save, check the spelling letter by letter. One wrong character leaves the phone with nobody to ask.</p></aside>
+
+<h2>Which DNS addresses block porn?</h2>
+<p>Cloudflare has three similar services, and people often pick the wrong one. The two that filter are on its <a href="https://developers.cloudflare.com/1.1.1.1/setup/" rel="nofollow">setup page</a>:</p>
+<table>
+<thead><tr><th scope="col">What it blocks</th><th scope="col">For the router</th><th scope="col">For Android Private DNS</th></tr></thead>
+<tbody>
+<tr><th scope="row">Adult and malicious sites</th><td>1.1.1.3 and 1.0.0.3</td><td>family.cloudflare-dns.com</td></tr>
+<tr><th scope="row">Malicious sites only</th><td>1.1.1.2 and 1.0.0.2</td><td>security.cloudflare-dns.com</td></tr>
+<tr><th scope="row">Nothing</th><td>1.1.1.1 and 1.0.0.1</td><td>one.one.one.one</td></tr>
+</tbody>
+</table>
+<p>Look at the last digit: 3 is the family one.</p>
+
+<h2>Block adult sites on the router for every device</h2>
+<ol class="steps">
+<li><a href="/en/blog/open-router-page/">Open the router page</a> and sign in.</li>
+<li>Find the DNS fields under LAN, DHCP or Internet.</li>
+<li>Photograph the current values, so you can go back.</li>
+<li>Enter 1.1.1.3 as primary and 1.0.0.3 as secondary.</li>
+<li>Save and restart the router.</li>
+<li>Turn Wi-Fi off and on in each device, so it picks up the change.</li>
+<li><a href="/en/blog/change-router-password/">Change the router’s admin password</a>. Without that, anyone can undo it in a minute.</li>
+</ol>
+<p>Never leave an ordinary address in the second field. Devices may use either one, and the block would work only some of the time.</p>
+<p>Some providers lock these fields or push devices back to their own DNS. If your values return by themselves, set the block on each phone instead.</p>
+
+<h2>Phone or router: which one do I need?</h2>
+<div class="can"><div class="yes"><h3>The phone setting covers</h3><ul><li>Home Wi-Fi</li><li>Mobile data</li><li>Wi-Fi at school or a friend’s house</li></ul></div><div class="no"><h3>It doesn’t cover</h3><ul><li>The TV, the console and the laptop</li><li>Other people’s phones</li><li>A browser that uses its own secure DNS</li></ul></div></div>
+<p>The router setting is the reverse: it reaches every device at home and stops at the front door.</p>
+<p>For a child with a phone, set both. The router covers the house and the phone setting covers the road to school.</p>
+
+<h2>How do I test the block safely?</h2>
+<p>You don’t need to visit a real adult site. Cloudflare has a <a href="https://developers.cloudflare.com/1.1.1.1/setup/" rel="nofollow">test address for this</a>: nudity.testcategory.com. If it doesn’t open while other sites do, the block works. Try it once on Wi-Fi and once on mobile data.</p>
+
+<h2>What gets around it, and how do I close the gap?</h2>
+<table>
+<thead><tr><th scope="col">Gap</th><th scope="col">Why it works</th><th scope="col">What to do</th></tr></thead>
+<tbody>
+<tr><th scope="row">A VPN app</th><td>It uses its own DNS</td><td>Remove it and require approval for new apps</td></tr>
+<tr><th scope="row">Mobile data</th><td>It never touches your router</td><td>Set Private DNS on the phone as well</td></tr>
+<tr><th scope="row">Secure DNS in the browser</th><td>It asks another service</td><td>In Chrome’s privacy settings, use your current provider</td></tr>
+<tr><th scope="row">Image search</th><td>Thumbnails come from the search site</td><td>Turn on SafeSearch</td></tr>
+<tr><th scope="row">Someone changes the setting</th><td>It’s open to anyone holding the phone</td><td>Lock the Settings app</td></tr>
+</tbody>
+</table>
+<aside class="tip"><p>After you finish, spend ten minutes trying to get around it yourself. Whatever you find, a teenager will find by the weekend.</p></aside>
+
+<h2>Turn on SafeSearch and Restricted Mode</h2>
+<p>DNS can’t see search words or thumbnails, so add this second layer:</p>
+<ul>
+<li><strong>Google Search:</strong> search settings, SafeSearch, then Filter.</li>
+<li><strong>YouTube:</strong> Settings, General, then Restricted Mode. It hides most unsuitable videos and sometimes gets it wrong both ways.</li>
+<li><strong>X, Instagram and Telegram:</strong> turn off sensitive content inside each app.</li>
+<li><strong>Google Play:</strong> Settings, Family, Parental controls, then choose an age.</li>
+</ul>
+
+<h2>How do I stop someone turning it off?</h2>
+<div class="cards">
+<div class="card"><i data-i="people"></i><strong>A child’s phone</strong><span>Google Family Link lets you approve apps and manage settings.</span></div>
+<div class="card"><i data-i="lock"></i><strong>A shared phone</strong><span>Use an app lock that covers Settings and the app store.</span></div>
+<div class="card"><i data-i="router"></i><strong>The home</strong><span>Your own admin password, known to one adult.</span></div>
+<div class="card"><i data-i="person"></i><strong>Yourself</strong><span>Ask someone you trust to choose the PIN and keep it.</span></div>
+</div>
+<p>That last one matters. If you’re blocking it for yourself, the difficulty is that you know the way back. Put a person between you and the switch, and keep the phone out of the bedroom.</p>
+
+<h2>Mistakes that quietly cancel the block</h2>
+<ul>
+<li>Using 1.1.1.1 in the belief that it filters. It doesn’t.</li>
+<li>Setting the main router and forgetting an extender or a second router with its own DNS.</li>
+<li>A factory reset or a technician’s visit, after which the old values return.</li>
+<li>An old phone in a drawer that’s still on the Wi-Fi.</li>
+</ul>
+
+<h2>Blocking from the Mawja app</h2>
+<p>Mawja puts these layers on one screen. Turn on “Block adult sites on this phone” and it sets the family DNS, then tests it and tells you the result. If something is getting around it, you’ll read “This VPN bypasses the block”, and you can turn on “Block VPN apps”.</p>
+<figure class="phone" data-shot="block" data-alt="Block screen in Mawja: adult sites blocked and a list of blocked apps"></figure>
+<p>You can add apps to “Blocked apps” and tap “Lock with a PIN”. “Block adult sites for the whole home” does the router side, if your model allows it. Phone blocking needs <a href="/en/guide/">direct control</a> on Android 11 or later. All of it is described on the <a href="/en/block-adult-sites/">blocking page</a>, including what it can’t do.</p>
+
+<h2>Blocking is half the answer</h2>
+<p>A filter prevents accidents, and accidents are what happens most to young children. A teenager who’s looking for a way will eventually find one. Tell your children that the block is there and why. Tell them too that they can come to you if something upsets them, and that they won’t be punished for it.</p>

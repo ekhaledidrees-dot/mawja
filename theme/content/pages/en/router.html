@@ -1,0 +1,123 @@
+<!--
+{
+ "slug": "router",
+ "title": "Control your router from your phone, in one app",
+ "description": "Sign in to your router from your phone: change the Wi-Fi password, see who’s connected, fix settings with an undo, and learn if your line can go faster.",
+ "h1": "Control your router from your phone",
+ "lead": "Passwords, connected devices and settings on one clear screen, measured before and after every fix.",
+ "shot": [
+  "router",
+  "Router screen in Mawja: line speed and whether it can go faster"
+ ],
+ "related": [
+  "router-password",
+  "connected-devices",
+  "home-quotas",
+  "wifi-check"
+ ],
+ "faq": [
+  {
+   "q": "I forgot my router password. Can Mawja find it?",
+   "a": "No. Try the one on the sticker. If it was changed and nobody remembers it, you’ll need a <a href=\"/en/blog/reset-router/\">factory reset</a>, and then your connection details from the provider."
+  },
+  {
+   "q": "Where is the router password stored?",
+   "a": "Only on your phone, encrypted with a key that never leaves it, and kept out of backups. “Sign out of the router” erases it."
+  },
+  {
+   "q": "Does this need direct control?",
+   "a": "No. The router tools work without it. You need to be on your home Wi-Fi and know the router password."
+  },
+  {
+   "q": "Does it work with every router?",
+   "a": "We don’t promise that, and we haven’t tried every model. An unknown router opens through its own page inside the app: Mawja reads what it understands and shows you where each setting is, and you press save."
+  },
+  {
+   "q": "Can I manage the router when I’m away?",
+   "a": "No. Mawja works while you’re on your home Wi-Fi. A router page open to the internet is a risk we’d tell you to close."
+  },
+  {
+   "q": "Does the app change anything on its own?",
+   "a": "It changes router settings only when you tap. The exception is something you asked for earlier: pausing a device when its quota or bedtime arrives."
+  }
+ ]
+}
+-->
+<p>To control your router from your phone you need three things: to be on your home Wi-Fi, to know the router’s own password, and to open the “Router” tab in Mawja. From there you change passwords, see who’s connected and check the settings in plain words. No browser, no address to remember.</p>
+<aside class="cta"></aside>
+<ul class="facts"><li><i data-i="router"></i><strong>No browser</strong><span>the app finds the address</span></li><li><i data-i="undo"></i><strong>Undo button</strong><span>for settings and channel</span></li><li><i data-i="gauge"></i><strong>Before and after</strong><span>speed, delay and loss</span></li><li><i data-i="lock"></i><strong>Password stays put</strong><span>encrypted on your phone</span></li></ul>
+<h2>How do I sign in to my router from the app?</h2>
+<ol class="flow"><li><i data-i="wifi"></i><strong>Connect</strong><span>to your home Wi-Fi</span></li><li><i data-i="router"></i><strong>Open “Router”</strong><span>it recognises the type</span></li><li><i data-i="key"></i><strong>Sign in</strong><span>from the sticker</span></li><li><i data-i="tune"></i><strong>Check</strong><span>then fix or change</span></li></ol>
+<p>The app reminds you where to look: “Both are on the sticker behind the router”. This is the router’s own password, not the Wi-Fi one. No sticker? <a href="/en/blog/router-default-login/">Default router logins</a> lists the other places to try.</p>
+<p>Next time the app signs in with what it saved. If it isn’t sure this is the same network, it shows a “Use saved password” button instead of trying your password on someone else’s router.</p>
+<h2>What can I do once I’m in?</h2>
+<p>The screen has two halves, “Check and fix” and “Network”.</p>
+<div class="cards"><a class="card" href="/en/router-password/"><i data-i="key"></i><strong>Both passwords</strong><span>The Wi-Fi password and the router’s own</span></a><a class="card" href="/en/connected-devices/"><i data-i="people"></i><strong>Connected devices</strong><span>Names, types and a way to block a stranger</span></a><div class="card"><i data-i="tune"></i><strong>Settings</strong><span>The value now, a better one, and a button to switch</span></div><div class="card"><i data-i="signal"></i><strong>The phone line</strong><span>Noise margin, wire loss and speed</span></div><a class="card" href="/en/block-adult-sites/"><i data-i="shield"></i><strong>Adult site block</strong><span>For the whole home, set in the router</span></a><div class="card"><i data-i="info"></i><strong>Alerts</strong><span>For a new device or a serious problem</span></div></div>
+<p>Anything your router can’t do through the app simply isn’t shown. If a button described here is missing, your model doesn’t offer it.</p>
+<h2>Which routers does Mawja work with?</h2>
+<table><thead><tr><th scope="col">Family</th><th scope="col">How it signs in</th><th scope="col">What to expect</th></tr></thead><tbody>
+<tr><th scope="row">TP-Link</th><td>Directly</td><td>Among the widest, and some models count each device</td></tr>
+<tr><th scope="row">Huawei</th><td>Directly</td><td>DSL and fibre units, with different abilities</td></tr>
+<tr><th scope="row">ZTE</th><td>Directly</td><td>Wide, and depends on the firmware</td></tr>
+<tr><th scope="row">Trendchip or Realtek based</th><td>Directly</td><td>Includes older TP-Link units such as the TD-W8961N</td></tr>
+<tr><th scope="row">Everything else</th><td>Through the router’s own page</td><td>Reads and points; you press save</td></tr>
+</tbody></table>
+<p>Two models from one family can differ, and we haven’t tried them all. If yours isn’t understood, “Send report” prepares a file with passwords and names stripped out. You decide whether to send it.</p>
+<h2>What does the settings check look at?</h2>
+<figure class="phone" data-shot="routerfix" data-alt="Router settings in Mawja: the value now, a better value and the “Fix all” button"></figure>
+<p>Three layers, and only what it could really read:</p>
+<table><thead><tr><th scope="col">Layer</th><th scope="col">Examples</th></tr></thead><tbody>
+<tr><th scope="row">Safety</th><td>No password, an easy password, the factory login, WPS, old encryption, a page open to the internet</td></tr>
+<tr><th scope="row">Wi-Fi</th><td>Channel and width, transmit power, old slow mode, RTS threshold, DTIM period</td></tr>
+<tr><th scope="row">Internet and line</th><td>Packet size (MTU), connection type, whole-home speed cap, line mode, noise margin</td></tr>
+</tbody></table>
+<p>Each setting shows its value now and a better one, for example transmit power at 50% where 100% suits a home. Matters of taste, like device isolation or automatic port opening, are listed without a suggestion.</p>
+<h2>What happens when I tap “Fix all”?</h2>
+<ol class="steps">
+<li>You see a list of exactly what will change, before anything does.</li>
+<li>The app measures speed, response time and loss.</li>
+<li>It adjusts Wi-Fi, then the other settings, then the line mode. Passwords come last, because a new Wi-Fi password throws every device off.</li>
+<li>After each step it reads the router again, and only says “done” if the change is really there.</li>
+<li>It measures again and shows “Before and after”.</li>
+</ol>
+<p>The internet may drop for minutes, so don’t start one during a work call. If a setting cuts the internet and it isn’t back within 90 seconds, the app restores the old value by itself.</p>
+<h2>Can I change just one setting?</h2>
+<p>Yes. “Router settings” lists what could be better first, with a line such as “Now 512, better 2346” and a “Switch” button. One tap writes that single value and reads it back.</p>
+<p>If you’d like to be careful, go in this order: safety, then channel, then transmit power, then internet settings such as MTU. That last group is the one that can cut you off for a minute. Values that are already fine are folded behind “Show what is fine”.</p>
+<h2>What does the undo button cover?</h2>
+<p>“Put settings back as they were” remembers the first value it ever replaced. Three rounds of fixes later, it still takes you back to the start.</p>
+<div class="can"><div class="yes"><h3>It restores</h3><ul><li>values under “Router settings”, such as power and MTU</li><li>the channel and its width</li></ul></div><div class="no"><h3>It doesn’t restore</h3><ul><li>the Wi-Fi password and the router password</li><li>the network name, encryption type and WPS</li><li>anything you changed yourself on the router’s page</li></ul></div></div>
+<aside class="tip"><p>Take a photo of the router’s original Wi-Fi page before your first fix. One picture covers everything the button doesn’t.</p></aside>
+<h2>What if Mawja doesn’t know my router?</h2>
+<p>The app opens the router’s original page and tries to sign in with what you typed. It reads the pages but never writes to them by itself. Tap “Fix on the router page” and it goes to the right place, fills in the value and says “Press the save button on the page”. You check it, save, then tap “Next”. It’s slower, but the last word is yours.</p>
+<h2>Can my internet line go faster?</h2>
+<p>On DSL lines Mawja reads two figures from the router. Noise margin should be 10 dB or more; under 6 the line tends to drop. Wire loss should be below 45 dB.</p>
+<figure class="bars"><figcaption>Typical ADSL2+ speed by wire loss</figcaption><ul><li><span class="k">20 dB</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">20.6 Mbps</span></li><li><span class="k">30 dB</span><span class="bar"><i style="inline-size:73%"></i></span><span class="v">15 Mbps</span></li><li><span class="k">40 dB</span><span class="bar"><i style="inline-size:46%"></i></span><span class="v">9.5 Mbps</span></li><li><span class="k">50 dB</span><span class="bar"><i style="inline-size:26%"></i></span><span class="v">5.3 Mbps</span></li><li><span class="k">60 dB</span><span class="bar"><i style="inline-size:13%"></i></span><span class="v">2.7 Mbps</span></li></ul><p class="note">Values from the table inside the app’s code, for a line with a 6 dB margin. An estimate for a similar line, not a promise about yours.</p></figure>
+<p>Then you get a straight answer: ask your provider for a faster plan; clean up the line with a new filter and short cable; the loss is in your Wi-Fi, not the line; or this is about the most it can do. <a href="/en/blog/adsl-noise-margin/">Noise margin explained</a> shows how to read the figures yourself.</p>
+<h2>Three settings worth checking today</h2>
+<ul>
+<li><strong>The router’s own password:</strong> if it’s still the factory one, anybody connected can change everything. The <a href="https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network">US Federal Trade Commission</a> advises replacing this one as well as the Wi-Fi password.</li>
+<li><strong>WPS:</strong> its PIN falls to <a href="https://kb.cert.org/vuls/id/723755">11,000 guesses at most</a>, which is why CERT’s workaround is to switch it off.</li>
+<li><strong>Old encryption:</strong> pick WPA2 with AES, or WPA3. <a href="https://support.apple.com/102766">Apple’s router guide</a> warns against WEP and TKIP.</li>
+</ul>
+<h2>The router won’t open: what each message means</h2>
+<h3>“Connect to your home Wi-Fi first”</h3>
+<p>Your phone is on mobile data or on nothing. Pick your home network.</p>
+<h3>“A VPN is on and blocks access to the router”</h3>
+<p>Tap “Turn off VPN” and switch it back on when you’re done.</p>
+<h3>“The router did not answer”</h3>
+<p>There’s a “Router address” field under the message. With a second router or an extender at home, the main one may live at another address. Type it and tap “Try again”.</p>
+<h3>“Wrong user name or password”</h3>
+<p>You may also see how many tries are left. Don’t guess quickly, because some routers lock you out. “Try the router’s own page” opens the original page, so you can tell whether the password itself is wrong.</p>
+<h3>“The router locked sign-in”</h3>
+<p>Wait for the time shown. On some models, trying earlier makes the wait longer.</p>
+<h3>“Someone else is signed in to the router”</h3>
+<p>Many routers accept one manager at a time. Close the router page in any other browser and try again.</p>
+<h3>“Signed in, but we could not read this model”</h3>
+<p>Change what you need on the page in front of you, and send the report if you’d like the model added.</p>
+<h2>Alerts for new devices and serious problems</h2>
+<p>Under “Network” there’s a switch called “Alert me about problems or new devices”. With it on, the app looks at the router roughly every six hours while you’re home. It tells you about a device it hasn’t seen before, a weak phone line, and four serious mistakes: no Wi-Fi password, an easy one, the factory login, and a router page open to the internet.</p>
+<p>The first look saves everything it finds as yours. Go through the list before you switch this on.</p>
+<h2>Without Mawja: the router page or the maker’s app</h2>
+<p>Everything here exists on your router’s own page. Type its address into a browser, as shown in <a href="/en/blog/open-router-page/">how to open your router page</a>. Some makers also have an official app, which may suit you better if your router is recent and supported by it. Mawja’s part is explaining each value, suggesting a better one and measuring the difference.</p>
+<aside class="tip warn"><p>Only sign in to a router you own or have permission to manage. Getting into someone else’s is against the law in many countries, even with the factory password.</p></aside>

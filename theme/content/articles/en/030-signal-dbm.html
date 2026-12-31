@@ -1,0 +1,88 @@
+<!--
+{"title": "Signal strength in dBm: what is a good RSRP?", "slug": "signal-dbm", "lang": "en", "description": "What is a good dBm for mobile signal? See the 4G limits Android uses, what RSRP, RSRQ and SINR mean, and how to find a better spot in your home.", "h1": "Signal strength in dBm: what the number means and what is good", "category": "Mobile network", "faq": [{"q": "Is -70 dBm better than -100?", "a": "Yes. The closer to zero, the stronger the signal. In terms of power, -70 is a thousand times stronger than -100."}, {"q": "What dBm do I need for calls?", "a": "There is no single cut-off. In practice things get difficult below about -110 on 4G, and sooner if signal quality is poor."}, {"q": "Why does the number move while I sit still?", "a": "A few dB of movement is normal. People, your hand and network load all affect it. Judge by the average over half a minute."}, {"q": "Can an app raise this number?", "a": "No. An app can read it or change the network type. Only your position, the distance to the tower and what stands between you can change it."}, {"q": "Is Wi-Fi signal measured the same way?", "a": "It uses the same unit with different limits. A reading of -67 is good for Wi-Fi and would be outstanding for 4G."}], "related": ["room-signal", "sim-speed-test", "quick-check", "4g-only"]}
+-->
+<p>Mobile signal strength is written in dBm as a negative number, and closer to zero is stronger. On 4G, -85 dBm or better is excellent, -105 is borderline, and beyond -115 a phone is barely hanging on. The number is more honest than signal bars, because each maker draws bars its own way.</p>
+<aside class="cta"></aside>
+
+<h2>Where do you find the dBm number?</h2>
+<ol class="steps">
+<li>Open Settings, then About phone.</li>
+<li>Tap Status or Status information, then SIM card status.</li>
+<li>Find Signal strength. You’ll see something like <code dir="ltr">-97 dBm 43 asu</code>. The first number is the one you want.</li>
+<li>With two SIMs, each has its own page.</li>
+</ol>
+<p>In Mawja the number sits on the home screen beside each SIM’s name, with a word such as “Good” or “Weak”. Some phones also show it in the <a href="/en/blog/secret-code-4636/">hidden network menu</a>.</p>
+<figure class="phone" data-shot="home" data-alt="Mawja home screen showing signal strength in dBm for each SIM"></figure>
+
+<h2>What is a good 4G signal?</h2>
+<p>The limits below are the defaults written in <a href="https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/telephony/java/android/telephony/CellSignalStrengthLte.java" rel="nofollow">Android’s own source code</a>. Mawja uses the same ones to describe a 4G signal:</p>
+<table>
+<thead><tr><th scope="col">RSRP</th><th scope="col">Rating</th><th scope="col">What to expect</th></tr></thead>
+<tbody>
+<tr><td>-85 dBm or closer to zero</td><td>Excellent</td><td>Everything works unless the cell is crowded</td></tr>
+<tr><td>-86 to -95</td><td>Good</td><td>Video and calls, usually without trouble</td></tr>
+<tr><td>-96 to -105</td><td>Fair</td><td>Works, but slower in inner rooms</td></tr>
+<tr><td>-106 to -115</td><td>Weak</td><td>Breaks in calls and faster battery drain</td></tr>
+<tr><td>Below -115</td><td>Very weak</td><td>About to lose the network</td></tr>
+</tbody>
+</table>
+<p>Carriers can change these limits on their phones, so two handsets side by side may show different bars. Other tables online differ by five or ten. Treat all of them as a rough guide.</p>
+
+<h2>Why is the number negative?</h2>
+<p>The unit compares power with one milliwatt, which is zero on this scale. What reaches your phone is billions of times smaller, so the number falls below zero on every phone.</p>
+<p>The scale is logarithmic. Two rules are enough:</p>
+<figure class="bars"><figcaption>How much power is left if you start at -85 dBm?</figcaption><ul><li><span class="k">-85 dBm</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">100%</span></li><li><span class="k">-88 dBm</span><span class="bar"><i style="inline-size:50%"></i></span><span class="v">Half</span></li><li><span class="k">-95 dBm</span><span class="bar"><i style="inline-size:10%"></i></span><span class="v">A tenth</span></li><li><span class="k">-105 dBm</span><span class="bar"><i style="inline-size:1%"></i></span><span class="v">One hundredth</span></li></ul><p class="note">Pure arithmetic: every 3 dB is about half, every 10 dB is a tenth. Power isn’t speed, so don’t expect speed to fall by the same share.</p></figure>
+<p>That’s why gaining 6 dB by moving to a window matters. It’s four times the power. A difference of one or two dB means nothing.</p>
+
+<h2>RSRP, RSRQ and SINR in plain words</h2>
+<div class="cards">
+<div class="card"><i data-i="signal"></i><strong>RSRP: strength</strong><span>How much of your tower reaches you</span></div>
+<div class="card"><i data-i="gauge"></i><strong>RSRQ: quality</strong><span>Your tower’s share of everything the phone hears</span></div>
+<div class="card"><i data-i="chart"></i><strong>SINR: clarity</strong><span>How far your tower stands above the noise</span></div>
+</div>
+<p>Picture a friend talking to you in a café. Strength is how loud they speak. Clarity is how far their voice rises above everyone else’s. In a noisy room, even shouting may not help.</p>
+<table>
+<thead><tr><th scope="col">Reading</th><th scope="col">Good on Android</th><th scope="col">Poor</th></tr></thead>
+<tbody>
+<tr><td>RSRQ</td><td>-14 or closer to zero</td><td>Below -17</td></tr>
+<tr><td>SINR</td><td>5 or more</td><td>Below 1</td></tr>
+</tbody>
+</table>
+<p>These limits come from the same source file, where SINR is called RSSNR.</p>
+
+<h2>What does asu mean?</h2>
+<p>It’s the same signal on a scale that starts at zero. On 4G, subtract 140 from asu to get dBm, so 43 asu is -97 dBm and 25 asu is -115. If your phone shows dBm, ignore asu. Never compare asu between 3G and 4G, because each generation has its own formula.</p>
+<p>Ratings change with the generation too. On 3G, Mawja expects ten more: excellent starts at -75, and anything below -95 is weak. So -90 is “Fair” on 3G and “Good” on 4G.</p>
+
+<h2>Why is the internet slow with an excellent signal?</h2>
+<p>The number says the tower is near. It doesn’t say how many people share it with you. An RSRP of -80 with a speed of 1 Mbps usually means a crowded cell, interference or a used-up plan. See <a href="/en/blog/weak-internet-full-signal/">slow internet with full signal</a>.</p>
+
+<h2>How do you use dBm to find a better spot?</h2>
+<ol class="steps">
+<li>Pick four places at home, including windows on two different sides.</li>
+<li>Stand in each for half a minute and write down the middle value, not the best one.</li>
+<li>Make sure the phone shows 4G every time. Readings from 3G can’t be compared.</li>
+<li>Run a speed test in the best two. The strongest spot isn’t always the fastest.</li>
+<li>If you use a hotspot, leave the phone there.</li>
+</ol>
+<p>Say the living room reads -108 and the kitchen window -96. That’s 12 dB, about sixteen times the power, and a move from “Weak” to the edge of “Good”.</p>
+<aside class="tip"><p>Hold the phone by its lower half or lay it on a table while you measure. A hand over the top or a metal case can lower the reading.</p></aside>
+
+<h2>Wi-Fi has its own limits</h2>
+<p>Don’t use the 4G table for Wi-Fi. Your router is in the same home, so expect higher numbers. These are the grades Mawja uses, and other apps may differ slightly:</p>
+<ul>
+<li>-55 or closer to zero: excellent.</li>
+<li>-56 to -65: good.</li>
+<li>-66 to -73: fair. High-quality video may stutter.</li>
+<li>Below -73: weak. Think about where the router stands.</li>
+</ul>
+<p>Mawja can measure Wi-Fi <a href="/en/room-signal/">room by room</a>, and there is a separate guide to <a href="/en/blog/router-placement/">the best place for a router</a>.</p>
+
+<h2>What improves the number, and what doesn’t?</h2>
+<div class="can"><div class="yes"><h3>May improve it</h3><ul><li>Moving to a window that faces the tower</li><li>Going up a floor or out to the balcony</li><li>Taking off a metal case</li><li>Trying another carrier that covers your street</li></ul></div><div class="no"><h3>Won’t change it</h3><ul><li>Apps that promise a signal boost</li><li>Stickers behind the phone</li><li>Resetting the whole phone</li><li>Changing DNS or clearing memory</li></ul></div></div>
+<p>Home signal repeaters are real devices, but in many countries you need permission from the carrier or regulator, and a bad installation can disturb the tower. Ask before you buy.</p>
+
+<h2>How do you compare two carriers?</h2>
+<p>Borrow a friend’s SIM and put it in your own phone. Don’t compare two different phones, since their antennas differ. Check the signal at your bed, your sofa and your desk, then run a speed test at noon and again in the evening. Finish with a five-minute call from the weakest room.</p>
+<p>A carrier with a stronger signal and slower evenings has closer towers but more people on them. Choose for the hours when you’re online most.</p>
+<p>When you report a fault, one line will do: “Second floor, 9 pm, 4G, -112 dBm, calls drop.” It tells the technician far more than “two bars”.</p>

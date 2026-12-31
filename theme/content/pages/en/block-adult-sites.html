@@ -1,0 +1,134 @@
+<!--
+{
+ "slug": "block-adult-sites",
+ "title": "Block adult sites on your phone and router, free",
+ "description": "Block adult websites on an Android phone and on every device at home through the router, and stop chosen apps with a PIN. Clear steps and honest limits.",
+ "h1": "Block adult sites on your phone and router",
+ "lead": "One switch for the phone, one setting for the whole home, and a PIN so it stays on.",
+ "shot": [
+  "block",
+  "The Block screen in Mawja with adult sites blocked and a list of apps"
+ ],
+ "related": [
+  "router",
+  "home-quotas",
+  "guide",
+  "data-usage"
+ ],
+ "faq": [
+  {
+   "q": "Does it work in every browser?",
+   "a": "Yes, in browsers that use the phone’s DNS, which is most of them. One with a built-in VPN may get around it. The app marks those “May bypass the block”, so add them to the blocked apps."
+  },
+  {
+   "q": "Does blocking slow the internet down?",
+   "a": "Asking for an address takes a fraction of a second before a page opens. You won’t normally notice, and download speed isn’t affected."
+  },
+  {
+   "q": "What if I forget the PIN?",
+   "a": "Tap “Forgot PIN” on the Block screen. The lock lifts after 24 hours, and restarting the phone starts the count again."
+  },
+  {
+   "q": "Does anyone see what was blocked?",
+   "a": "Mawja sends us nothing. The family DNS service sees the names of requested sites, as any DNS service you use today does."
+  },
+  {
+   "q": "Can my child just uninstall Mawja?",
+   "a": "Yes. Anyone who can open the phone’s settings can remove an app, and the block goes with it. Add the router block and check the phone now and then."
+  },
+  {
+   "q": "Does it work on an iPhone?",
+   "a": "There’s no iPhone version of Mawja. The router block does cover an iPhone while it’s on your home Wi-Fi."
+  }
+ ]
+}
+-->
+<p>To block adult sites, open the Block tab in Mawja and turn on “Block adult sites on this phone”. The app tests the block straight away and tells you whether those sites still open or something is getting around it.</p>
+<p>It covers Wi-Fi and mobile data, once you’ve turned on <a href="/en/guide/">direct control</a>. For the other devices in your home, use the router.</p>
+<aside class="cta"></aside>
+<ul class="facts"><li><i data-i="shield"></i><strong>One switch</strong><span>For the whole phone</span></li><li><i data-i="router"></i><strong>And the router</strong><span>For every device at home</span></li><li><i data-i="lock"></i><strong>A PIN</strong><span>So it stays on</span></li><li><i data-i="check"></i><strong>Tested at once</strong><span>With a plain result</span></li></ul>
+<h2>How does the block work?</h2>
+<p>Every site has a name, and your phone asks a service called DNS for its address before opening it. Mawja points your phone’s “Private DNS” setting at a family service that won’t hand out addresses for adult sites. No address, no page.</p>
+<p>The advantage is reach: <a href="https://android-developers.googleblog.com/2018/04/dns-over-tls-support-in-android-p.html?hl=en">lookups from every app go through the service you set</a>, not those of one browser. Your browsing doesn’t pass through Mawja, and nothing runs in the background reading what you open.</p>
+<p>The app tries three services in order and keeps the first one your network can reach: CleanBrowsing, then Cloudflare, then AdGuard. The first is the broadest. It <a href="https://cleanbrowsing.org/filters">forces safe search, blocks sites used to dodge filters, and also blocks mixed-content sites such as Reddit</a>.</p>
+<h2>Should I block on the phone or the router?</h2>
+<table><thead><tr><th scope="col">Question</th><th scope="col">On the phone</th><th scope="col">On the router</th></tr></thead><tbody>
+<tr><th scope="row">Covers</th><td>This phone</td><td>Everyone on your home Wi-Fi</td></tr>
+<tr><th scope="row">Works on mobile data</th><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">Covers TVs and computers</th><td>No</td><td>Yes</td></tr>
+<tr><th scope="row">Works away from home</th><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">Needs</th><td>Android 11 and direct control</td><td>A router that lets you change DNS</td></tr>
+</tbody></table>
+<p>Use both if you can: the router for the household, and the phone for whoever carries it out of the door.</p>
+<h2>How to protect a child’s phone</h2>
+<ol class="flow"><li><i data-i="down"></i><strong>Install</strong><span>On their phone</span></li><li><i data-i="shield"></i><strong>Turn it on</strong><span>Wait for the test</span></li><li><i data-i="x"></i><strong>Block apps</strong><span>That don’t suit them</span></li><li><i data-i="lock"></i><strong>Lock it</strong><span>With a PIN they don’t know</span></li></ol>
+<ol class="steps">
+<li><a href="/en/download/">Install Mawja</a> on the phone and turn on direct control.</li>
+<li>In Block, turn on the adult site block and wait for “Tested now: they do not open”.</li>
+<li>Add unsuitable apps under “Blocked apps”.</li>
+<li>If the app says a VPN bypasses the block, turn on “Block VPN apps”.</li>
+<li>Tap “Lock with a PIN” and choose four digits or more.</li>
+<li>Repeat the block on your router for the other devices.</li>
+</ol>
+<figure class="phone" data-shot="block" data-alt="Block screen in Mawja with the test result and the PIN button"></figure>
+<h2>How to block for the whole home</h2>
+<p>Sign in to your router from its tab in Mawja and turn on “Block adult sites for the whole home”. The app first checks that your line can reach the filter server. If it can’t, you’ll read “The filter server is unreachable from this line, so nothing changed”, and your internet carries on as before.</p>
+<p>Afterwards, disconnect your devices from Wi-Fi and join again, because the setting applies on reconnection. Change the router page’s password too if it’s still the factory one, or anyone at home can undo the block in a minute.</p>
+<p>What’s possible depends on the model, as the <a href="/en/router/">router page</a> explains. If yours isn’t supported, type the address into its DNS field yourself, following <a href="/en/blog/block-adult-sites-phone-router/">this walkthrough</a>.</p>
+<h2>How do I check that it works?</h2>
+<ul>
+<li>Open the browser your child uses, once on Wi-Fi and once on mobile data, and enter a blocked address.</li>
+<li>Expect the browser’s own “can’t reach this site” page. Mawja doesn’t show a page of its own.</li>
+<li>Open an ordinary site as well, to be sure the internet works.</li>
+<li>Test again after a major phone update or a new browser.</li>
+</ul>
+<p>A site you opened a moment ago may still be stored in the browser. Close it fully or restart the phone before you judge.</p>
+<h2>What can get around the block?</h2>
+<p>No tool is impossible to beat. These are the known gaps:</p>
+<table><thead><tr><th scope="col">Gap</th><th scope="col">How it happens</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">A VPN app</th><td>Some use their own DNS</td><td>Turn on “Block VPN apps”</td></tr>
+<tr><th scope="row">A browser with a built-in VPN</th><td>Opera and Tor, for example</td><td>Add it to “Blocked apps”</td></tr>
+<tr><th scope="row">Changing DNS by hand</th><td>Someone knows the phone’s settings</td><td>Mawja sets it back on its regular check, about every 15 minutes</td></tr>
+<tr><th scope="row">Uninstalling Mawja</th><td>From app settings</td><td>Use the router block and check the phone</td></tr>
+<tr><th scope="row">A network that blocks the filter</th><td>Some offices and hotels</td><td>Internet opens unfiltered, and the app says so</td></tr>
+<tr><th scope="row">Content inside an app</th><td>A picture in a social feed</td><td>Block the whole app if needed</td></tr>
+</tbody></table>
+<p>The fifth row is a deliberate choice. If the filter stayed on where its server can’t be reached, the phone would have no internet at all. So Mawja opens the connection, shows “This network prevents blocking”, and returns to the filter on the first network that allows it.</p>
+<aside class="tip warn"><p>Don’t rely on the phone block alone on a network you don’t know. Look at the Block screen after joining a new one.</p></aside>
+<h2>Does it filter search results and YouTube?</h2>
+<p>A blocked site and a picture in search results are different problems. The first service Mawja tries enforces safe search on Google, Bing and YouTube, which cuts down unsuitable results. If your network can’t reach it and the app picks another, that may differ.</p>
+<p>So check. Search for an everyday word in images, then open the search settings and see whether safe search is locked. Turn it on in the child’s account as well, so it follows them to other devices.</p>
+<p>Social apps are another matter. What they show comes from inside the app, and no DNS filter can sort it. Use the app’s own settings, or block it.</p>
+<h2>How to block whole apps</h2>
+<p>“Blocked apps” stops any app you choose from opening: a game that eats homework time, or a second browser. The app and its data stay on the phone, and it comes back with one tap after the PIN.</p>
+<p>The list leaves out the dialler, settings and home screen, because blocking those would cripple the phone. If you’d like an app to open but stay offline, the <a href="/en/data-usage/">usage screen</a> does that.</p>
+<h2>Example: a home with three children</h2>
+<table><thead><tr><th scope="col">Device</th><th scope="col">Suggested protection</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><th scope="row">A ten-year-old’s phone</th><td>Phone block, PIN, extra browsers blocked</td><td>It leaves the house</td></tr>
+<tr><th scope="row">A shared tablet</th><td>Phone block and router block</td><td>Several people use it</td></tr>
+<tr><th scope="row">A seventeen-year-old’s phone</th><td>Router block, phone block by agreement</td><td>Trust lasts longer than a lock</td></tr>
+<tr><th scope="row">TV and computer</th><td>Router block</td><td>Mawja doesn’t run on them</td></tr>
+</tbody></table>
+<p>Start with the router, since it covers everyone in a minute, then do the phones one by one. A <a href="/en/home-quotas/">bedtime for the internet</a> helps as well.</p>
+<figure class="phone" data-shot="house" data-alt="People and devices at home in Mawja with each person’s usage"></figure>
+<h2>What if I forget the PIN?</h2>
+<p>The PIN has 4 to 12 digits and protects the Block screen only. It doesn’t lock the phone or the rest of the app. Six digits are harder to guess than four and take a second longer.</p>
+<p>Tap “Forgot PIN” and the lock lifts after 24 hours. Changing the phone’s date won’t speed it up, and a restart begins the wait again. The delay is there on purpose: you get a way out, and a child doesn’t get a quick one.</p>
+<h2>A normal site stopped opening. Why?</h2>
+<p>Family filters sometimes block a harmless site by mistake, and the first service blocks mixed-content sites on purpose. Turn the block off for a moment and try again. If the site opens, the filter was the cause. Remember to turn the block back on.</p>
+<h2>What do the messages mean?</h2>
+<table><thead><tr><th scope="col">Message</th><th scope="col">Meaning</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">Tested now: they do not open</th><td>The block works</td><td>Nothing</td></tr>
+<tr><th scope="row">This VPN bypasses the block</th><td>It uses its own server</td><td>Turn it off or block VPN apps</td></tr>
+<tr><th scope="row">This network prevents blocking</th><td>The filter server can’t be reached here</td><td>Try another network or mobile data</td></tr>
+<tr><th scope="row">The filter can’t be reached on this network</th><td>It failed to start</td><td>Change network and try again</td></tr>
+<tr><th scope="row">This VPN rejects the filter, so sites will not open through it</th><td>The two conflict</td><td>Turn one of them off</td></tr>
+<tr><th scope="row">The phone rejected this change</th><td>Direct control isn’t running</td><td>Enable it and try again</td></tr>
+</tbody></table>
+<h2>Is this the right tool for me?</h2>
+<div class="can"><div class="yes"><h3>It suits you if</h3><ul><li>You want to protect yourself or a young child from accidental finds</li><li>You want something free, with no account or special browser</li><li>You have an Android 11 phone and a router you can sign in to</li></ul></div><div class="no"><h3>It isn’t enough if</h3><ul><li>You want to see what your child opens, because Mawja doesn’t monitor or record</li><li>Your child knows phone settings well and nobody checks</li><li>You want to manage it remotely from your own phone</li></ul></div></div>
+<p>For those last three, a family control tool from the system’s maker fits better, such as Google’s Family Link. You can still add the router block.</p>
+<aside class="tip"><p>A filter helps, but it doesn’t replace a conversation. Tell your children it’s there and why. That alone reduces attempts to get around it.</p></aside>
+<h2>Can I do it without Mawja?</h2>
+<p>Yes. In Android’s network settings, open Private DNS and enter <code dir="ltr">family-filter-dns.cleanbrowsing.org</code>. It’s the same setting Mawja writes, and it’s enough if you’re filtering your own phone. Your internet provider may also offer a family filter for the whole line, so ask.</p>
+<p>Mawja adds the test, the PIN, app and VPN blocking, and a check that restores the filter if it’s changed. When you turn the block off, DNS goes back to automatic.</p>

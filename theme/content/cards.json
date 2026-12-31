@@ -1,0 +1,332 @@
+[
+ {
+  "icon": "wave",
+  "ar": {
+   "title": "أهلًا بك في موجة",
+   "text": "الهاتف والواي فاي والراوتر من مكان واحد، بلا إعلانات ولا حساب."
+  },
+  "en": {
+   "title": "Welcome to Mawja",
+   "text": "Your phone, Wi-Fi and router in one place. No ads, no account."
+  }
+ },
+ {
+  "icon": "owner",
+  "ar": {
+   "title": "م. خالد ادريس",
+   "text": "خبير ذكاء اصطناعي (AI) وتحسين محركات البحث (SEO)، وصاحب تطبيقي موجة ودلو."
+  },
+  "en": {
+   "title": "Eng. Khaled Idrees",
+   "text": "AI and SEO expert, and the maker of Mawja and Dalw."
+  }
+ },
+ {
+  "icon": "check",
+  "ar": {
+   "title": "من مدفوع إلى مجاني",
+   "text": "أكثر من 7 سنوات في التسويق الرقمي، وأكثر من 90 موقعًا.\n\nأعمل على تحويل التطبيقات المدفوعة المليئة بالإعلانات إلى تطبيقات مجانية ونظيفة."
+  },
+  "en": {
+   "title": "From paid to free",
+   "text": "More than 7 years in digital marketing and over 90 websites.\n\nI work on turning paid, ad-filled apps into free, clean ones."
+  }
+ },
+ {
+  "icon": "heart",
+  "ar": {
+   "title": "زكاة علمي وعن روح والدتي",
+   "text": "هذا التطبيق وكل تطبيق مجاني أصنعه زكاة عن علمي، وعن روح والدتي جهيدة السوادي رحمها الله.\n\nاللهم اغفر لها وارحمها، واجعل قبرها روضة من رياض الجنة."
+  },
+  "en": {
+   "title": "My zakat, and for my mother",
+   "text": "This app, and every free app I make, is the zakat of my knowledge and is for the soul of my mother, Jahida Al-Sawadi, may God have mercy on her.\n\nO God, forgive her, have mercy on her, and make her grave a garden of Paradise."
+  }
+ },
+ {
+  "icon": "support",
+  "ar": {
+   "title": "ادعم موجة",
+   "text": "موجة مجاني. إن أفادك فادعمه بـ 5 دولارات أو بما تقدر عليه، عبر شام كاش داخل سوريا أو باي بال خارجها."
+  },
+  "en": {
+   "title": "Support Mawja",
+   "text": "Mawja is free. If it helped you, support it with $5 or whatever you can, through Sham Cash inside Syria or PayPal elsewhere."
+  }
+ },
+ {
+  "icon": "share",
+  "ar": {
+   "title": "ما عندك مبلغ؟",
+   "text": "لا مشكلة أبدًا. يكفي أن تدعو لوالدتي، وإن استفدت من التطبيق فانشره."
+  },
+  "en": {
+   "title": "Nothing to give?",
+   "text": "That is perfectly fine. A prayer for my mother is enough, and if the app helped you, share it."
+  }
+ },
+ {
+  "icon": "cell",
+  "ar": {
+   "title": "ثبّت شبكتك على 4G",
+   "text": "اختر «فقط 4G» أو «فقط 5G» لكل شريحة بضغطة واحدة."
+  },
+  "en": {
+   "title": "Lock to 4G or 5G",
+   "text": "Pick “4G only” or “5G only” for each SIM with one tap."
+  }
+ },
+ {
+  "icon": "call",
+  "ar": {
+   "title": "نت سريع والمكالمات تصل",
+   "text": "وضع «نت 4G ومكالمات» ينزل إلى 3G وقت المكالمة، ثم يعود إلى 4G وحده."
+  },
+  "en": {
+   "title": "Fast data, calls still arrive",
+   "text": "“4G + calls” drops to 3G for a call, then goes back to 4G by itself."
+  }
+ },
+ {
+  "icon": "hold",
+  "ar": {
+   "title": "اختيارك لا يتبدّل",
+   "text": "إن غيّر الهاتف نوع الشبكة وحده، أعاده موجة كما اخترت."
+  },
+  "en": {
+   "title": "Your choice stays",
+   "text": "If the phone changes the network type by itself, Mawja puts your choice back."
+  }
+ },
+ {
+  "icon": "sim",
+  "ar": {
+   "title": "شريحتان، ضغطة واحدة",
+   "text": "بدّل شريحة الإنترنت من الشاشة الأولى."
+  },
+  "en": {
+   "title": "Two SIMs, one tap",
+   "text": "Switch the SIM used for internet from the home screen."
+  }
+ },
+ {
+  "icon": "speed",
+  "ar": {
+   "title": "قِس سرعة الشريحة",
+   "text": "لكل شريحة قياسها، ولو كان الواي فاي يعمل. ترى حجم البيانات قبل أن تبدأ."
+  },
+  "en": {
+   "title": "Test each SIM's speed",
+   "text": "Every SIM gets its own test, even while Wi-Fi is on. You see the data cost first."
+  }
+ },
+ {
+  "icon": "compare",
+  "ar": {
+   "title": "أي وضع أسرع عندك؟",
+   "text": "يجرّب 4G و5G و3G في مكانك، ويقول لك الأسرع، ثم يعود الهاتف إلى وضعه."
+  },
+  "en": {
+   "title": "Which mode is fastest here?",
+   "text": "Tries 4G, 5G and 3G where you are, names the fastest, then puts your phone back."
+  }
+ },
+ {
+  "icon": "search",
+  "ar": {
+   "title": "أين المشكلة؟",
+   "text": "فحص سريع يقول لك: من الهاتف، أو الراوتر، أو شركة الإنترنت، أو VPN."
+  },
+  "en": {
+   "title": "Where is the problem?",
+   "text": "A quick check tells you: the phone, the router, your provider or a VPN."
+  }
+ },
+ {
+  "icon": "fix",
+  "ar": {
+   "title": "تحسين بلمسة",
+   "text": "يجدّد الاتصال ويصلح ما يقدر عليه، ثم يعرض الفرق قبل وبعد."
+  },
+  "en": {
+   "title": "Improve in one tap",
+   "text": "Renews the connection, fixes what it can, then shows before and after."
+  }
+ },
+ {
+  "icon": "log",
+  "ar": {
+   "title": "سجل الانقطاع",
+   "text": "متى انقطع النت وكم دام، في تقرير ترسله إلى شركة الإنترنت."
+  },
+  "en": {
+   "title": "Outage log",
+   "text": "When the internet dropped and for how long, in a report for your provider."
+  }
+ },
+ {
+  "icon": "wifi",
+  "ar": {
+   "title": "فحص الواي فاي",
+   "text": "يفحص 46 بندًا للسرعة والثبات. المشاكل أولًا، ومع كل مشكلة حلّها."
+  },
+  "en": {
+   "title": "Wi-Fi check",
+   "text": "Checks 46 things that affect speed and stability. Problems first, each with its fix."
+  }
+ },
+ {
+  "icon": "rooms",
+  "ar": {
+   "title": "أي غرفة إشارتها ضعيفة؟",
+   "text": "امشِ في البيت وقِس كل غرفة، فتعرف أين تضع الراوتر."
+  },
+  "en": {
+   "title": "Which room is weak?",
+   "text": "Walk around and measure each room, so you know where the router should go."
+  }
+ },
+ {
+  "icon": "qr",
+  "ar": {
+   "title": "شارك الواي فاي برمز",
+   "text": "يصوّر الضيف الرمز فيتصل، بلا كتابة كلمة السر."
+  },
+  "en": {
+   "title": "Share Wi-Fi with a code",
+   "text": "Guests scan it and connect, with no password to type."
+  }
+ },
+ {
+  "icon": "router",
+  "ar": {
+   "title": "ادخل إلى الراوتر",
+   "text": "من التطبيق مباشرة، بكلمة سر صفحة الراوتر. غالبًا مكتوبة على ملصقه."
+  },
+  "en": {
+   "title": "Open your router",
+   "text": "Right from the app, with the router page password. It is often on its label."
+  }
+ },
+ {
+  "icon": "tune",
+  "ar": {
+   "title": "صحّح إعدادات الراوتر",
+   "text": "يقرأ الإعدادات ويقترح الأفضل، وتقدر أن ترجع عمّا تغيّر. ما يقدر عليه يختلف حسب الموديل."
+  },
+  "en": {
+   "title": "Tune the router",
+   "text": "Reads the settings, suggests better ones, and lets you undo. What it can do depends on the model."
+  }
+ },
+ {
+  "icon": "lock",
+  "ar": {
+   "title": "غيّر كلمات السر",
+   "text": "كلمة سر الواي فاي، وكلمة سر المصنع لصفحة الراوتر."
+  },
+  "en": {
+   "title": "Change the passwords",
+   "text": "The Wi-Fi password, and the factory password of the router page."
+  }
+ },
+ {
+  "icon": "devices",
+  "ar": {
+   "title": "من على شبكتك؟",
+   "text": "ترى كل جهاز متصل ونوعه، وتوقف من لا تعرفه في الراوترات المدعومة."
+  },
+  "en": {
+   "title": "Who is on your network?",
+   "text": "See each connected device and its type, and block strangers on supported routers."
+  }
+ },
+ {
+  "icon": "people",
+  "ar": {
+   "title": "حصة لكل شخص",
+   "text": "حد بالغيغا لكل فرد، ووقت نوم يتوقف فيه النت."
+  },
+  "en": {
+   "title": "A share for each person",
+   "text": "A gigabyte limit for each person, and a bedtime when the internet stops."
+  }
+ },
+ {
+  "icon": "link",
+  "ar": {
+   "title": "اربط هواتف البيت",
+   "text": "إن لم يعدّ الراوتر الاستهلاك، يعدّ كل هاتف أندرويد نفسه بموافقة صاحبه."
+  },
+  "en": {
+   "title": "Link phones at home",
+   "text": "If the router cannot count usage, each Android phone counts its own, with its owner's consent."
+  }
+ },
+ {
+  "icon": "usage",
+  "ar": {
+   "title": "أي تطبيق يسحب باقتك؟",
+   "text": "استهلاك كل تطبيق اليوم وهذا الشهر، على البيانات والواي فاي."
+  },
+  "en": {
+   "title": "Which app eats your data?",
+   "text": "Usage per app, today and this month, on mobile data and Wi-Fi."
+  }
+ },
+ {
+  "icon": "only",
+  "ar": {
+   "title": "النت لتطبيقاتك المهمة",
+   "text": "اختر من يستعمل النت، ويتوقف عن الباقي. وضع حدًّا يوميًا للبيانات."
+  },
+  "en": {
+   "title": "Internet for what matters",
+   "text": "Choose which apps may use the internet and pause the rest. Set a daily data limit too."
+  }
+ },
+ {
+  "icon": "shield",
+  "ar": {
+   "title": "احمِ بيتك",
+   "text": "احجب المواقع الإباحية من الهاتف، ومن الراوتر إن كان يسمح."
+  },
+  "en": {
+   "title": "Protect your home",
+   "text": "Block adult sites on the phone, and on the router if it allows."
+  }
+ },
+ {
+  "icon": "pin",
+  "ar": {
+   "title": "امنع تطبيقات واقفلها",
+   "text": "اختر التطبيقات الممنوعة، وضع رمزًا لا يفتح المنع إلا به."
+  },
+  "en": {
+   "title": "Block apps and lock it",
+   "text": "Choose the blocked apps, and set a PIN that is needed to unblock them."
+  }
+ },
+ {
+  "icon": "control",
+  "ar": {
+   "title": "التحكم المباشر مرة واحدة",
+   "text": "تغيير نوع الشبكة ومنع التطبيقات يحتاجان تفعيلًا من داخل موجة، على أندرويد 11 فأحدث، بلا روت ولا تطبيق آخر."
+  },
+  "en": {
+   "title": "Direct control, set up once",
+   "text": "Changing the network type and blocking apps need a one-time setup inside Mawja, on Android 11 or later. No root, no other app."
+  }
+ },
+ {
+  "icon": "privacy",
+  "ar": {
+   "title": "بياناتك تبقى عندك",
+   "text": "لا حساب ولا خادم يجمع بياناتك، والكود منشور لمن يريد فحصه."
+  },
+  "en": {
+   "title": "Your data stays with you",
+   "text": "No account and no server collecting your data. The code is public for anyone to check."
+  }
+ }
+]

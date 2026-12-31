@@ -1,0 +1,88 @@
+<!--
+{"title": "What is wireless debugging on Android? Is it safe?", "slug": "wireless-debugging", "lang": "en", "description": "What wireless debugging does on Android, how to turn it on and off, what the pairing code is for, when it’s risky, and how to remove a paired device.", "h1": "What is wireless debugging on Android, and is it safe to turn on?", "category": "Protection and data", "faq": [{"q": "Does wireless debugging need root?", "a": "No. It has been an official developer option since Android 11, and it doesn’t change the phone’s system."}, {"q": "Does it use my data plan?", "a": "No. The connection stays inside your Wi-Fi network. It even works on Wi-Fi with no internet."}, {"q": "Why does it turn itself off?", "a": "Android usually switches it off when you restart the phone or leave the Wi-Fi network. That’s a safety measure, not a fault."}, {"q": "Is a device still paired after I turn it off?", "a": "Usually, yes. The switch ends the connection, but the device stays on the paired list until you forget it or revoke all authorizations."}, {"q": "My bank app won’t open since I turned it on. Why?", "a": "Some bank apps refuse to run while developer options are on. Turn those off while you use the app, then on again if you need them."}], "related": ["guide", "4g-only", "troubleshooting", "open-source"]}
+-->
+<p>Wireless debugging is an official option in Android 11 and newer. It lets a computer or app that you pair with a code send commands to your phone over Wi-Fi. You’ll find it in Developer options. It’s safe as long as you’re the one typing the code, and dangerous if you give that code to someone else.</p>
+<aside class="cta"></aside>
+
+<h2>What does wireless debugging actually do?</h2>
+<p>App developers use a tool called ADB to test their work on real phones. It used to need a cable, until Android 11 added a wireless way. Whatever connects through it can do more than a normal app: change protected settings, install and remove apps, and read system information.</p>
+<p>That’s why some tools for ordinary users rely on it too, Mawja among them. Android won’t let a normal app change the network type. This door allows it, with your permission.</p>
+<ul class="facts"><li><i data-i="phone"></i><strong>Android 11</strong><span>Or newer</span></li><li><i data-i="wifi"></i><strong>A Wi-Fi network</strong><span>Internet not required</span></li><li><i data-i="key"></i><strong>A pairing code</strong><span>Shown on your own screen</span></li><li><i data-i="lock"></i><strong>No root</strong><span>An official option</span></li></ul>
+
+<h2>How do you turn on wireless debugging?</h2>
+<p>These are the general steps, in line with <a href="https://developer.android.com/tools/adb" rel="nofollow">Android’s documentation</a>:</p>
+<ol class="steps">
+<li>Open Settings, then About phone. On Samsung, also open Software information.</li>
+<li>Tap Build number seven times, until Android says you’re a developer.</li>
+<li>Connect to a Wi-Fi network you trust.</li>
+<li>Open Developer options, near the end of Settings or inside System.</li>
+<li>Turn on Wireless debugging and allow it on this network.</li>
+<li>Tap the words Wireless debugging to open its page, then choose “Pair device with pairing code”.</li>
+</ol>
+<p>You’ll see a six-digit code with an address and a port. Type the code into the program or app you’re pairing. You won’t need to repeat this every time.</p>
+<h3>On Xiaomi and similar phones</h3>
+<p>The line to tap may carry the system’s name, such as MIUI version or OS version, in place of Build number. Some of these phones also ask for an extra switch called USB debugging (Security settings).</p>
+
+<h2>Who needs it, and who doesn’t?</h2>
+<p>It’s useful if you build apps, or use a trusted tool that needs wider access. You don’t need it to move photos, mirror your screen or speed up your phone. If a video tells you it “makes the phone faster” or “boosts signal”, the video is wrong. It’s a door for commands and changes nothing by itself.</p>
+
+<h2>How does Mawja use it?</h2>
+<p>The app takes you to the right screen at each step, and you type the code into a notification without closing that screen:</p>
+<figure class="phone" data-shot="setup3" data-alt="Three setup steps in Mawja: developer mode, Wi-Fi connection and activation code"></figure>
+<p>After that, the network type and app blocking buttons work, including <a href="/en/4g-only/">4G only</a>. There’s no computer and no helper app. The full walkthrough is in the <a href="/en/guide/">setup guide</a>. If you don’t need those buttons, leave it off. Speed tests, the Wi-Fi check and the router tools work without it.</p>
+
+<h2>Is wireless debugging dangerous?</h2>
+<p>The option isn’t a security hole, but it is a powerful key. What matters is who holds it:</p>
+<div class="can"><div class="yes"><h3>Normal use</h3><ul><li>You opened the screen and typed the code</li><li>You’re on your home Wi-Fi</li><li>You know where the program came from</li><li>You turn it off when you’re done</li></ul></div><div class="no"><h3>Warning signs</h3><ul><li>Someone asks for the code by phone or message</li><li>A site promises a prize once you turn it on</li><li>You’re on café or hotel Wi-Fi</li><li>A paired device has a name you don’t know</li></ul></div></div>
+<aside class="tip warn"><p>No bank, carrier or support desk needs your pairing code. Anyone who asks for it wants control of your phone. Hang up and turn off Developer options.</p></aside>
+
+<h2>What does “Always allow on this network” mean?</h2>
+<p>The first time, Android asks whether you trust the Wi-Fi you’re on. If you tick that box, it won’t ask again there. Do this at home only. The same documentation says Android 17 can connect to paired devices automatically on trusted networks, so the choice matters more now.</p>
+
+<h2>How do you turn it off and remove paired devices?</h2>
+<ol class="steps">
+<li>Open the Wireless debugging page and look at Paired devices.</li>
+<li>Tap one you no longer use and choose Forget.</li>
+<li>Go back and turn off the main switch.</li>
+<li>To clear them all, use the option in Developer options that revokes debugging authorizations.</li>
+<li>Turn off Developer options with the switch at the top of its page.</li>
+</ol>
+<p>If you turned it on for Mawja, first tap “Turn off direct control” in the app’s settings. The network buttons go back to “Not enabled” and everything else keeps working.</p>
+
+<h2>What happens after a restart?</h2>
+<p>Finding it switched off is normal. You don’t have to pair again. Join Wi-Fi and switch it back on. In Mawja, one tap may be enough. If you use it often, add its tile to Quick Settings from “Quick settings developer tiles”.</p>
+
+<h2>Common problems and fixes</h2>
+<table>
+<thead><tr><th scope="col">Problem</th><th scope="col">Cause</th><th scope="col">Fix</th></tr></thead>
+<tbody>
+<tr><td>The option isn’t there</td><td>Android 10 or older</td><td>There’s no official wireless way. Use a cable and a computer</td></tr>
+<tr><td>It’s greyed out</td><td>No Wi-Fi</td><td>Join any network, even another phone’s hotspot</td></tr>
+<tr><td>The code is refused</td><td>It changed when you closed the screen</td><td>Open it again and type the one shown now</td></tr>
+<tr><td>It pairs but won’t connect</td><td>A VPN, or a network that isolates devices</td><td>Turn the VPN off or try another network</td></tr>
+<tr><td>Developer options vanished</td><td>Switched off, or a system update</td><td>Tap Build number seven times again</td></tr>
+</tbody>
+</table>
+<p>For messages you see in Mawja itself, see <a href="/en/troubleshooting/">troubleshooting</a>.</p>
+
+<h2>Could someone have used it against you?</h2>
+<p>No single screen shows a full history, but these checks catch most cases:</p>
+<ul>
+<li><strong>Developer options are on</strong> and you never turned them on. Ask whoever repaired or set up your phone.</li>
+<li><strong>An unknown name</strong> under Paired devices.</li>
+<li><strong>An app you don’t recognize,</strong> above all one with accessibility or device admin access.</li>
+<li><strong>A notification</strong> saying wireless debugging is connected when you didn’t start it.</li>
+</ul>
+<p>If you find one of these, turn off Wi-Fi first. Then revoke the authorizations, remove the app, and change your Google password from another device. If you bank on that phone, call your bank.</p>
+
+<h2>USB debugging, wireless debugging and root</h2>
+<div class="cards">
+<div class="card"><i data-i="plug"></i><strong>USB debugging</strong><span>The same access, through a cable and a computer</span></div>
+<div class="card"><i data-i="wifi"></i><strong>Wireless debugging</strong><span>No cable, with a pairing code</span></div>
+<div class="card"><i data-i="alert"></i><strong>Root</strong><span>Opens the whole system and may void the warranty</span></div>
+</div>
+<p>The first two are doors to the same room. The third takes the walls down, and nobody needs that just to stay on 4G.</p>
+
+<h2>Should you leave it on?</h2>
+<p>Not if you aren’t using it. If a daily tool depends on it, keep it to your home network and look at the paired list once a month. Any app that asks for this much access should tell you who made it. It helps if the code is public, as it is for <a href="/en/open-source/">Mawja</a>.</p>
+<p>Setting it up for a parent? Do it beside them, never over the phone, and teach them one sentence: “I don’t read codes to anyone.”</p>

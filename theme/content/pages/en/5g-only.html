@@ -1,0 +1,133 @@
+<!--
+{
+ "slug": "5g-only",
+ "title": "5G only on Android, and when to choose 5G/4G instead",
+ "description": "Lock Android to 5G, or to 5G with 4G, on each SIM without root. Why 5G alone fails with so many operators, and when turning 5G off is the better move.",
+ "h1": "Lock 5G, alone or with 4G",
+ "lead": "Try 5G by itself or keep 4G beside it. If it can’t connect here, your phone goes back.",
+ "shot": [
+  "hold",
+  "5G/4G + calls selected on the first SIM in Mawja"
+ ],
+ "related": [
+  "4g-only",
+  "sim-speed-test",
+  "two-sims",
+  "guide"
+ ],
+ "faq": [
+  {
+   "q": "Why did my internet vanish on 5G only?",
+   "a": "Your network most likely needs 4G alongside 5G. Mawja returns to the previous mode by itself; pick “5G/4G + calls” after that."
+  },
+  {
+   "q": "How do I know if my 5G is standalone?",
+   "a": "Ask your operator, or try “5G only” somewhere with a good signal. If you see “Locked and connected” and pages load, it’s standalone there."
+  },
+  {
+   "q": "Can it add 5G to a 4G phone?",
+   "a": "No. The phone’s own hardware has to support it. Once direct control is on, Mawja hides modes your phone says it can’t use."
+  },
+  {
+   "q": "How do I turn 5G off for good?",
+   "a": "Tap More, then “No 5G”. The phone stays on 4G and below, and calls work as usual."
+  },
+  {
+   "q": "Do I need a new SIM for 5G?",
+   "a": "That depends on your operator. Ask about three things together: the SIM, the plan and coverage at your address."
+  },
+  {
+   "q": "Does the lock survive a restart?",
+   "a": "Your choice is saved, but direct control may need Wi-Fi or one tap before it takes effect again."
+  }
+ ]
+}
+-->
+<p>To lock 5G on Android, choose “5G/4G + calls” in Mawja. Your phone takes 5G where it exists, falls back to 4G where it doesn’t, and calls still reach you. For most people that’s the right setting.</p>
+<p>“5G only” is for operators that run standalone 5G with solid coverage around you. Elsewhere the internet disappears, and the app takes you back to where you were.</p>
+<aside class="cta"></aside>
+<ul class="facts"><li><i data-i="sim"></i><strong>Per SIM</strong><span>Choose for each one</span></li><li><i data-i="bolt"></i><strong>Four modes</strong><span>That include 5G</span></li><li><i data-i="undo"></i><strong>Falls back</strong><span>If it can’t connect</span></li><li><i data-i="x"></i><strong>“No 5G”</strong><span>For when 5G is the problem</span></li></ul>
+<h2>Why does “5G only” fail for so many people?</h2>
+<p>There are two kinds of 5G, and your phone shows the same icon for both:</p>
+<div class="cards"><div class="card"><i data-i="globe"></i><strong>Standalone (SA)</strong><span>Its own radios and its own core, separate from 4G. “5G only” works here</span></div><div class="card"><i data-i="link"></i><strong>Non-standalone (NSA)</strong><span>New 5G radios on top of the 4G network. Close 4G and 5G goes with it</span></div></div>
+<p>The second kind is quicker and cheaper to build. <a href="https://www.bipt.be/consumers/faq/what-is-the-difference-between-5g-standalone-5g-sa-and-5g-non-standalone-5g-nsa">Belgium’s telecom regulator</a> notes that most users won’t notice which one they’re on. You do notice when you try to lock a phone to 5G alone.</p>
+<p>If yours is the second kind, that isn’t a fault in your phone, your SIM or the app.</p>
+<h2>Which 5G modes are there?</h2>
+<table><thead><tr><th scope="col">Mode</th><th scope="col">What it allows</th><th scope="col">Internet</th><th scope="col">Calls</th></tr></thead><tbody>
+<tr><th scope="row">5G/4G + calls</th><td>Every network</td><td>Brought back to 4G or 5G after a drop</td><td>Get through</td></tr>
+<tr><th scope="row">5G + calls</th><td>Everything except 4G</td><td>Brought back to 5G</td><td>Get through on 3G or 2G, where they exist</td></tr>
+<tr><th scope="row">4G and 5G</th><td>Those two only</td><td>Never drops to 3G</td><td>May not arrive without VoLTE</td></tr>
+<tr><th scope="row">5G only</th><td>Just 5G</td><td>Standalone or nothing</td><td>May not arrive</td></tr>
+<tr><th scope="row">No 5G</th><td>4G and below</td><td>Mostly on 4G</td><td>Get through</td></tr>
+</tbody></table>
+<p>The first sits right under the SIM. The rest are behind “More”, because most people don’t need them. “5G + calls” needs Android 12 or newer.</p>
+<h2>Which one should I choose?</h2>
+<table><thead><tr><th scope="col">Your situation</th><th scope="col">Mode</th></tr></thead><tbody>
+<tr><th scope="row">I get 5G in some places only</th><td>5G/4G + calls</td></tr>
+<tr><th scope="row">My operator says its network is standalone</th><td>Try 5G only</td></tr>
+<tr><th scope="row">The 5G icon shows but the internet is slower or cuts out</th><td>No 5G, then test again</td></tr>
+<tr><th scope="row">My battery runs down faster since I got 5G</th><td>No 5G for a day, then compare</td></tr>
+<tr><th scope="row">I’m not sure</th><td>Auto, then compare speeds</td></tr>
+</tbody></table>
+<h2>How to lock 5G step by step</h2>
+<ol class="flow"><li><i data-i="info"></i><strong>Confirm</strong><span>Phone and plan</span></li><li><i data-i="key"></i><strong>Set up</strong><span>Just once</span></li><li><i data-i="sim"></i><strong>Choose</strong><span>Under the SIM</span></li><li><i data-i="gauge"></i><strong>Measure</strong><span>Where you sit</span></li></ol>
+<ol class="steps">
+<li>Make sure your phone and plan both include 5G, and that it reaches your address.</li>
+<li><a href="/en/guide/">Turn on direct control</a> once. It needs Android 11 or newer and a Wi-Fi connection at that moment.</li>
+<li>Under the SIM, tap “5G/4G + calls”. Tap “More” to see “5G only” and “No 5G”.</li>
+<li>Wait up to 45 seconds. Searching takes a while on a weak signal.</li>
+<li>When it says “Locked and connected”, <a href="/en/sim-speed-test/">compare the modes</a> to see which is quicker in your spot.</li>
+</ol>
+<figure class="phone" data-shot="modes" data-alt="Network mode buttons for a SIM in Mawja with the status line underneath"></figure>
+<h2>How can I tell if my 5G is standalone?</h2>
+<p>The icon won’t tell you. This two-minute test will:</p>
+<ol class="steps">
+<li>Go somewhere with a good 5G signal and turn Wi-Fi off.</li>
+<li>Choose “5G only” and wait for the result.</li>
+<li>If you get “Locked and connected” and a page opens, the network is standalone in that place.</li>
+<li>If you get “No network here in this mode, went back”, it needs 4G or doesn’t reach you.</li>
+</ol>
+<p>Either answer is useful. A standalone result means you can lock 5G there when you like, and the other means 5G and 4G should stay together.</p>
+<p>Repeat it in a second location before you decide. An operator can run both kinds in different cities. If you call support, ask a precise question: “Is 5G in my area standalone, and is my plan allowed on it?”</p>
+<aside class="tip warn"><p>Calls may not reach you during this test. Pick a quiet moment, then return to a mode that ends in “+ calls”.</p></aside>
+<h2>When is turning 5G off the better answer?</h2>
+<p>At the edge of 5G coverage your phone keeps joining it and leaving it. The icon comes and goes, and pages stall each time. In that same spot 4G may be strong and calm.</p>
+<p>Use “No 5G” for a day at home or at work. If the stalling stops, leave it there. If nothing changes, 5G isn’t your problem: tap Auto and start with the <a href="/en/quick-check/">quick check</a>.</p>
+<figure class="phone" data-shot="compare" data-alt="Mode comparison in Mawja where 4G only beats Auto on 5G"></figure>
+<p>In this example from the app, Auto sat on 5G and was slower than 4G alone. A newer icon doesn’t promise a higher number.</p>
+<h2>Why does 5G keep appearing and disappearing?</h2>
+<ul>
+<li><strong>You’re at the edge.</strong> It drops in one room and returns by the window. Use “5G/4G + calls” or “No 5G”.</li>
+<li><strong>Battery saving.</strong> Some phones may switch 5G off when the battery is low. Charge up and try again before blaming the network.</li>
+<li><strong>Your plan.</strong> If 5G never shows anywhere, ask your operator whether the plan includes it.</li>
+<li><strong>The other SIM.</strong> Some phones run 5G on one SIM at a time. See <a href="/en/two-sims/">two SIMs</a>.</li>
+</ul>
+<h2>What happens to calls on 5G?</h2>
+<p>“5G only” shuts off 4G, 3G and 2G together. <a href="https://www.ericsson.com/en/reports-and-papers/white-papers/voice-and-video-calling-over-lte--securing-high-quality-communication-services-over-ip-networks">Ericsson points out</a> that standalone 5G has no standard fallback to 3G for voice, so your operator has to carry calls over data. If your line doesn’t have that, the phone won’t ring.</p>
+<p>Keep this mode for testing, or for a device that only shares internet. On the phone you carry, choose one with “+ calls”. The app shows “Calls may not reach you in this mode” under every mode with that risk.</p>
+<h2>Does locking 5G make the internet faster?</h2>
+<p>It doesn’t raise the network’s speed or your plan’s. It stops the phone sliding to a slower network while good 5G is available.</p>
+<div class="can"><div class="yes"><h3>You may notice a difference if</h3><ul><li>Your phone often moves between 5G and 3G</li><li>5G is strong where you sit but the phone clings to something else</li><li>You end up on a slower network after every call</li></ul></div><div class="no"><h3>You won’t notice one if</h3><ul><li>The phone already stays on 5G</li><li>Your plan has a speed cap</li><li>The tower is crowded in the evening</li><li>5G is weak in your home</li></ul></div></div>
+<h2>What does “5G + calls” do exactly?</h2>
+<p>It’s for people on standalone 5G who still want to be reachable. 3G and 2G stay open for a call, and the phone is brought back to 5G afterwards. If that fails, the app tells you when it’ll try again: after 3 minutes, then 10, 20, 30, and hourly from there.</p>
+<p>The gaps are deliberate. Each attempt interrupts your internet for a few seconds, so asking every minute would do more harm than good. Nothing is attempted during a call or while you’re on Wi-Fi.</p>
+<h2>Before you pay for a 5G plan</h2>
+<p>Ask for a trial, or borrow a friend’s SIM. Set “5G/4G + calls”, then run the “Light” speed test twice at home and twice at work. Four tests use 80 MB at most, since each stops at 20 MB.</p>
+<p>Then ask yourself two things: how often did you see 5G, and was its number really higher than 4G’s? If the phone spent most of its time on 4G, the dearer plan won’t give you much yet. <a href="/en/blog/4g-vs-5g/">4G vs 5G</a> covers the differences.</p>
+<h2>What do the messages mean?</h2>
+<table><thead><tr><th scope="col">Message</th><th scope="col">Likely cause</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">No 5G without 4G here, trying again</th><td>Non-standalone network</td><td>Choose 5G/4G + calls</td></tr>
+<tr><th scope="row">No network here in this mode, went back</th><td>The SIM couldn’t connect</td><td>Nothing, your old mode is back</td></tr>
+<tr><th scope="row">This network is not available here now</th><td>The phone stayed elsewhere</td><td>Try an open spot</td></tr>
+<tr><th scope="row">The phone changed it, your choice is back</th><td>The phone reset the mode</td><td>Nothing</td></tr>
+<tr><th scope="row">The phone keeps changing this mode</th><td>The phone or operator blocks it</td><td>Pick another mode</td></tr>
+<tr><th scope="row">Needs Android 11 or newer</th><td>No direct control on this phone</td><td>Try the phone’s own menu</td></tr>
+</tbody></table>
+<h2>Can I do this without Mawja?</h2>
+<ul>
+<li><strong>Phone settings.</strong> The preferred network type under SIM settings normally lets you turn 5G on or off. For many people that’s enough.</li>
+<li><strong>The hidden menu.</strong> Dial <code dir="ltr">*#*#4636#*#*</code>. Some phones show an “NR only” choice, and others have removed it.</li>
+<li><strong>A window.</strong> Moving to the side of the building that faces the tower can change 5G reception more than any setting.</li>
+</ul>
+<p>If your phone’s own switch does the job, use it and skip the rest.</p>
+<p>What Mawja adds is a mode that keeps calls, a watch on your choice, and a way to measure one mode against another. It’s free and has no ads. It hasn’t been tried on every phone model, and one tap on Auto undoes everything.</p>

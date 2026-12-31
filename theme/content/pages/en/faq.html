@@ -1,0 +1,103 @@
+<!--
+{
+ "slug": "faq",
+ "title": "Mawja FAQ: price, root, calls and privacy",
+ "description": "Short answers about Mawja: cost, root, calls when 4G is locked, dual SIM, supported routers, privacy, battery and VPNs, with a link to the full explanation.",
+ "h1": "Questions about Mawja",
+ "lead": "Short answers by topic, each with a link if you want more.",
+ "related": [
+  "troubleshooting",
+  "guide",
+  "cards",
+  "contact"
+ ],
+ "faq": [
+  {
+   "q": "What is Mawja?",
+   "a": "A free Android app for controlling your network. It locks 4G or 5G on each SIM, tests speed, checks Wi-Fi and router, and shares out your home plan. Every tool is on the <a href=\"/en/features/\">features page</a>. The name is Arabic for “wave”."
+  },
+  {
+   "q": "Is it free? How does it keep going?",
+   "a": "It’s completely free and has no ads. One developer works on it, and there’s an <a href=\"/en/support/\">optional support page</a> that unlocks nothing hidden."
+  },
+  {
+   "q": "Does it need root or a computer?",
+   "a": "No. Changing the network mode needs <a href=\"/en/guide/\">a one-time setup</a> on the phone itself."
+  },
+  {
+   "q": "Which Android versions does it support?",
+   "a": "Android 8 or newer. Changing the network mode, blocking, and cutting apps off the internet need Android 11 or newer."
+  },
+  {
+   "q": "Does it boost my signal?",
+   "a": "No app can. It picks the better network, stops your phone from leaving it, and helps you find the best spot."
+  },
+  {
+   "q": "Does it drain the battery?",
+   "a": "Little runs in the background: watching your network mode if you lock it, and a check about every 15 minutes if you use the log or a limit. Turn off what you don’t need."
+  },
+  {
+   "q": "Does it clash with a VPN?",
+   "a": "They usually run side by side. A VPN does stop the app from testing one SIM alone and from reaching your router, and it may bypass the block. Turn it off for those tasks."
+  },
+  {
+   "q": "Why isn’t it on Google Play?",
+   "a": "You get it from the <a href=\"/en/download/\">download page</a> or GitHub. You can confirm your file on the <a href=\"/en/verify/\">verify page</a>."
+  },
+  {
+   "q": "How will I hear about a new version?",
+   "a": "Once a week the app reads the latest version number from GitHub and tells you if there’s a new one. It never downloads anything by itself."
+  },
+  {
+   "q": "How do I change the app’s language?",
+   "a": "In Settings, under Language: phone language, Arabic or English."
+  },
+  {
+   "q": "Is there an iPhone or Windows version?",
+   "a": "No, only Android."
+  }
+ ]
+}
+-->
+<p>If you’re seeing an error message, start with <a href="/en/troubleshooting/">troubleshooting</a>, which is arranged by message. General questions are here, with the most common ones at the end.</p>
+<div class="cards"><a class="card" href="#network"><i data-i="cell"></i><strong>Locking the network</strong><span>Calls, two SIMs and 5G</span></a><a class="card" href="#speed"><i data-i="speed"></i><strong>Speed and data</strong><span>How much does a test use?</span></a><a class="card" href="#home-net"><i data-i="router"></i><strong>Wi-Fi and router</strong><span>Will it work with mine?</span></a><a class="card" href="#privacy"><i data-i="lock"></i><strong>Privacy</strong><span>What can the app see?</span></a></div>
+<h2 id="network">Locking the network</h2>
+<h3>Will calls reach me with 4G locked?</h3>
+<p>Yes, with “4G + calls”, because 3G stays available for the call. “4G only” stops them if your line has no VoLTE. You could miss a call in the few seconds the phone takes to return to 4G. The <a href="/en/4g-only/">4G page</a> explains the difference.</p>
+<h3>Why does my phone go back to 3G at all?</h3>
+<p>It prefers the stronger signal, and some lines drop to 3G for every call. Our article on <a href="/en/blog/phone-drops-4g-to-3g/">phones that drop from 4G to 3G</a> covers all the causes.</p>
+<h3>Does it support two SIMs?</h3>
+<p>Yes. Each SIM has its own buttons and its own test, and you choose which one carries data on the first screen. See the <a href="/en/two-sims/">two SIMs page</a>.</p>
+<h3>Why did my internet vanish on “5G only”?</h3>
+<p>Most 5G networks need 4G alongside. Mawja returns to the previous mode by itself, so pick “5G/4G + calls”. More on the <a href="/en/5g-only/">5G page</a>.</p>
+<h2 id="speed">Speed and data</h2>
+<h3>Does Mawja make my internet faster?</h3>
+<p>It can’t raise the speed you pay for. It shows where speed is lost between your provider and your phone, and fixes what’s inside your home. The ceiling your provider sells you stays the same.</p>
+<h3>How much data does a speed test use?</h3>
+<figure class="bars"><figcaption>The most each test can use</figcaption><ul><li><span class="k">Light test</span><span class="bar"><i style="inline-size:2.5%"></i></span><span class="v">20 MB</span></li><li><span class="k">Comparing four modes</span><span class="bar"><i style="inline-size:6%"></i></span><span class="v">48 MB</span></li><li><span class="k">Precise test</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">800 MB</span></li></ul><p class="note">Ceilings from the app’s code. You see the figure before you start, and the real amount afterwards.</p></figure>
+<h3>Why do I get a different result on another site?</h3>
+<p>Every site tests against a different server at a different moment. Compare results from the same tool, not from two. Our article on <a href="/en/blog/measure-internet-speed/">measuring internet speed</a> shows how to do it fairly.</p>
+<h3>Can Mawja stop an app that eats my data?</h3>
+<p>Yes. Each app on the <a href="/en/data-usage/">Usage screen</a> can be cut off the internet once direct control is on. The app stays on your phone, just offline.</p>
+<h2 id="home-net">Wi-Fi and router</h2>
+<h3>Will it work with my router?</h3>
+<table><thead><tr><th scope="col">Your router</th><th scope="col">What to expect</th></tr></thead><tbody>
+<tr><th scope="row">TP-Link, Huawei and ZTE</th><td>Wider support, depending on the model</td></tr>
+<tr><th scope="row">Trendchip and Realtek based</th><td>Wider support, depending on the model</td></tr>
+<tr><th scope="row">Everything else</th><td>The router’s own page opens inside the app</td></tr>
+</tbody></table>
+<p>We haven’t tried every model. If yours doesn’t open, send a report from that screen. See the <a href="/en/router/">router page</a>.</p>
+<h3>Can I undo a change in the router?</h3>
+<p>Yes for settings, channel and channel width: one button puts them back. Passwords, network name, encryption and WPS aren’t covered, so write the old value down before you change them.</p>
+<h3>Can it reveal my neighbour’s password?</h3>
+<p>No, and we won’t add that. Mawja manages your own network. To find the password of a network you’re already on, read <a href="/en/blog/wifi-password-connected/">this article</a>.</p>
+<h3>Can it block someone from my Wi-Fi?</h3>
+<p>Yes, where the router model allows blocking a device. Changing the password is always stronger, because a blocked device can come back with a new address. The steps are in <a href="/en/connected-devices/">connected devices</a>.</p>
+<h2 id="privacy">Privacy and permissions</h2>
+<h3>Do you collect my data?</h3>
+<p>No. We have no server at all. The <a href="/en/privacy/">privacy policy</a> lists everything the app connects to, and when.</p>
+<h3>Why does it ask for location?</h3>
+<p>Android requires it to list nearby Wi-Fi networks. Your location isn’t sent to anyone, and if you say no the rest still works.</p>
+<h3>Can Mawja see what I do inside my apps?</h3>
+<p>No. It reads how much data each app used, not the sites or messages.</p>
+<aside class="tip"><p>You don’t have to take our word for it: <a href="/en/open-source/">the code is public</a>, and anyone who programs can read what the app does.</p></aside>

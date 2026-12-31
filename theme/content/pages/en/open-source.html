@@ -1,0 +1,46 @@
+<!--
+{
+ "slug": "open-source",
+ "title": "Mawja is open source: code and licences",
+ "description": "Mawja’s source code is public under GPL-3.0. See where to find it, what you’re free to do with it, how to build it yourself, and which libraries it relies on.",
+ "h1": "Mawja’s code is open to everyone",
+ "lead": "Read it, build it, change it. The licence is GPL-3.0.",
+ "related": [
+  "verify",
+  "privacy",
+  "contact"
+ ],
+ "faq": []
+}
+-->
+<p>All of the app’s code is in the <a href="{{github}}">Mawja repository on GitHub</a>. That matters for an app that controls your network. You don’t have to take our word on privacy: anyone who codes can read what the app does.</p>
+<h2>What it means for you</h2>
+<ul>
+<li><strong>If you don’t code:</strong> other people can examine the app and warn you if they find something.</li>
+<li><strong>If you do:</strong> build your own copy, or fix a bug and send it in.</li>
+<li><strong>If the project ever stops:</strong> the code stays, and someone else can carry on.</li>
+</ul>
+<p>Public code makes checking possible. It doesn’t mean an independent body has audited it. None has, so we don’t claim it.</p>
+<h2>What the licence allows</h2>
+<p>GPL-3.0 lets you use, change and share the code, even commercially, as long as what you share stays open under the same licence, says it was changed, and keeps the copyright notices. The Mawja name and logo aren’t part of the licence, so change them if you publish your own version.</p>
+<h2>Build it yourself</h2>
+<ol>
+<li>Get the code from the repository.</li>
+<li>Open it in Android Studio, or run <code dir="ltr">./gradlew assembleDebug</code>.</li>
+<li>Install the resulting file on your phone.</li>
+</ol>
+<p>Your build is signed with your own key, so it won’t install over the official version. Remove that one first.</p>
+<h2>Projects that helped</h2>
+<table><thead><tr><th scope="col">Project</th><th scope="col">Used for</th><th scope="col">Licence</th></tr></thead><tbody>
+<tr><th scope="row">libadb-android</th><td>The direct control channel</td><td>Apache 2.0</td></tr>
+<tr><th scope="row">spake2-java</th><td>Pairing with a code</td><td>Apache 2.0</td></tr>
+<tr><th scope="row">Conscrypt and Bouncy Castle</th><td>Encryption</td><td>Open source</td></tr>
+<tr><th scope="row">ZXing</th><td>Drawing QR codes</td><td>Apache 2.0</td></tr>
+<tr><th scope="row">bawaba</th><td>Field names on some routers</td><td>MIT</td></tr>
+<tr><th scope="row">oui-data</th><td>Device maker names</td><td>BSD-2</td></tr>
+<tr><th scope="row">Material icons</th><td>Interface icons</td><td>Apache 2.0</td></tr>
+<tr><th scope="row">IBM Plex Sans Arabic</th><td>The typeface</td><td>OFL</td></tr>
+</tbody></table>
+<p>Full licence texts are in the repository. Our thanks to everyone behind these projects.</p>
+<h2>Found a bug or have an idea?</h2>
+<p>Open an issue in the repository or <a href="/en/contact/">write to us</a>. If it’s a security problem, please email first so it can be fixed before it’s public.</p>

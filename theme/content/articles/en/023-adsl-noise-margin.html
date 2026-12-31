@@ -1,0 +1,79 @@
+<!--
+{"title":"ADSL Noise Margin (SNR) Explained: What’s Good?","slug":"adsl-noise-margin","description":"What noise margin (SNR) and attenuation mean on your ADSL router page, which values are good, why a fast line drops, and what you can improve at home.","h1":"ADSL noise margin and attenuation: what the numbers mean","category":"Router","lang":"en","faq":[{"q":"What is a good SNR margin for ADSL?","a":"On most lines, 10 dB or more is comfortable. Below 6 dB, expect drops. Read it next to your speed, because a faster sync uses up margin."},{"q":"Can I raise the noise margin myself?","a":"Yes, if the noise comes from inside your home: a bad filter, a long cable or old joints. You can’t change the length of the line in the street."},{"q":"Why does my margin fall at night?","a":"More electrical noise comes from homes and from neighbouring lines in the same cable. A small dip is normal. A big one is worth investigating."},{"q":"Do these numbers apply to fibre?","a":"No. Fibre is judged by light level in dBm, with different limits. This guide is about copper phone lines."},{"q":"Will a new router improve the margin?","a":"Sometimes by a few dB, since some models handle weak lines better. Borrow one and try before you buy."}],"related":["router","outage-log","troubleshooting"]}
+-->
+<p>Noise margin, also called SNR margin, is how far your internet signal stands above the noise on the phone line. It’s measured in dB, and higher means steadier. Around 10 or more is usually comfortable, and below 6 the line drops easily. The other number to know is attenuation, the signal lost along the wire. There, lower is better.</p>
+<div class="cards">
+<div class="card"><i data-i="signal"></i><strong>Noise margin</strong><span>Higher is steadier</span></div>
+<div class="card"><i data-i="down"></i><strong>Attenuation</strong><span>Lower is better</span></div>
+<div class="card"><i data-i="speed"></i><strong>Line speed</strong><span>What the router and exchange agreed on</span></div>
+</div>
+<aside class="cta"></aside>
+<h2>Think of a talk in a crowded room</h2>
+<p>You’re listening to a friend while other people chat. Your friend’s voice is the signal, the chatter is the noise, and the gap between them is the margin. If your friend steps away, the voice fades. That’s attenuation. And if you ask your friend to speak faster, you need more quiet to follow. That’s why high speed eats into the margin.</p>
+<h2>Where to find the numbers</h2>
+<ol class="steps">
+<li>Sign in to the router page. <a href="/en/blog/open-router-page/">This guide</a> helps if it won’t open.</li>
+<li>Open Status or Device Info, then ADSL Status or DSL.</li>
+<li>Read the Downstream column first.</li>
+<li>Write down the speed, the margin and the attenuation.</li>
+</ol>
+<p>Routers use different words for the same thing:</p>
+<table>
+<thead><tr><th scope="col">Meaning</th><th scope="col">Labels you may see</th></tr></thead>
+<tbody>
+<tr><th scope="row">Noise margin</th><td>SNR Margin, Noise Margin, SNR</td></tr>
+<tr><th scope="row">Attenuation</th><td>Attenuation, Line Attenuation, Loop Loss</td></tr>
+<tr><th scope="row">Line speed</th><td>Data Rate, Sync Rate, Actual Rate</td></tr>
+<tr><th scope="row">Most the line can carry</th><td>Max Rate, Attainable Rate</td></tr>
+</tbody>
+</table>
+<aside class="tip warn"><p>Some routers show the value multiplied by ten. If you see 85, it almost certainly means 8.5 dB, since 85 isn’t possible on a phone line.</p></aside>
+<h2>Which values are good?</h2>
+<table>
+<thead><tr><th scope="col">Noise margin</th><th scope="col">State of the line</th></tr></thead>
+<tbody>
+<tr><th scope="row">Up to 6 dB</th><td>Poor, with connection problems</td></tr>
+<tr><th scope="row">7 to 10 dB</th><td>May drop when noise appears</td></tr>
+<tr><th scope="row">11 to 20 dB</th><td>Good</td></tr>
+<tr><th scope="row">21 to 28 dB</th><td>Very good</td></tr>
+<tr><th scope="row">29 dB or more</th><td>Excellent</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr><th scope="col">Attenuation</th><th scope="col">State of the line</th></tr></thead>
+<tbody>
+<tr><th scope="row">Below 20 dB</th><td>Excellent, near the exchange</td></tr>
+<tr><th scope="row">20 to 40 dB</th><td>Stable</td></tr>
+<tr><th scope="row">40 to 50 dB</th><td>Problems possible</td></tr>
+<tr><th scope="row">50 to 60 dB</th><td>Loses sync now and then</td></tr>
+<tr><th scope="row">Above 60 dB</th><td>May not work at all</td></tr>
+</tbody>
+</table>
+<p>These ranges come from <a href="https://support.keenetic.com/hero-dsl/kn-2410/en/19559-adsl-line-parameters.html" rel="nofollow">Keenetic’s ADSL page</a>. Use them as a guide, not a verdict. A line can run at 6 dB for months without a drop, because some providers aim for exactly that.</p>
+<h2>Read the margin together with the speed</h2>
+<p><a href="https://draytek.co.uk/support/guides/kb-adslstats" rel="nofollow">DrayTek makes the point well</a>: a line at 14 Mbps with a margin of 6 is in better shape than one at 1 Mbps with a margin of 12. The second looks calm only because it’s crawling.</p>
+<p>This is roughly what to expect at each attenuation, using the estimates built into Mawja:</p>
+<figure class="bars"><figcaption>Approximate ADSL2+ speed by attenuation</figcaption><ul><li><span class="k">20 dB</span><span class="bar"><i style="inline-size:86%"></i></span><span class="v">20.6 Mbps</span></li><li><span class="k">30 dB</span><span class="bar"><i style="inline-size:63%"></i></span><span class="v">15 Mbps</span></li><li><span class="k">40 dB</span><span class="bar"><i style="inline-size:40%"></i></span><span class="v">9.5 Mbps</span></li><li><span class="k">50 dB</span><span class="bar"><i style="inline-size:22%"></i></span><span class="v">5.3 Mbps</span></li><li><span class="k">60 dB</span><span class="bar"><i style="inline-size:11%"></i></span><span class="v">2.7 Mbps</span></li></ul><p class="note">From the estimate table inside Mawja, at a 6 dB margin. Bars are a share of 24 Mbps. Your line may differ.</p></figure>
+<p>Say your attenuation is 30 and you get 14 Mbps. You’re near the usual limit, and no setting will give you 20. But with the same 30, a speed of 4 and a high margin, your plan is the limit. Ask the provider for a faster one.</p>
+<h2>How to raise the margin at home</h2>
+<p>Change one thing, let the router reconnect, then read the margin again:</p>
+<ol class="steps">
+<li><strong>First socket.</strong> Plug the router into the point where the line enters your home, and unplug everything else.</li>
+<li><strong>Filter.</strong> Take it out for a test and connect the router directly. If the margin rises, buy a new filter.</li>
+<li><strong>Short cable.</strong> Swap it for a new one, two metres at most.</li>
+<li><strong>Phones.</strong> Every landline phone needs its own filter. One without it can disturb the whole line.</li>
+<li><strong>Electrical neighbours.</strong> Keep the cable away from chargers, power cables and cheap LED lights.</li>
+</ol>
+<p>Three extra dB is a real gain. If nothing changes, the fault is outside your home.</p>
+<aside class="tip"><p>Lift your landline phone and listen. Crackling means a bad joint or damp, and your provider will act on that complaint faster than on a dB figure.</p></aside>
+<h2>Trading a little speed for a steady line</h2>
+<p>Still dropping with a margin below 6 after the clean-up? You can trade. Some routers let you choose a slower mode, such as ADSL2 or G.dmt instead of ADSL2+, which leaves more room above the noise. Your provider may also be able to set a higher target margin if you ask for a steadier line.</p>
+<div class="can"><div class="yes"><h3>Try the slower mode if</h3><ul><li>The line drops several times a day</li><li>Calls matter more to you than downloads</li><li>New cables didn’t lift the margin</li></ul></div><div class="no"><h3>Keep the speed if</h3><ul><li>It’s steady despite a low margin</li><li>Wi-Fi is what drops, not the line</li><li>You’re already so slow that less won’t do</li></ul></div></div>
+<h2>Reading the line in Mawja</h2>
+<p>Sign in to your router through the app. Under “Check and fix” you’ll see the line speed, the “Noise margin” and the “Phone wire loss”, each with a suggested limit. Below them, “Can it go faster?” compares your speed with what a line like yours usually does.</p>
+<figure class="phone" data-shot="router" data-alt="Mawja on an ADSL router: line speed 8.2 Mbps, noise margin 5.8 dB in red, wire loss 41 dB and the Can it go faster card"></figure>
+<p>It needs a router whose line figures Mawja can read, so the card won’t appear on every model. On some models it can switch the line mode, and it puts the old one back if the connection doesn’t return. It can’t shorten your cable or change your plan. See the <a href="/en/router/">router page</a> for more.</p>
+<h2>When to call the provider, and what to say</h2>
+<p>Call when the margin stays low at the first socket with nothing else plugged in. A precise sentence shortens the call: “The router is on the first socket with no filter. The margin is 5, attenuation is 38, and it drops five times a day. Please test the line from the exchange.”</p>
+<p>Add the times from your <a href="/en/outage-log/">outage log</a> if you keep one. If they say the line is simply too long, ask about fibre, or home internet over the mobile network.</p>
+<p>If the numbers look fine and it still drops, the cause is elsewhere. Read <a href="/en/blog/internet-keeps-disconnecting/">why the internet keeps disconnecting</a> or <a href="/en/blog/slow-wifi/">why Wi-Fi is slow</a>.</p>

@@ -1,0 +1,56 @@
+<!--
+{
+ "slug": "verify",
+ "title": "Verify your Mawja APK: is it the official file?",
+ "description": "Check a Mawja APK in your browser without uploading it. Compare its SHA-256 with the official one and the signing certificate, and see what a mismatch means.",
+ "h1": "Is your file genuine?",
+ "lead": "Choose it, and your browser compares its fingerprint with ours.",
+ "related": [
+  "download",
+  "open-source",
+  "privacy"
+ ],
+ "faq": [
+  {
+   "q": "Is my file uploaded?",
+   "a": "No. Your browser works out the fingerprint on your device. You can go offline once this page is open and the check still works."
+  },
+  {
+   "q": "Where do I get the official file?",
+   "a": "From two places only: this site and the project’s GitHub page."
+  },
+  {
+   "q": "I have an older version and it didn’t match. Is it fake?",
+   "a": "Not necessarily. This page compares with the current version and any older ones we’ve added. Compare the certificate fingerprint, or install the current version."
+  }
+ ]
+}
+-->
+{{checker}}
+<h2>What the result means</h2>
+<table><thead><tr><th scope="col">Result</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">The official Mawja file</th><td>Go ahead and install it</td></tr>
+<tr><th scope="row">It matches no file we published</th><td>Don’t install it. Get one from the <a href="/en/download/">download page</a></td></tr>
+</tbody></table>
+<p>A SHA-256 fingerprint is a long number worked out from the whole file. Change one character and the number is completely different, so an altered copy can’t carry the same one.</p>
+<h2>Fingerprint of the current file</h2>
+<p>Version {{version}}, SHA-256:</p>
+{{sha}}
+<h2>Signing certificate fingerprint</h2>
+<p>Every version of Mawja is signed with the same key. This number stays the same between versions:</p>
+{{cert}}
+<p>For developers: <code dir="ltr">apksigner verify --print-certs mawja.apk</code>, from the Android tools, prints it. On a phone, package inspector apps show it too.</p>
+<h2>Two fingerprints, two jobs</h2>
+<ul>
+<li><strong>The file’s</strong> changes with each version. It proves the download is complete and unaltered.</li>
+<li><strong>The certificate’s</strong> never changes. It proves the file comes from the same developer.</li>
+</ul>
+<p>Android relies on the second. It only accepts an update over Mawja if it’s signed with the same key. So if your phone refuses an update, one of the two copies isn’t ours.</p>
+<h2>Installed a suspicious copy?</h2>
+<ol>
+<li>Remove it in your phone’s settings.</li>
+<li>Turn off wireless debugging and developer options.</li>
+<li>Change your router password if you typed it into that copy.</li>
+<li>Download the official version, check it here, then install it.</li>
+</ol>
+<p>If you know where it came from, please tell us on the <a href="/en/contact/">contact page</a>.</p>
