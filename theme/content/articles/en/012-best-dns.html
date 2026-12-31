@@ -1,99 +1,62 @@
 <!--
-{"title": "Best DNS Server: 1.1.1.1 vs 8.8.8.8 and How to Choose", "slug": "best-dns", "description": "Compare 1.1.1.1, 8.8.8.8 and Quad9, find which DNS is fastest on your line, and change it on Android, Windows or the router. What DNS can’t speed up, too.", "h1": "What’s the best DNS server, and will it speed up your internet?", "category": "Speed", "faq": [{"q": "Is 1.1.1.1 faster than 8.8.8.8?", "a": "It depends on where you live and who your provider is. Test both on your own line, since the nearest server wins."}, {"q": "Does changing DNS lower ping in games?", "a": "No. The game asks DNS for an address once, before the match. After that your messages travel straight to the game’s server."}, {"q": "Is it safe to change DNS?", "a": "Yes, with a known service. That service can see the names of the sites you open, so don’t use an address from a stranger’s video."}, {"q": "Can DNS open blocked sites?", "a": "Sometimes, if the block itself was done with DNS. It isn’t a VPN and it doesn’t hide your address."}, {"q": "How do I go back to the old DNS?", "a": "On Android, set Private DNS to Automatic. On the router, restore the values you photographed or choose automatic from the provider."}], "related": ["wifi-check", "block-adult-sites", "router", "download"], "lang": "en"}
+{"title": "Best DNS Server: 1.1.1.1 vs 8.8.8.8 and How to Choose", "slug": "best-dns", "description": "Compare 1.1.1.1, 8.8.8.8 and Quad9, find which DNS is fastest on your line, and change it on Android, Windows or the router. What DNS can’t speed up, too.", "h1": "What’s the best DNS server, and will it speed up your internet?", "category": "Speed", "faq": [{"q": "Is 1.1.1.1 faster than 8.8.8.8?", "a": "It depends on where you live and who your provider is. Test both on your own line, since the nearest server wins."}, {"q": "Does changing DNS lower ping in games?", "a": "No. The game asks DNS for an address once, before the match. After that your messages travel straight to the game’s server."}, {"q": "Can DNS open blocked sites?", "a": "Sometimes, if the block itself was done with DNS. It isn’t a VPN and it doesn’t hide your address."}, {"q": "How do I go back to the old DNS?", "a": "On Android, set Private DNS to Automatic. On the router, restore the values you photographed or choose automatic from the provider."}], "related": ["wifi-check", "block-adult-sites", "router", "download"], "lang": "en"}
 -->
-<p>There’s no single best DNS for everyone. 1.1.1.1 and 8.8.8.8 are both reliable, and the faster one is whichever has a server nearer to you. Choose 9.9.9.9 to block malicious sites, or 1.1.1.3 to block adult sites as well. A good DNS makes pages start sooner. It doesn’t raise your download speed.</p>
-<aside class="cta"></aside>
+<p>There’s no single best DNS for everyone. 1.1.1.1 and 8.8.8.8 are both reliable, and the faster one is whichever has a server nearer to you. A good DNS makes pages start sooner, but it doesn’t raise your download speed.</p>
 
-<h2>What does DNS do?</h2>
-<p>Computers find each other by number, not by name. DNS is the phone book: you type a name, it returns the number, and your browser connects. That happens before every new site, and sometimes dozens of times for one page.</p>
-<ol class="flow">
-<li><i data-i="search"></i><strong>You type a name</strong><span>example.com</span></li>
-<li><i data-i="dns"></i><strong>DNS answers</strong><span>With a number</span></li>
-<li><i data-i="globe"></i><strong>The browser connects</strong><span>Straight to the site</span></li>
-<li><i data-i="down"></i><strong>The page loads</strong><span>DNS has finished its job</span></li>
-</ol>
-<p>So a slow DNS feels like a pause before anything appears, followed by a page that loads at normal speed. If the page itself crawls, look elsewhere.</p>
-
-<h2>When will changing DNS help?</h2>
-<div class="can"><div class="yes"><h3>It helps when</h3><ul><li>Pages hesitate, then load quickly</li><li>Some sites don’t open but others do</li><li>Your provider’s DNS goes down now and then</li><li>You want to filter adult or malicious sites</li></ul></div><div class="no"><h3>It won’t help when</h3><ul><li>Downloads are slow</li><li>Videos buffer in the evening</li><li>Ping is high in games</li><li>Wi-Fi is weak in one room</li></ul></div></div>
-
-<h2>1.1.1.1 vs 8.8.8.8 vs 9.9.9.9</h2>
+<h2>Which DNS should I choose?</h2>
 <table>
-<thead><tr><th scope="col">Service</th><th scope="col">Addresses</th><th scope="col">Android Private DNS name</th><th scope="col">Filters</th></tr></thead>
+<thead><tr><th scope="col">You want</th><th scope="col">Router addresses</th><th scope="col">Android name</th></tr></thead>
 <tbody>
-<tr><th scope="row">Cloudflare</th><td>1.1.1.1 and 1.0.0.1</td><td>one.one.one.one</td><td>Nothing</td></tr>
-<tr><th scope="row">Cloudflare family</th><td>1.1.1.3 and 1.0.0.3</td><td>family.cloudflare-dns.com</td><td>Adult and malicious sites</td></tr>
-<tr><th scope="row">Google</th><td>8.8.8.8 and 8.8.4.4</td><td>dns.google</td><td>Nothing</td></tr>
-<tr><th scope="row">Quad9</th><td>9.9.9.9 and 149.112.112.112</td><td>dns.quad9.net</td><td>Malicious sites</td></tr>
+<tr><th scope="row">Speed: Cloudflare</th><td>1.1.1.1 and 1.0.0.1</td><td>one.one.one.one</td></tr>
+<tr><th scope="row">Speed: <a href="https://developers.google.com/speed/public-dns/docs/using" rel="nofollow">Google</a></th><td>8.8.8.8 and 8.8.4.4</td><td>dns.google</td></tr>
+<tr><th scope="row">Malicious sites blocked: <a href="https://www.quad9.net/service/service-addresses-and-features/" rel="nofollow">Quad9</a></th><td>9.9.9.9 and 149.112.112.112</td><td>dns.quad9.net</td></tr>
+<tr><th scope="row"><a href="https://developers.cloudflare.com/1.1.1.1/setup/" rel="nofollow">Adult sites blocked</a> too</th><td>1.1.1.3 and 1.0.0.3</td><td>family.cloudflare-dns.com</td></tr>
 </tbody>
 </table>
-<p>Sources: <a href="https://developers.cloudflare.com/1.1.1.1/setup/" rel="nofollow">Cloudflare’s setup page</a> for the family service, <a href="https://developers.google.com/speed/public-dns/docs/using" rel="nofollow">Google Public DNS</a> and <a href="https://www.quad9.net/service/service-addresses-and-features/" rel="nofollow">Quad9</a>.</p>
-<p>Pick in one line: speed alone, test the first and third. A home with children, the second. Caution about bad links, the fourth.</p>
+<p>If your own provider’s DNS is quick and never fails, you can keep it. For adult sites, DNS alone leaves <a href="/en/blog/block-adult-sites-phone-router/">gaps to close</a>.</p>
 
-<h2>How do I find the fastest DNS for me?</h2>
-<p>Lists of “the fastest DNS” were measured in someone else’s city. Test on your own line. In Windows, open Command Prompt:</p>
-<ol class="steps">
-<li>Type ping -n 20 1.1.1.1 and note the average.</li>
-<li>Do the same with 8.8.8.8 and 9.9.9.9.</li>
-<li>Repeat in the evening.</li>
-<li>Choose the lowest average that also shows no lost packets.</li>
-</ol>
-<p>Ping measures the distance to the server and not the whole lookup, but it’s a fair guide. If two are within 10 ms, you won’t feel the difference. Take the one whose policy you prefer.</p>
-<aside class="tip"><p>Your provider’s own DNS is sometimes the nearest of all. If it’s quick and never fails, there’s no need to replace it.</p></aside>
+<h2>When does changing DNS help?</h2>
+<p>DNS turns a site’s name into the number your device connects to. It works before a page loads and then steps aside.</p>
+<div class="can"><div class="yes"><h3>It helps when</h3><ul><li>Pages hesitate, then load quickly</li><li>Some sites don’t open</li><li>You want to filter sites</li></ul></div><div class="no"><h3>It won’t help when</h3><ul><li>Downloads are slow</li><li>Videos buffer in the evening</li><li>Ping is high in games</li></ul></div></div>
 
 <h2>How to change DNS on Android</h2>
 <ol class="steps">
 <li>Open Settings and search for Private DNS.</li>
 <li>Choose “Private DNS provider hostname”.</li>
-<li>Type the name from the table, such as dns.google. Numbers aren’t accepted here.</li>
-<li>Tap Save and open two or three sites.</li>
+<li>Type the Android name from the table. Numbers aren’t accepted here.</li>
+<li>Save and open two or three sites.</li>
 </ol>
-<p>Android offers three choices, and Google’s help page suggests <a href="https://support.google.com/android/answer/9654714?hl=en" rel="nofollow">keeping Private DNS on</a>:</p>
-<table>
-<thead><tr><th scope="col">Option</th><th scope="col">What it does</th></tr></thead>
-<tbody>
-<tr><th scope="row">Off</th><td>Sends questions unencrypted, to the network’s DNS</td></tr>
-<tr><th scope="row">Automatic</th><td>Encrypts them if the network’s DNS supports it</td></tr>
-<tr><th scope="row">Provider hostname</th><td>Always uses the service you typed, on Wi-Fi and mobile data</td></tr>
-</tbody>
-</table>
-<aside class="tip warn"><p>With a hostname set, there’s no fallback. If a hotel or office network refuses that service, no site will open. Switch to Automatic there, then change it back later.</p></aside>
+<aside class="tip warn"><p>Some hotel and office networks refuse the service you typed, and then no site opens. Switch to Automatic there.</p></aside>
 
 <h2>How to change DNS on the router</h2>
-<p>This covers every device at home, including the TV.</p>
 <ol class="steps">
-<li><a href="/en/blog/open-router-page/">Open the router page</a> and sign in.</li>
-<li>Find the DNS fields under DHCP, LAN or Internet.</li>
+<li><a href="/en/blog/open-router-page/">Open the router page</a> and find the DNS fields under DHCP, LAN or Internet.</li>
 <li>Photograph the old values.</li>
-<li>Enter both addresses from the same service. Mixing a family address with an ordinary one breaks the filter.</li>
-<li>Save, then reconnect your devices.</li>
+<li>Enter both addresses from the same service.</li>
+<li>Save and reconnect your devices.</li>
 </ol>
-<p>A phone with its own Private DNS ignores the router’s choice. That’s useful to remember when one phone behaves differently from the rest.</p>
+<p>This covers the whole home. A phone with its own Private DNS ignores it. If the old values come back by themselves, your provider has locked the fields, so change DNS on each device instead.</p>
 
-<h2>How to change DNS on Windows</h2>
-<p>Open Settings, Network &amp; internet, then your connection. Beside DNS server assignment choose Edit, then Manual, turn on IPv4 and type both addresses. To clear old answers, open Command Prompt and run ipconfig /flushdns.</p>
-<h3>A site stopped opening after the change</h3>
-<p>Open it on mobile data with Private DNS set to Automatic. If it loads there, the new service is the reason. Family and security services sometimes list a harmless site by mistake, and some company sites only exist on the office DNS. Go back to Automatic for that one visit, or choose a service without filters. If it doesn’t load there either, the site itself is down, and DNS has nothing to do with it.</p>
-<p>When every site fails right after the change, look for a typing mistake first. Then check for a VPN, because many VPN apps bring their own DNS and ignore yours.</p>
-
-<h2>Four DNS tricks that don’t work</h2>
-<ul>
-<li><strong>A DNS that “doubles” your speed.</strong> The plan and the line set the speed.</li>
-<li><strong>Changing DNS every day.</strong> You lose the saved answers and gain nothing.</li>
-<li><strong>Paid DNS for lower ping.</strong> The game’s server is just as far away.</li>
-<li><strong>An unknown address from a video.</strong> Whoever runs it can send you to a fake copy of a site.</li>
-</ul>
-
-<h2>Does DNS see what I do?</h2>
-<p>The service sees the names of the sites you ask for, along with your address. It doesn’t see the pages, your passwords or your messages on secure sites. Private DNS encrypts the question on the way, so others on the same Wi-Fi can’t read it. The service at the far end still can, so read its privacy policy and choose one you’re comfortable with.</p>
-
-<h2>DNS and blocking adult sites</h2>
-<p>If this is why you came, a family DNS is a good start and not the whole job. VPN apps and a browser’s own secure DNS can get past it. The gaps and how to close them are in <a href="/en/blog/block-adult-sites-phone-router/">blocking adult sites on phone and router</a>.</p>
-
-<h2>Check your DNS in Mawja</h2>
-<p>The <a href="/en/wifi-check/">Wi-Fi check</a> includes “Site lookup time (DNS)”, “Sites that did not open” and “Phone DNS server”. If the server you typed isn’t answering, it says “The chosen server does not answer here” and offers “Set DNS back to automatic”.</p>
-<figure class="phone" data-shot="wifi" data-alt="Wi-Fi check result in Mawja: problems first, each with a fix"></figure>
-<p>On the home screen, <a href="/en/quick-check/">Quick check and fix</a> can tell you “Websites do not open” when the connection is up but DNS has failed. The app doesn’t run its own DNS service, and your browsing doesn’t pass through it.</p>
-
-<h2>The short version</h2>
-<p>Test two services, pick the quicker one and leave it alone. If pages still hesitate, the cause is further along: a full line, weak Wi-Fi or a busy site.</p>
+<h2>More details</h2>
+<details class="more"><summary>How do I find the fastest one on my line?</summary>
+<p>In Windows, open Command Prompt and type ping -n 20 1.1.1.1, then do the same with 8.8.8.8 and 9.9.9.9. Repeat in the evening.</p>
+<p>Choose the lowest average with no lost packets. Within 10 ms, you won’t feel the difference.</p>
+</details>
+<details class="more"><summary>What do Off, Automatic and hostname mean?</summary>
+<p>Off sends your questions unencrypted. Automatic encrypts them when the network’s DNS supports it. A hostname always uses the service you typed, on Wi-Fi and mobile data.</p>
+</details>
+<details class="more"><summary>How do I change DNS on Windows?</summary>
+<p>Open Settings, Network &amp; internet, then your connection. Beside DNS server assignment, choose Edit, then Manual. Turn on IPv4 and type both addresses.</p>
+<p>To clear old answers, run ipconfig /flushdns in Command Prompt.</p>
+</details>
+<details class="more"><summary>A site stopped opening after the change</summary>
+<p>Check for a typing mistake first, then turn off your VPN. Next, set Private DNS to Automatic and try the site again.</p>
+<p>If it opens, the new service was blocking it or didn’t know it. Filtering services sometimes list a harmless site by mistake.</p>
+</details>
+<details class="more"><summary>Can the DNS service see what I do?</summary>
+<p>It sees the names of the sites you ask for, along with your address. It doesn’t see your passwords, or the pages you read on secure sites.</p>
+<p>Use a known service. Whoever runs an unknown address from a video can send you to a fake copy of a site.</p>
+</details>
+<details class="more"><summary>How do I check DNS in Mawja?</summary>
+<p>The <a href="/en/wifi-check/">Wi-Fi check</a> shows “Site lookup time (DNS)” and “Sites that did not open”. If your server isn’t answering, it offers “Set DNS back to automatic”.</p>
+</details>

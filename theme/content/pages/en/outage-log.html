@@ -25,14 +25,6 @@
    "a": "No. It stays on your phone until you tap “Share log” and choose who gets it."
   },
   {
-   "q": "Does it record mobile data outages too?",
-   "a": "Yes. Each entry says whether it was home Wi-Fi or mobile data."
-  },
-  {
-   "q": "Why does it say “Still down” when the internet is back?",
-   "a": "The next check hasn’t run yet. Wait 15 minutes, or open the app."
-  },
-  {
    "q": "Is the shared report in English?",
    "a": "Not yet. The report’s wording is Arabic in every app language, because it was made for Arabic-speaking providers. Dates and times are in ordinary digits, so you can copy them into your own message."
   },
@@ -43,108 +35,55 @@
  ]
 }
 -->
-<p>To keep an internet outage log, turn on “Outage log” in Mawja once and forget about it. The app checks your connection about every 15 minutes and writes down when it dropped and when it returned.</p>
-<p>When you need evidence, tap “Share log” and send it by any messaging app or email. There’s no account and nothing to set up. One thing to know first: the shared text is in Arabic for now, with dates and times in ordinary digits.</p>
-<aside class="cta"></aside>
-<ul class="facts"><li><i data-i="clock"></i><strong>Every outage</strong><span>Start and length</span></li><li><i data-i="wifi"></i><strong>Home and mobile</strong><span>Kept apart</span></li><li><i data-i="share"></i><strong>Written report</strong><span>In one tap</span></li><li><i data-i="eye-off"></i><strong>On your phone</strong><span>Never sent by itself</span></li></ul>
-<h2>Why keep a log?</h2>
-<p>Call your provider and say “it keeps dropping”, and you’ll often hear that everything looks fine. Try this instead: “It went down three times this week, and the longest was two hours on Wednesday.” The log gives you that sentence.</p>
-<p>It’s useful to you as well, because the pattern points to the cause:</p>
-<div class="cards"><div class="card"><i data-i="clock"></i><strong>Same hour every day</strong><span>Congestion, or something electrical running near the line</span></div><div class="card"><i data-i="plug"></i><strong>During power cuts</strong><span>The router or street cabinet has no battery</span></div><div class="card"><i data-i="alert"></i><strong>After rain</strong><span>An outside cable or box needs repair</span></div><div class="card"><i data-i="signal"></i><strong>No pattern</strong><span>A weak line, so read its signal from the router</span></div></div>
-<p>For the last one, start with the <a href="/en/router/">router page</a>. <a href="/en/blog/adsl-noise-margin/">Noise margin</a> explains the figures.</p>
-<h2>How to turn the log on</h2>
-<ol class="flow"><li><i data-i="check"></i><strong>Open</strong><span>Outage log</span></li><li><i data-i="plug"></i><strong>Switch on</strong><span>The toggle</span></li><li><i data-i="clock"></i><strong>Wait</strong><span>A few days</span></li><li><i data-i="share"></i><strong>Share</strong><span>With your provider</span></li></ol>
+<p>Turn on “Outage log” in Mawja once, and it writes down when the internet dropped and for how long. When you need evidence, tap “Share log” and send it to your provider.</p>
+<ol class="flow"><li><i data-i="plug"></i><strong>Switch on</strong><span>Just once</span></li><li><i data-i="clock"></i><strong>Wait</strong><span>A week</span></li><li><i data-i="search"></i><strong>Check</strong><span>During an outage</span></li><li><i data-i="share"></i><strong>Share</strong><span>With your provider</span></li></ol>
+<h2>Make sure it’s your provider’s fault</h2>
+<p>Tap “Quick check and fix” during an outage. If it says “The problem is the internet provider”, send the log.</p>
+<figure class="phone" data-shot="check" data-alt="Quick check in Mawja: phone and router are fine, the internet isn’t"></figure>
+<p>If it says something else, start with the <a href="/en/quick-check/">quick check page</a>.</p>
+<h2>When is the log useful?</h2>
+<div class="can"><div class="yes"><h3>Good for</h3><ul><li>Outages of 15 minutes or more</li><li>Covering a week with no effort</li><li>Telling home internet from mobile</li></ul></div><div class="no"><h3>Not meant for</h3><ul><li>Drops of a few seconds</li><li>Slow speeds</li><li>Watching home while you’re out</li></ul></div></div>
+<p>For short drops, use the <a href="/en/wifi-check/">Wi-Fi check</a>. It says whether data is lost inside your home or beyond it.</p>
+<h2>Two things to know first</h2>
+<aside class="tip warn"><p>The shared report is written in Arabic for now, whatever language the app uses. Times are approximate too: with the app closed it checks about every 15 minutes, so it can miss a short outage, and recorded lengths are usually shorter than the real ones. We can’t promise every provider will accept it.</p></aside>
+<h2>More details</h2>
+<details class="more"><summary>What should I say to my provider?</summary>
 <ol class="steps">
-<li>On the home screen, tap “Outage log” below the check button.</li>
-<li>Turn on the “Outage log” switch.</li>
-<li>Use your phone as usual for a week.</li>
-<li>Tap “Share log” and choose where to send it.</li>
+<li>Give your account number, then the number of outages and their total length.</li>
+<li>Say the router was working and the fault was beyond it, if the check showed that.</li>
+<li>Ask for something specific: a line test or a technician’s visit.</li>
+<li>Write down the reference number.</li>
+<li>If it continues after a week, send a new log under the same number.</li>
 </ol>
-<p>Stay on your home Wi-Fi when you’re in. That’s the connection you want on record. If mobile data is on too, leave it, since the two are logged separately. The switch stays on after a restart.</p>
-<figure class="phone" data-shot="outage" data-alt="Outage log in Mawja with one open outage and one of over two hours"></figure>
-<h2>What’s in the report?</h2>
-<p>It’s plain text with no attachment. Home internet and mobile data get a section each, because they usually come from different companies. Here’s what an entry contains, with example figures:</p>
-<table><thead><tr><th scope="col">Part</th><th scope="col">Example</th></tr></thead><tbody>
-<tr><th scope="row">Start</th><td>2026/12/24 10:06</td></tr>
-<tr><th scope="row">End</th><td>2026/12/24 12:17</td></tr>
-<tr><th scope="row">Length</th><td>2 hours 11 minutes</td></tr>
-<tr><th scope="row">Section total</th><td>How many outages, and their combined length</td></tr>
+<p>For example: “It went down three times this week, and the longest was two hours on Wednesday.”</p>
+</details>
+<details class="more"><summary>What’s in the report?</summary>
+<p>Plain text, with one section for home internet and one for mobile data, since they usually come from different companies. Each outage has its start, end and length, and each section ends with a count and a total.</p>
+<p>Dates and times use ordinary digits, such as 2026/12/24 10:06. If your provider doesn’t read Arabic, copy the times into your own message.</p>
+</details>
+<details class="more"><summary>What does the pattern tell me?</summary>
+<table><thead><tr><th scope="col">When it drops</th><th scope="col">Likely cause</th></tr></thead><tbody>
+<tr><th scope="row">Same hour every day</th><td>Congestion or nearby electrical device</td></tr>
+<tr><th scope="row">During power cuts</th><td>Router or cabinet without battery</td></tr>
+<tr><th scope="row">After rain</th><td>Outside cable or box</td></tr>
+<tr><th scope="row">No pattern</th><td>A weak line</td></tr>
 </tbody></table>
-<p>If your provider doesn’t read Arabic, copy the dates from the app’s screen into your own message. Two lines are often enough: when, and for how long.</p>
-<h2>How does the app decide the internet is down?</h2>
-<p>One page that won’t load isn’t enough. This is what has to happen:</p>
-<ul>
-<li>It tries two well-known servers over each connected network, Wi-Fi and mobile separately.</li>
-<li>If neither answers, it waits 30 seconds and looks again, because every new connection seems dead for a moment.</li>
-<li>It records an outage only if Android agrees at the second look.</li>
-<li>A network waiting for a sign-in, like a hotel’s, doesn’t count.</li>
-<li>If the connection returns for two minutes or less and drops again, that’s one outage, not two.</li>
-</ul>
-<p>Because it watches both networks, it catches a home outage even when your phone slips over to mobile data and you never notice.</p>
-<h2>Can it miss a short outage?</h2>
-<p>While the app is still in memory, Android reports changes as they happen. Once the system closes it, only the regular check is left, and a brief drop can fall between two checks:</p>
-<figure class="bars"><figcaption>Chance that the regular check alone catches it</figcaption><ul><li><span class="k">2 minutes</span><span class="bar"><i style="inline-size:13%"></i></span><span class="v">13%</span></li><li><span class="k">5 minutes</span><span class="bar"><i style="inline-size:33%"></i></span><span class="v">33%</span></li><li><span class="k">10 minutes</span><span class="bar"><i style="inline-size:67%"></i></span><span class="v">67%</span></li><li><span class="k">15 minutes or more</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">Nearly all</span></li></ul><p class="note">A theoretical figure: the outage’s length divided by 15 minutes. The check has to land inside the outage, and the phone may delay it to save battery.</p></figure>
-<p>For the same reason, recorded lengths are usually shorter than the real ones, not longer. The app charges your provider only with what it saw.</p>
-<h2>How do I know the fault is my provider’s?</h2>
-<p>Before you send anything, tap “Quick check and fix” during an outage. You’ll see the path from phone to router to internet, with the broken part in red.</p>
-<figure class="phone" data-shot="check" data-alt="Quick check in Mawja pointing at the internet provider"></figure>
-<table><thead><tr><th scope="col">What the check says</th><th scope="col">What to do</th></tr></thead><tbody>
-<tr><th scope="row">The problem is the internet provider</th><td>Send the log and call them</td></tr>
-<tr><th scope="row">The problem is the router</th><td>Restart it, then check its settings</td></tr>
-<tr><th scope="row">The phone line is down</th><td>Check the cable and splitter before you call</td></tr>
-<tr><th scope="row">The signal is weak where you are</th><td>Move closer, or <a href="/en/wifi-check/">check the Wi-Fi</a></td></tr>
-<tr><th scope="row">The VPN is probably the cause</th><td>Turn it off and try again</td></tr>
+<p>For the last one, read the line’s signal on the <a href="/en/router/">router page</a>. Ask a neighbour with the same provider as well. If theirs dropped too, the fault is in the area.</p>
+</details>
+<details class="more"><summary>How does it decide the internet is down?</summary>
+<p>It tries two well-known servers over each connected network. If both fail, it waits 30 seconds and looks again, and records an outage only if Android agrees. A network waiting for a sign-in doesn’t count.</p>
+<p>It watches Wi-Fi and mobile data together, so it logs a home outage even when your phone slips over to mobile data unnoticed.</p>
+</details>
+<details class="more"><summary>Leave an old phone at home to watch</summary>
+<p>If you’re out all day, put an old phone near the router, on Wi-Fi and a charger. Android 8 is enough, and it needs no SIM. Turn on the log and exclude Mawja from battery saving.</p>
+<p>There’s a way without an app too. Many router pages keep a log of when the line dropped. Take a screenshot before you restart the router, because that may wipe it.</p>
+</details>
+<details class="more"><summary>What the list shows and what to do</summary>
+<table><thead><tr><th scope="col">What you see</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">No outages yet</th><td>Exclude the app from battery saving</td></tr>
+<tr><th scope="row">Still down</th><td>Run the quick check, or wait</td></tr>
+<tr><th scope="row">Under a minute</th><td>Don’t rely on it alone</td></tr>
+<tr><th scope="row">Wi-Fi icon</th><td>Contact your home provider</td></tr>
+<tr><th scope="row">Tower icon</th><td>Contact your mobile operator</td></tr>
 </tbody></table>
-<p>Every result is explained on the <a href="/en/quick-check/">quick check page</a>.</p>
-<h2>What should I say to my provider?</h2>
-<ol class="steps">
-<li>Give your account number and the address of the line.</li>
-<li>State how many outages there were and their total length.</li>
-<li>If the check showed it, say: “The router was working at the time, and the fault was beyond it.”</li>
-<li>Ask for something specific: a remote line test, a technician’s visit or a different port.</li>
-<li>Get a reference number and write it down.</li>
-<li>If it happens again after a week, send a new log under the same number.</li>
-</ol>
-<p>If your contract promises compensation, read the clause first. Some ask for a minimum length or a report on the same day. We can’t promise that every provider accepts this log, but it does make the conversation specific.</p>
-<h2>Example: reading one week</h2>
-<p>Suppose a week’s log holds four outages:</p>
-<table><thead><tr><th scope="col">Day</th><th scope="col">Start</th><th scope="col">Length</th><th scope="col">What else was happening</th></tr></thead><tbody>
-<tr><th scope="row">Sunday</th><td>18:30</td><td>40 min</td><td>Power cut in the area</td></tr>
-<tr><th scope="row">Tuesday</th><td>10:05</td><td>2 h 10 min</td><td>Nothing obvious</td></tr>
-<tr><th scope="row">Wednesday</th><td>18:20</td><td>35 min</td><td>Power cut</td></tr>
-<tr><th scope="row">Saturday</th><td>11:40</td><td>55 min</td><td>Rain</td></tr>
-</tbody></table>
-<p>Two came with power cuts, so a small battery for the router may solve more than a complaint would. One came with rain, which makes the outside cable the first suspect. That leaves Tuesday for the provider. Note what was going on beside each entry while you still remember, and ask a neighbour with the same provider whether theirs dropped too.</p>
-<h2>How do I turn outages into a percentage?</h2>
-<p>Divide the total by the hours in a week, which is 168. Five hours down means the line worked for 163 hours, or 97%. That sounds fine until you put it another way: at that rate you lose about 21 hours a month. Mention both.</p>
-<h2>What can’t the log do?</h2>
-<div class="can"><div class="yes"><h3>Good for</h3><ul><li>Outages of a quarter of an hour or more</li><li>Covering a whole week with no effort</li><li>Telling home internet from mobile</li><li>Backing up a written complaint</li></ul></div><div class="no"><h3>Not meant for</h3><ul><li>Drops of a few seconds</li><li>Slow speeds</li><li>Watching your home while you’re out</li><li>Final legal proof</li></ul></div></div>
-<p>It records what this phone sees. When you leave home, it can’t know what happens to your Wi-Fi.</p>
-<aside class="tip"><p>Some phones shut background apps down aggressively. If the log is empty after an outage you know about, exclude Mawja from battery saving in the phone’s settings.</p></aside>
-<h2>Can I leave an old phone at home to watch the line?</h2>
-<p>Yes, and it works well if you’re out all day:</p>
-<ol class="steps">
-<li>Install Mawja on it. Android 8 is enough.</li>
-<li>Connect it to home Wi-Fi and a charger. It doesn’t need a SIM.</li>
-<li>Turn on “Outage log” and exclude the app from battery saving.</li>
-<li>Open the app once a day during the first week to be sure it’s running.</li>
-</ol>
-<p>Keep it close to the router. That rules out weak Wi-Fi, so what’s left is most likely the line.</p>
-<h2>What about drops that last a few seconds?</h2>
-<p>Those need a different tool. The Wi-Fi check measures loss between you and the router, then beyond it, and says which side is to blame. If data is lost inside your home, your provider can’t fix it. If it’s lost further on, add that result to your complaint. The usual causes are in <a href="/en/blog/internet-keeps-disconnecting/">why the internet keeps disconnecting</a>.</p>
-<h2>What will I see in the list?</h2>
-<table><thead><tr><th scope="col">Entry</th><th scope="col">Meaning</th><th scope="col">What to do</th></tr></thead><tbody>
-<tr><th scope="row">No outages yet</th><td>Nothing recorded since you turned it on</td><td>Wait, or check battery saving</td></tr>
-<tr><th scope="row">Still down</th><td>The last check found no internet</td><td>Run the quick check now</td></tr>
-<tr><th scope="row">Under a minute</th><td>It came back quickly</td><td>Don’t build a complaint on this alone</td></tr>
-<tr><th scope="row">Wi-Fi icon</th><td>Home internet was down</td><td>Contact your home provider</td></tr>
-<tr><th scope="row">Tower icon</th><td>Mobile data was down</td><td>Contact your mobile operator</td></tr>
-</tbody></table>
-<p>The newest five are shown, and “More” reveals the rest. The app keeps the last 100.</p>
-<h2>Are there other ways to log outages?</h2>
-<ul>
-<li><strong>Pen and paper.</strong> Fine if you’re home all day. Write the start and the end.</li>
-<li><strong>The router’s log.</strong> Many router pages have a System Log that records when the line drops. A restart may wipe it, so take a screenshot first.</li>
-<li><strong>A program on a computer that’s always on.</strong> It can check every second, which beats a phone, but the computer has to keep running.</li>
-</ul>
-<p>Two sources that agree on the time are stronger than one. Check the router’s clock before you compare, since many start from an old date after each restart.</p>
+</details>

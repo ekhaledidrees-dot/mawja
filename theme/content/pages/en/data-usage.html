@@ -17,10 +17,6 @@
  ],
  "faq": [
   {
-   "q": "I see “Restricted setting” when I allow usage. What do I do?",
-   "a": "Android protects that permission for apps installed from outside the store. Open Mawja’s app info page, tap the three dots, then “Allow restricted settings”, and come back. The <a href=\"/en/download/\">download page</a> has the steps."
-  },
-  {
    "q": "Does it count Wi-Fi too?",
    "a": "Yes, separately from mobile data. The daily limit covers mobile data only."
   },
@@ -33,101 +29,63 @@
    "a": "Use <a href=\"/en/home-quotas/\">home quotas</a>, which sets a limit for each person on your home Wi-Fi."
   },
   {
-   "q": "Why is a blocked app back online after a restart?",
-   "a": "Android drops the block when it restarts. Mawja puts it back once direct control returns. Until then you’ll see a “Block again” button."
-  },
-  {
    "q": "Can I set a limit for each SIM?",
    "a": "No. The limit adds up mobile data from both SIMs."
   }
  ]
 }
 -->
-<p>To see which apps use your mobile data, open the Usage tab in Mawja. You’ll get a total for today or this month, with your apps listed from the heaviest down.</p>
-<p>Each app has a “Block” button that takes it, and nothing else, off the internet. At the top you can set a daily limit that stops mobile data before your plan runs out.</p>
-<aside class="cta"></aside>
-<ul class="facts"><li><i data-i="chart"></i><strong>Every app</strong><span>On mobile and Wi-Fi</span></li><li><i data-i="clock"></i><strong>Today or month</strong><span>One tap apart</span></li><li><i data-i="x"></i><strong>“Block”</strong><span>For a single app</span></li><li><i data-i="gauge"></i><strong>Daily limit</strong><span>With a warning at 80%</span></li></ul>
-<h2>How do I get started?</h2>
+<p>Open the Usage tab in Mawja to see which apps use your mobile data, heaviest first, for today or this month. Each one has a “Block” button that takes that app alone off the internet.</p>
+<ol class="flow"><li><i data-i="chart"></i><strong>Find out</strong><span>What eats your plan</span></li><li><i data-i="x"></i><strong>Block</strong><span>A single app</span></li><li><i data-i="gauge"></i><strong>Set a limit</strong><span>For each day</span></li><li><i data-i="check"></i><strong>Or allow</strong><span>Only apps you pick</span></li></ol>
+<h2>Three ways to save data</h2>
+<table><thead><tr><th scope="col">Tool</th><th scope="col">What it does</th><th scope="col">When</th></tr></thead><tbody>
+<tr><th scope="row">Block</th><td>Stops one app only</td><td>A game or background app</td></tr>
+<tr><th scope="row">Selected apps only</th><td>Keeps just your picks</td><td>Travel, end of plan</td></tr>
+<tr><th scope="row">Daily mobile data limit</th><td>Stops data until midnight</td><td>A small monthly plan</td></tr>
+</tbody></table>
+<figure class="phone" data-shot="only" data-alt="Choosing which apps may use the internet in Mawja"></figure>
+<h2>Start with video</h2>
+<figure class="bars"><figcaption>One hour of Netflix on a phone</figcaption><ul><li><span class="k">Save data</span><span class="bar"><i style="inline-size:6%"></i></span><span class="v">0.17 GB</span></li><li><span class="k">Automatic</span><span class="bar"><i style="inline-size:8%"></i></span><span class="v">0.25 GB</span></li><li><span class="k">Maximum</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">3 GB</span></li></ul><p class="note">Worked out from <a href="https://help.netflix.com/en/node/87">Netflix’s help page</a>.</p></figure>
+<p>An hour at maximum equals twelve on automatic. Lower the quality, and keep photo backup and updates to Wi-Fi, before you block anything.</p>
+<h2>What needs setup?</h2>
+<aside class="tip warn"><p>Seeing usage and getting warnings work with no setup. Stopping data and blocking apps need <a href="/en/guide/">direct control</a> on Android 11 or newer. App blocking can be expected from Android 14, and its button is hidden if your phone doesn’t support it.</p></aside>
+<h2>More details</h2>
+<details class="more"><summary>How do I start?</summary>
 <ol class="steps">
 <li>Open Usage and tap “Allow reading usage”.</li>
-<li>Find Mawja in the list Android opens and turn the switch on.</li>
-<li>If Android says the setting is restricted, follow the three steps shown in the app, then come back and tap the allow button.</li>
-<li>Choose “Today” or “This month”, then tap “Mobile data” or “Wi-Fi” to rank apps by either one.</li>
+<li>Choose Mawja from the list and turn the switch on.</li>
+<li>If Android says the setting is restricted, open Mawja’s app page from the button, tap the three dots, then “Allow restricted settings”.</li>
+<li>Come back and tap the allow button again.</li>
 </ol>
-<p>The figures come from Android’s own records, so you’ll see data used before you installed Mawja. If you’ve already turned on <a href="/en/guide/">direct control</a>, the app gets this permission without the detour.</p>
-<figure class="phone" data-shot="usage" data-alt="Usage tab in Mawja showing today’s limit, totals and a blocked app"></figure>
-<h2>What usually eats a data plan?</h2>
-<div class="cards"><div class="card"><i data-i="tv"></i><strong>Video</strong><span>Feeds play clips by themselves as you scroll. Lower the quality or turn autoplay off</span></div><div class="card"><i data-i="file"></i><strong>Photo backup</strong><span>Your pictures upload over mobile data. Set backup to Wi-Fi only</span></div><div class="card"><i data-i="down"></i><strong>Updates</strong><span>The app store may update over mobile data. Change that in its settings</span></div><div class="card"><i data-i="laptop"></i><strong>Hotspot</strong><span>A laptop on your phone can pull a large update within an hour</span></div></div>
-<p>Compare “Today” with “This month”. An app near the top of both is a habit. One that shows up only today was probably an update or a big file.</p>
-<h2>How much data does an hour of video use?</h2>
-<p>The gap between quality settings is wider than most people expect. Netflix on a phone is a good example:</p>
-<figure class="bars"><figcaption>One hour of watching on a phone</figcaption><ul><li><span class="k">Save data</span><span class="bar"><i style="inline-size:6%"></i></span><span class="v">0.17 GB</span></li><li><span class="k">Automatic</span><span class="bar"><i style="inline-size:8%"></i></span><span class="v">0.25 GB</span></li><li><span class="k">Maximum</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">3 GB</span></li></ul><p class="note">Worked out from <a href="https://help.netflix.com/en/node/87">Netflix’s help page</a>: roughly 6 hours per GB when saving data, 4 hours on automatic, and 1 GB every 20 minutes or more at maximum.</p></figure>
-<p>So one hour at maximum costs as much as twelve on automatic. Change the quality first, and think about blocking apps afterwards.</p>
-<h2>How to set a daily data limit</h2>
-<ol class="flow"><li><i data-i="chart"></i><strong>Divide</strong><span>Your plan by 30</span></li><li><i data-i="gauge"></i><strong>Set it</strong><span>In MB or GB</span></li><li><i data-i="alert"></i><strong>Warning</strong><span>At 80%</span></li><li><i data-i="x"></i><strong>Stop</strong><span>Until midnight</span></li></ol>
-<ol class="steps">
-<li>Tap “Daily mobile data limit”.</li>
-<li>Type a number, choose MB or GB, and save.</li>
-<li>Watch the bar at the top to see how much of today’s limit is gone.</li>
-</ol>
-<p>At 80% you’re told “Close to today’s data limit”. At the limit, Mawja turns mobile data off if direct control is on, and brings it back after midnight. Without direct control you only get a notification.</p>
-<p>Need the internet right now? Tap “Turn data on” in the app or in the notification. It won’t be cut again until midnight.</p>
-<h2>What number should I choose?</h2>
-<table><thead><tr><th scope="col">Monthly plan</th><th scope="col">Even daily share</th><th scope="col">With 20% held back</th></tr></thead><tbody>
-<tr><th scope="row">5 GB</th><td>166 MB</td><td>133 MB</td></tr>
+<p>The figures come from Android’s own records, so you’ll also see data used before you installed the app.</p>
+</details>
+<details class="more"><summary>What daily limit should I set?</summary>
+<table><thead><tr><th scope="col">Monthly plan</th><th scope="col">Daily limit</th><th scope="col">20% held back</th></tr></thead><tbody>
 <tr><th scope="row">10 GB</th><td>333 MB</td><td>266 MB</td></tr>
 <tr><th scope="row">20 GB</th><td>666 MB</td><td>533 MB</td></tr>
 <tr><th scope="row">30 GB</th><td>1 GB</td><td>800 MB</td></tr>
-<tr><th scope="row">60 GB</th><td>2 GB</td><td>1.6 GB</td></tr>
 </tbody></table>
-<p>That’s the plan divided by 30 days, then less a fifth for a travel day or a long video call. Halfway through the month, divide what’s left by the days that remain.</p>
-<aside class="tip"><p>When the app is closed it checks about every 15 minutes, so usage can run slightly past the limit. On a fast network, set a figure a little below what you need.</p></aside>
-<h2>How to block internet for one app</h2>
-<p>Tap “Block” beside its name. The app stays on your phone and still opens, but it has no internet until you tap “Unblock”. The block covers both Wi-Fi and mobile data.</p>
-<p>It’s handy for a game that works offline and shows ads, or an app that’s busy in the background. It’s a poor fit for anything whose notifications you rely on, because those arrive over the internet.</p>
-<p>System services don’t get this button, since cutting them off could break the phone. They’re grouped under “System and other apps”.</p>
-<h2>How to allow only the apps you choose</h2>
-<p>This is the strongest tool for a small plan. Tap “Choose apps”, pick a messenger and maps for example, then tap “Block internet for the rest”. Everything else stays offline until you turn it off.</p>
-<figure class="phone" data-shot="only" data-alt="Choosing which apps may use the internet in Mawja"></figure>
-<p>The two tools are opposites. “Block” stops one app and leaves the rest. “Selected apps only” keeps your picks and stops the rest. Anything you blocked by hand earlier stays blocked when you leave this mode.</p>
-<h2>What works without setup?</h2>
-<table><thead><tr><th scope="col">Feature</th><th scope="col">No setup</th><th scope="col">With direct control</th></tr></thead><tbody>
-<tr><th scope="row">Usage per app</th><td>Yes</td><td>Yes</td></tr>
-<tr><th scope="row">Notification at the limit</th><td>Yes</td><td>Yes</td></tr>
-<tr><th scope="row">Stopping data at the limit</th><td>No</td><td>Yes, on Android 11 or newer</td></tr>
-<tr><th scope="row">Blocking apps from the internet</th><td>No</td><td>Yes, if your Android version supports it</td></tr>
+<p>That’s the plan divided by 30 days. You’re warned at 80%, then data stops until midnight. If you need it, tap “Turn data on” and it won’t stop again that day. Checks run about every 15 minutes, so usage may pass the limit slightly.</p>
+</details>
+<details class="more"><summary>What happens to a blocked app?</summary>
+<p>It stays on your phone and still opens, but without Wi-Fi, mobile data or notifications. Tap “Unblock” to restore it. System services don’t get the button, because cutting them off could break the phone.</p>
+<p>A restart clears the block, and Mawja puts it back once direct control returns. It hasn’t been tried on every model, so open the app after your first block and check.</p>
+</details>
+<details class="more"><summary>Why don’t the numbers match my operator’s?</summary>
+<p>Your operator counts from renewal day, and the phone from the first of the month. Google also says <a href="https://support.google.com/pixelphone/answer/2819524?hl=en">some carriers measure differently</a>.</p>
+<p>Trust the operator for what’s left, and Mawja for where it went. Hotspot use usually appears under “System and other apps”.</p>
+</details>
+<details class="more"><summary>Are Android’s own tools enough?</summary>
+<p>Yes, if one monthly limit is all you need. On a Pixel it’s under Settings, Network &amp; internet, SIMs. Data Saver reduces background use without a full block.</p>
+<p>Choose Mawja for a daily limit, to cut one app off completely, or to keep only two or three apps online. See how it compares in <a href="/en/glasswire-alternative/">GlassWire alternative</a>.</p>
+</details>
+<details class="more"><summary>Messages and what to do</summary>
+<table><thead><tr><th scope="col">Message</th><th scope="col">Fix</th></tr></thead><tbody>
+<tr><th scope="row">No usage yet</th><td>Choose “This month”</td></tr>
+<tr><th scope="row">Notifies only, until control is enabled</th><td>Turn on direct control</td></tr>
+<tr><th scope="row">Stopped until midnight</th><td>Tap “Turn data on” if needed</td></tr>
+<tr><th scope="row">Today’s limit is used up and data is still on</th><td>Turn data off, check setup</td></tr>
+<tr><th scope="row">Could not turn data on. Use the phone settings</th><td>Turn it on in settings</td></tr>
+<tr><th scope="row">Block again</th><td>Enable control, then tap it</td></tr>
 </tbody></table>
-<p>Blocking relies on a command found in recent Android versions, and you can expect it from Android 14 onward. If your phone doesn’t have it, the button isn’t shown.</p>
-<h2>Example: a plan that dies on day 20</h2>
-<p>Say a 20 GB plan runs out ten days early. You’re using 1 GB a day instead of 666 MB. Open “This month” and look at the top three. Suppose you find:</p>
-<table><thead><tr><th scope="col">App</th><th scope="col">In 20 days</th><th scope="col">What you change</th><th scope="col">Likely saving</th></tr></thead><tbody>
-<tr><th scope="row">A video app</th><td>9 GB</td><td>Cut the quality in half</td><td>About 4.5 GB</td></tr>
-<tr><th scope="row">Photo backup</th><td>4 GB</td><td>Wi-Fi only</td><td>About 4 GB</td></tr>
-<tr><th scope="row">A game you don’t play</th><td>1 GB</td><td>Tap Block</td><td>1 GB</td></tr>
-</tbody></table>
-<p>That’s 9.5 GB over twenty days. Your daily use drops from 1 GB to roughly half, and the plan lasts the month. These numbers only show the arithmetic. Yours are on your screen.</p>
-<h2>Why don’t the numbers match my operator’s?</h2>
-<ul>
-<li>Your operator counts from the moment your plan renews. The phone counts from midnight or the first of the month.</li>
-<li>The operator may round each session up.</li>
-<li>A gigabyte may be defined differently. Mawja counts it as 1,000 MB.</li>
-</ul>
-<p>Google says the same: the phone does its own counting, and <a href="https://support.google.com/pixelphone/answer/2819524?hl=en">some carriers measure in other ways</a>. Take the operator’s figure as the final word on what’s left, and Mawja’s as the clue to where it went.</p>
-<h2>Does it cover hotspot and roaming?</h2>
-<p>Hotspot data counts toward the phone’s total, usually under “System and other apps”. You won’t see which program on the laptop used it. If that line jumps, ask yourself whether you shared your connection today. In Windows, mark the network as metered so most updates wait.</p>
-<p>Roaming data is counted with the rest, but the app doesn’t know what it costs. Turn roaming off in your SIM settings when you travel. That’s safer than any limit.</p>
-<h2>Are Android’s own tools enough?</h2>
-<p>For many people, yes. On a Pixel you’ll find <a href="https://support.google.com/pixelphone/answer/2819524?hl=en">a data warning and a limit under Settings, Network &amp; internet, SIMs</a>. Set a number, and mobile data switches off when you reach it. Data Saver, on most recent phones, also trims background use.</p>
-<div class="can"><div class="yes"><h3>Choose Mawja if</h3><ul><li>You want a limit per day, not per month</li><li>You want one app completely offline</li><li>You want the internet for two or three apps only</li><li>You want mobile and Wi-Fi on one screen</li></ul></div><div class="no"><h3>Your phone’s tools are enough if</h3><ul><li>One monthly limit is all you need</li><li>Your phone is older than Android 11</li><li>You’d like less background use, not a full block</li><li>You don’t want to set anything up</li></ul></div></div>
-<p>There are more ideas in <a href="/en/blog/save-mobile-data/">saving mobile data</a>, and in <a href="/en/blog/app-uses-data-background/">apps that use data in the background</a>.</p>
-<h2>What do the messages mean?</h2>
-<table><thead><tr><th scope="col">Message</th><th scope="col">Meaning</th><th scope="col">What to do</th></tr></thead><tbody>
-<tr><th scope="row">No usage yet</th><td>Nothing recorded for that period</td><td>Wait, or choose “This month”</td></tr>
-<tr><th scope="row">Notifies only, until control is enabled</th><td>The limit warns but can’t stop data</td><td>Turn on direct control</td></tr>
-<tr><th scope="row">Stopped until midnight</th><td>You reached the limit</td><td>Tap “Turn data on” if you need it</td></tr>
-<tr><th scope="row">Today’s limit is used up and data is still on</th><td>The app couldn’t stop it</td><td>Turn data off yourself and check the setup</td></tr>
-<tr><th scope="row">Could not turn data on. Use the phone settings</th><td>Direct control isn’t running</td><td>Use the phone’s settings</td></tr>
-</tbody></table>
-<h2>Privacy and limits</h2>
-<p>This permission gives the size of the data, not its contents. Mawja can’t see sites or messages, and the list isn’t sent anywhere.</p>
-<p>The app won’t save data by itself. It shows you where it goes and stops what you choose. It doesn’t know your remaining balance or your renewal date. Blocking hasn’t been tried on every phone, so after your first “Block”, open that app and make sure it’s offline.</p>
+</details>

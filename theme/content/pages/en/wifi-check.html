@@ -17,10 +17,6 @@
  ],
  "faq": [
   {
-   "q": "How long does it take?",
-   "a": "About half a minute, and never more than 34 seconds. You see the current item and a count such as “20 of 46”, and “Stop” works at any time."
-  },
-  {
    "q": "How much data does it use?",
    "a": "Under 8 MB per run, nearly all of it for the download speed item. If your phone slips onto mobile data, that measurement stops."
   },
@@ -33,113 +29,82 @@
    "a": "It’s faster and less crowded near the router, but walls weaken it more. In far rooms 2.4 GHz can be steadier. More in <a href=\"/en/blog/wifi-24-vs-5ghz/\">2.4 vs 5 GHz</a>."
   },
   {
-   "q": "Can it show who’s using my Wi-Fi?",
-   "a": "Not this check. See <a href=\"/en/connected-devices/\">connected devices</a>, where you can recognise each one and block it if your router model allows."
-  },
-  {
    "q": "Do I need direct control?",
    "a": "No. Only two items depend on it: “Data sent again” and “Other saved networks nearby”. The “Reconnect” button needs it too, and so does resetting DNS on most phones. Everything else works without it."
   }
  ]
 }
 -->
-<p>Mawja’s Wi-Fi check tells you why your network is slow or choppy: the signal, a neighbour’s channel, the router, your provider’s line, or the phone in your hand. Connect to your home network, open the “Wi-Fi” tab and tap “Check Wi-Fi”. In about half a minute you get a list of what needs fixing, most important first.</p>
-<aside class="cta"></aside>
-<ul class="facts"><li><i data-i="search"></i><strong>46 checks</strong><span>in one tap</span></li><li><i data-i="clock"></i><strong>Half a minute</strong><span>34 seconds at most</span></li><li><i data-i="data"></i><strong>Under 8 MB</strong><span>per run</span></li><li><i data-i="lock"></i><strong>No router login</strong><span>signing in adds two items</span></li></ul>
-<h2>How do I run a Wi-Fi check on my phone?</h2>
-<ol class="steps">
-<li>Connect to your home Wi-Fi and stand where it feels slow. A check beside the router tells you about the router, not about your bedroom.</li>
-<li>Pause downloads on your phone, and turn off your VPN if you use one.</li>
-<li>Open the “Wi-Fi” tab and tap “Check Wi-Fi”.</li>
-<li>Allow location if asked. Android <a href="https://developer.android.com/develop/connectivity/wifi/wifi-scan">ties the list of nearby networks to location</a>, for every app, and location has to be switched on too.</li>
-<li>Fix the first item only, then tap “Check again”.</li>
-</ol>
-<p>You can rotate the screen or switch tabs while it runs. The check carries on.</p>
-<h2>What does it check? The full list</h2>
-<p>These are the names you’ll see in the app:</p>
-<table><thead><tr><th scope="col">Area</th><th scope="col">Items</th><th scope="col">What’s in it</th></tr></thead><tbody>
-<tr><th scope="row">Signal and link</th><td>10</td><td>Signal strength, Signal steadiness, Link speed to the router, Link speed from the router, Wi-Fi generation, Band, Stuck on a farther router, Switches or drops during the check, Data sent again, Other saved networks nearby</td></tr>
-<tr><th scope="row">Channel and neighbours</th><td>5</td><td>Networks on your channel, Overlapping channels, Channel busy time, Channel width, Channel shared with radar</td></tr>
-<tr><th scope="row">Path to the router</th><td>4</td><td>Loss to the router, Router response time, Router steadiness, Router delay while downloading</td></tr>
-<tr><th scope="row">Path to the internet</th><td>9</td><td>Internet over Wi-Fi, Loss to the internet, Internet response time, Internet steadiness, Delay while downloading, Download speed, Packet size (MTU), IPv6 connection, Outages in the last day</td></tr>
-<tr><th scope="row">Opening sites</th><td>3</td><td>Site lookup time (DNS), Sites that did not open, Phone DNS server</td></tr>
-<tr><th scope="row">Router and line</th><td>5</td><td>Phone line quality, Router running for, Two routers in a row, Who hands out addresses, Address lease</td></tr>
-<tr><th scope="row">Your phone</th><td>6</td><td>VPN on, Battery saver, Phone temperature, Bluetooth audio connected, Background download, Marked as metered</td></tr>
-<tr><th scope="row">Safety</th><td>4</td><td>Network has a password, Encryption, WPS quick connect, Network name hidden</td></tr>
+<p>Mawja’s Wi-Fi check finds the cause of slow Wi-Fi: signal, channel, router, provider or your own phone. Problems come first, each with its fix.</p>
+<ol class="flow"><li><i data-i="room"></i><strong>Stand</strong><span>where it feels slow</span></li><li><i data-i="wifi"></i><strong>Open “Wi-Fi”</strong><span>and tap “Check Wi-Fi”</span></li><li><i data-i="clock"></i><strong>Wait</strong><span>about half a minute</span></li><li><i data-i="check"></i><strong>Fix the first item</strong><span>then “Check again”</span></li></ol>
+<h2>Where should I start?</h2>
+<table><thead><tr><th scope="col">What you notice</th><th scope="col">Look at this item</th></tr></thead><tbody>
+<tr><th scope="row">One room is slow</th><td>Signal strength</td></tr>
+<tr><th scope="row">Slow every evening</th><td>Networks on your channel</td></tr>
+<tr><th scope="row">Calls break up</th><td>Delay while downloading</td></tr>
+<tr><th scope="row">Pages hang, then load</th><td>Site lookup time (DNS)</td></tr>
+<tr><th scope="row">Only your phone is slow</th><td>VPN on, Battery saver</td></tr>
 </tbody></table>
-<p>Not every item fits every network. Overlapping channels only matter on 2.4 GHz, and radar only on 5 GHz, so your own result may be an item or two short of 46.</p>
-<h2>Why are half the checks about stability, not speed?</h2>
-<p>Because the usual complaint is “the speed is fine but my call breaks up”. A download number can’t explain that. Loss, jitter and waiting time can.</p>
-<figure class="bars"><figcaption>How the 46 items split</figcaption><ul><li><span class="k">Stability</span><span class="bar"><i style="inline-size:50%"></i></span><span class="v">23 items</span></li><li><span class="k">Speed</span><span class="bar"><i style="inline-size:43%"></i></span><span class="v">20 items</span></li><li><span class="k">Safety</span><span class="bar"><i style="inline-size:7%"></i></span><span class="v">3 items</span></li></ul><p class="note">Counted from the app’s own grouping. Each bar is that group’s share of all 46.</p></figure>
-<h2>How do I read the result?</h2>
-<p>One verdict sits at the top:</p>
-<ul>
-<li><strong>“Everything checked is healthy”:</strong> nothing wrong in what the phone could measure.</li>
-<li><strong>“Good, with room to improve”:</strong> a few things to look at, no clear fault.</li>
-<li><strong>“Needs fixing”:</strong> at least one item is bad. Start there.</li>
-<li><strong>“Result is incomplete”:</strong> the signal or the path couldn’t be measured, so the app won’t pretend to know.</li>
-</ul>
-<p>Below it are the first six problems, then “More findings”. Healthy and unknown items are folded away with their counts. An unknown item is never counted as healthy, and the reason is written next to it.</p>
-<h2>What counts as good or bad?</h2>
-<p>These are Mawja’s cut-offs for the items people ask about most:</p>
-<table><thead><tr><th scope="col">Item</th><th scope="col">Healthy</th><th scope="col">Weak</th><th scope="col">Bad</th></tr></thead><tbody>
-<tr><th scope="row">Signal on 2.4 GHz</th><td>-67 dBm or closer to zero</td><td>-68 to -72</td><td>-73 or lower</td></tr>
-<tr><th scope="row">Signal on 5 GHz</th><td>-67 dBm or closer to zero</td><td>-68 to -69</td><td>-70 or lower</td></tr>
-<tr><th scope="row">Loss to the router or internet</th><td>up to 3%</td><td>up to 10%</td><td>over 10%</td></tr>
-<tr><th scope="row">Router response time</th><td>up to 20 ms</td><td>up to 80 ms</td><td>over 80 ms</td></tr>
-<tr><th scope="row">Internet response time</th><td>up to 120 ms</td><td>up to 250 ms</td><td>over 250 ms</td></tr>
-<tr><th scope="row">Extra delay while downloading</th><td>up to 60 ms</td><td>up to 199 ms</td><td>200 ms or more</td></tr>
-<tr><th scope="row">Networks on your channel</th><td>up to 2</td><td>3 to 5</td><td>more than 5</td></tr>
-</tbody></table>
-<p>Some come from Android’s and network makers’ documentation, others are practical judgement. Treat them as a guide, not a law.</p>
+<p>If it’s one room, use the <a href="/en/room-signal/">room check</a> next.</p>
 <h2>Is it my home or my provider?</h2>
-<p>The check sends 40 small messages to your router and 40 to a server on the internet at the same time, then compares:</p>
-<table><thead><tr><th scope="col">What you see</th><th scope="col">Where the fault is</th><th scope="col">What to do</th></tr></thead><tbody>
-<tr><th scope="row">High loss to the router</th><td>Inside your home</td><td>Move closer or change channel. Your provider can’t fix this one.</td></tr>
-<tr><th scope="row">Router clean, internet losing</th><td>Past the router</td><td>Check the router’s line, then call the provider if it lasts.</td></tr>
-<tr><th scope="row">Both clean, calls still break up</th><td>The line is full</td><td>Look at “Delay while downloading”.</td></tr>
+<p>The check measures loss to your router and loss to the internet at the same time:</p>
+<table><thead><tr><th scope="col">Result</th><th scope="col">Where the fault is</th></tr></thead><tbody>
+<tr><th scope="row">High loss to the router</th><td>Inside your home</td></tr>
+<tr><th scope="row">Router fine, internet losing data</th><td>Past the router, ask your provider</td></tr>
+<tr><th scope="row">Both fine, calls still choppy</th><td>A download is filling the line</td></tr>
 </tbody></table>
-<p>You either skip a pointless support call or walk into it with one clear sentence.</p>
-<h2>Where do I start? By symptom</h2>
-<p>Don’t read all of it. Go to the item that matches what you’re feeling:</p>
-<table><thead><tr><th scope="col">Complaint</th><th scope="col">Start with</th><th scope="col">Then look at</th></tr></thead><tbody>
-<tr><th scope="row">One room is slow</th><td>Signal strength</td><td>Band, Stuck on a farther router</td></tr>
-<tr><th scope="row">Slow every evening</th><td>Networks on your channel</td><td>Channel busy time, Download speed</td></tr>
-<tr><th scope="row">Pages hang, then load at once</th><td>Site lookup time (DNS)</td><td>Phone DNS server</td></tr>
-<tr><th scope="row">Lag in games</th><td>Internet steadiness</td><td>Router steadiness, loss</td></tr>
-<tr><th scope="row">Only your phone is slow</th><td>VPN on</td><td>Battery saver, Phone temperature</td></tr>
-<tr><th scope="row">Internet drops and returns</th><td>Outages in the last day</td><td>Phone line quality, Router running for</td></tr>
+<p>If the fault is inside your home, calling your provider won’t help.</p>
+<h2>When is it useful?</h2>
+<div class="can"><div class="yes"><h3>Useful when</h3><ul><li>it’s slow in one place and fine in another</li><li>speed is good but calls break up</li></ul></div><div class="no"><h3>Not useful when</h3><ul><li>you want more speed than you pay for</li><li>you need a technician’s precision; a phone sees less</li></ul></div></div>
+<aside class="tip warn"><p>The check doesn’t extend your router’s range or speed up your plan. It points to the fault, and you fix it.</p></aside>
+<h2>More details</h2>
+<details class="more"><summary>What are the 46 checks?</summary>
+<table><thead><tr><th scope="col">Group</th><th scope="col">Items</th><th scope="col">Examples</th></tr></thead><tbody>
+<tr><th scope="row">Signal and link</th><td>10</td><td>Signal strength, band, link speed</td></tr>
+<tr><th scope="row">Channel and neighbours</th><td>5</td><td>Crowding, overlap, channel width</td></tr>
+<tr><th scope="row">Path to the router</th><td>4</td><td>Loss, response time, steadiness</td></tr>
+<tr><th scope="row">Path to the internet</th><td>9</td><td>Speed, loss, IPv6, packet size</td></tr>
+<tr><th scope="row">Opening sites</th><td>3</td><td>DNS time, sites that failed</td></tr>
+<tr><th scope="row">Router and line</th><td>5</td><td>Phone line, two routers</td></tr>
+<tr><th scope="row">Your phone</th><td>6</td><td>VPN, heat, background downloads</td></tr>
+<tr><th scope="row">Safety</th><td>4</td><td>Password, encryption, WPS, hidden name</td></tr>
 </tbody></table>
-<p>If only one phone complains, leave the router alone. Run the check on that phone, then on another in the same spot, and compare.</p>
-<h2>Why does it suggest channel 1, 6 or 11?</h2>
-<p>Most 2.4 GHz channels overlap their neighbours. <a href="https://documentation.meraki.com/Wireless/Design_and_Configure/Architecture_and_Best_Practices/Channel_Planning_Best_Practices">Cisco Meraki’s channel guide</a> lists only three that stay clear of each other: 1, 6 and 11. So a router on channel 3 gets an “Overlapping channels” note and a suggestion to move.</p>
-<p>Mawja won’t suggest a move for a small gain. The new channel has to be at least twice as quiet, because switching drops the Wi-Fi for a moment. You can switch from the <a href="/en/router/">router page</a> if your model is supported, or by hand as in <a href="/en/blog/best-wifi-channel/">the best Wi-Fi channel</a>.</p>
-<h2>Why do calls break up when someone downloads?</h2>
+<p>Items that don’t apply to your network are left out, so you may see fewer than 46.</p>
+</details>
+<details class="more"><summary>Which numbers are bad?</summary>
+<table><thead><tr><th scope="col">Item</th><th scope="col">Healthy</th><th scope="col">Bad</th></tr></thead><tbody>
+<tr><th scope="row">Signal (dBm)</th><td>-67 or stronger</td><td>-73; on 5 GHz, -70</td></tr>
+<tr><th scope="row">Loss</th><td>Up to 3%</td><td>Over 10%</td></tr>
+<tr><th scope="row">Router response</th><td>Up to 20 ms</td><td>Over 80 ms</td></tr>
+<tr><th scope="row">Internet response</th><td>Up to 120 ms</td><td>Over 250 ms</td></tr>
+<tr><th scope="row">Delay while downloading</th><td>Up to 60 ms</td><td>200 ms or more</td></tr>
+</tbody></table>
+<p>Anything between is weak. These are the app’s own limits, and some are practical judgement.</p>
+</details>
+<details class="more"><summary>Why does it suggest channel 1, 6 or 11?</summary>
+<p>On 2.4 GHz those three don’t overlap, as <a href="https://documentation.meraki.com/Wireless/Design_and_Configure/Architecture_and_Best_Practices/Channel_Planning_Best_Practices">Cisco Meraki’s guide</a> explains.</p>
+<p>Mawja only suggests a move when the new channel is at least twice as quiet. You can switch from the <a href="/en/router/">router page</a> if your model is supported. Wi-Fi drops for a moment when you do.</p>
+</details>
+<details class="more"><summary>Why does an item say “Unknown”?</summary>
+<table><thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">“Needs location”</th><td>Tap “Allow location to finish the check”</td></tr>
+<tr><th scope="row">“Needs router login”</th><td>Sign in from “Router”</td></tr>
+<tr><th scope="row">“Needs direct control”</th><td>Only two items; safe to ignore</td></tr>
+<tr><th scope="row">“The outage log has nothing yet”</th><td>Turn it on, return tomorrow</td></tr>
+<tr><th scope="row">“Because the internet is not working now”</th><td>Fix the internet item first</td></tr>
+<tr><th scope="row">“The phone could not measure it”</th><td>Some items need Android 11</td></tr>
+</tbody></table>
+<p>Android <a href="https://developer.android.com/develop/connectivity/wifi/wifi-scan">ties nearby networks to location</a>. Mawja doesn’t send your location anywhere, and an unknown item never counts as healthy.</p>
+</details>
+<details class="more"><summary>How do I know a fix worked?</summary>
 <figure class="phone" data-shot="improved" data-alt="Home screen in Mawja after a fix, with response time down from 180 to 74 ms"></figure>
-<p>The check downloads for a few seconds and measures how much slower replies become. If it shows +580 ms, your voice waits over half a second whenever someone at home fetches a big file.</p>
-<p>A better signal won’t cure that. Cap the heavy device if your router can, or leave big downloads for the night. <a href="/en/blog/high-ping/">High ping</a> covers the other causes.</p>
-<h2>What do the fix buttons do?</h2>
-<div class="cards"><div class="card"><i data-i="repeat"></i><strong>Reconnect</strong><span>Drops and rejoins Wi-Fi to catch a faster band or a nearer access point</span></div><a class="card" href="/en/room-signal/"><i data-i="room"></i><strong>Check rooms</strong><span>For when the trouble is where you’re standing</span></a><a class="card" href="/en/router/"><i data-i="router"></i><strong>Open router</strong><span>For a channel or a setting</span></a><div class="card"><i data-i="dns"></i><strong>Set DNS back to automatic</strong><span>For when the server you chose doesn’t answer</span></div><a class="card" href="/en/data-usage/"><i data-i="data"></i><strong>What is using it?</strong><span>For a download running quietly on your phone</span></a><div class="card"><i data-i="battery"></i><strong>Battery saver</strong><span>Opens the setting so you can switch it off</span></div></div>
-<p>If several problems share one fix, only the first shows the button. It keeps the screen readable.</p>
-<h2>Why does an item say “Unknown”?</h2>
-<h3>“Needs location”</h3>
-<p>Channel, encryption and nearby networks all depend on that permission. Tap “Allow location to finish the check”, then run it again. Mawja doesn’t send your location anywhere.</p>
-<h3>“Needs router login”</h3>
-<p>Two things can’t be seen from outside: the quality of the phone line, and how long the router has been running. Sign in from the “Router” tab and check again.</p>
-<h3>“Needs direct control”</h3>
-<p>Two items only. If you haven’t set it up, ignore them. The rest of the result stands.</p>
-<h3>“The outage log has nothing yet”</h3>
-<p>Tap “Turn on the outage log” if you see it, and come back tomorrow. <a href="/en/outage-log/">The outage log</a> explains what it records.</p>
-<h3>“Because the internet is not working now”</h3>
-<p>There’s one fault and the rest are waiting for it. Fix “Internet over Wi-Fi” first.</p>
-<h3>“The phone could not measure it”</h3>
-<p>A few items, such as Wi-Fi generation and maximum link speed, need Android 11 or newer. And some routers simply don’t answer test messages.</p>
-<h2>How do I know a fix worked?</h2>
-<p>Tap the fix, then “Check again”. A “What changed” box shows “Was this, now that”. If nothing moved you’ll read “Nothing changed after the fix”.</p>
-<aside class="tip"><p>Don’t change five things at once. One fix and one check tells you which step helped and which to undo.</p></aside>
-<p>Repeat it at a similar time of day. Comparing a quiet noon with a busy evening shows a difference that has nothing to do with your fix.</p>
-<h2>What it won’t do</h2>
-<div class="can"><div class="yes"><h3>Useful when</h3><ul><li>one room is slow and another isn’t</li><li>calls break up although the speed is fine</li><li>you want to know if it’s the provider before you ring them</li></ul></div><div class="no"><h3>Not useful when</h3><ul><li>you want more speed than you pay for</li><li>you’re away from home or the router is off</li><li>you need a technician’s precision, because a phone sees less than their equipment</li></ul></div></div>
-<p>It doesn’t extend your router’s range or speed up your plan. It points at the fault, and the cure is often a router moved, a channel switched or a cable replaced.</p>
-<h2>Can I do this without Mawja?</h2>
-<p>Yes. Your router’s web page shows the channel and security type, your phone’s Wi-Fi settings show signal and link speed, and any speed-test site gives you a download figure. What you lose is having it all measured together and ranked. If there’s no internet at all, start with <a href="/en/blog/wifi-connected-no-internet/">connected but no internet</a>.</p>
+<p>Fix one thing, then tap “Check again”. A “What changed” box shows the value before and now. If you read “Nothing changed after the fix”, undo it and try the next item. Repeat at a similar time of day, since evenings are busier than noon.</p>
+</details>
+<details class="more"><summary>Causes people often miss</summary>
+<ul>
+<li><strong>Bluetooth headset on 2.4 GHz:</strong> it competes with Wi-Fi. Use 5 GHz or disconnect it.</li>
+<li><strong>A router running for 30 days:</strong> restart it.</li>
+<li><strong>Two routers in a row:</strong> set the second to access point mode.</li>
+<li><strong>An old saved network:</strong> forget it if your phone keeps jumping to it.</li>
+</ul>
+</details>

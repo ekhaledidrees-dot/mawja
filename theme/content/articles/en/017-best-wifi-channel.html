@@ -1,65 +1,51 @@
 <!--
-{"title":"Best Wi-Fi Channel: How to Find It and Change It","slug":"best-wifi-channel","description":"The best Wi-Fi channel on 2.4 GHz is the quietest of 1, 6 and 11. Learn how to check nearby networks, change the channel, and when it won’t help.","h1":"What’s the best Wi-Fi channel, and how do you change it?","category":"Wi-Fi","lang":"en","faq":[{"q":"Is channel 6 better than 1 or 11?","a":"No channel is better by nature. What differs is how many neighbours use each one and how strong they are. Check from your own home and pick the quietest."},{"q":"Should I leave the channel on Auto?","a":"Yes, if your Wi-Fi is steady, and especially on 5 GHz. Choose by hand if the router stays stuck on a crowded channel."},{"q":"How often should I change it?","a":"Only when you notice new slowness. A look every few months, or when a new neighbour moves in, is plenty."},{"q":"Will changing the channel disconnect my devices?","a":"For a moment. They come back by themselves, because the name and password stay the same."},{"q":"Can I use channels 12 and 13?","a":"Many countries allow them, but some devices made for other markets can’t see them. Avoid them if your network vanishes from one of your devices."}],"related":["wifi-check","router","room-signal"]}
+{"title":"Best Wi-Fi Channel: How to Find It and Change It","slug":"best-wifi-channel","description":"The best Wi-Fi channel on 2.4 GHz is the quietest of 1, 6 and 11. Learn how to check nearby networks, change the channel, and when it won’t help.","h1":"What’s the best Wi-Fi channel, and how do you change it?","category":"Wi-Fi","lang":"en","faq":[{"q":"Is channel 6 better than 1 or 11?","a":"No channel is better by nature. What differs is how many neighbours use each one and how strong they are. Check from your own home and pick the quietest."},{"q":"Will changing the channel disconnect my devices?","a":"For a moment. They come back by themselves, because the name and password stay the same."},{"q":"Can I use channels 12 and 13?","a":"Many countries allow them, but some devices made for other markets can’t see them. Avoid them if your network vanishes from one of your devices."}],"related":["wifi-check","router","room-signal"]}
 -->
-<p>The best Wi-Fi channel on 2.4 GHz is whichever of 1, 6 or 11 is least crowded where you live. On 5 GHz, leave the router on Auto, or pick 36 to 48 if the connection drops suddenly. No single number suits every home, because the answer depends on your neighbours.</p>
+<p>On 2.4 GHz, use whichever of channels 1, 6 and 11 is least crowded. On 5 GHz leave the router on Auto, or pick 36 to 48 if the connection drops suddenly.</p>
 <ol class="flow"><li><i data-i="search"></i><strong>Scan</strong><span>Networks around you</span></li><li><i data-i="wifi"></i><strong>Pick</strong><span>1, 6 or 11</span></li><li><i data-i="router"></i><strong>Change</strong><span>On the router page</span></li><li><i data-i="gauge"></i><strong>Compare</strong><span>At a busy hour</span></li></ol>
-<aside class="cta"></aside>
 <h2>Why 1, 6 and 11?</h2>
-<p>On 2.4 GHz, channels sit 5 MHz apart but each one fills 22 MHz, as <a href="https://www.tp-link.com/us/support/faq/4309" rel="nofollow">TP-Link’s channel guide</a> explains. Neighbouring numbers therefore run into each other. You have to move five channels away before the overlap is gone.</p>
-<figure class="bars"><figcaption>How much of channel 1 does another channel cover?</figcaption><ul><li><span class="k">Channel 2</span><span class="bar"><i style="inline-size:77%"></i></span><span class="v">77%</span></li><li><span class="k">Channel 3</span><span class="bar"><i style="inline-size:55%"></i></span><span class="v">55%</span></li><li><span class="k">Channel 4</span><span class="bar"><i style="inline-size:32%"></i></span><span class="v">32%</span></li><li><span class="k">Channel 5</span><span class="bar"><i style="inline-size:9%"></i></span><span class="v">9%</span></li><li><span class="k">Channel 6</span><span class="bar"><i style="inline-size:0%"></i></span><span class="v">0%</span></li></ul><p class="note">Worked out from the figures above: 22 minus the distance between the two channels, divided by 22.</p></figure>
-<p>So channel 3 is not a clever escape. It picks up noise from people on 1 and people on 6. Sharing a channel with a neighbour is less harmful, because devices on the same channel take turns. Half-overlapping ones just talk over each other.</p>
-<h2>How to find the quietest channel</h2>
+<p>Channels sit 5 MHz apart but each one fills 22 MHz, as <a href="https://www.tp-link.com/us/support/faq/4309" rel="nofollow">TP-Link explains</a>. Close numbers overlap, and you need to move five channels to get clear.</p>
+<figure class="bars"><figcaption>How much each channel overlaps channel 1</figcaption><ul><li><span class="k">Channel 2</span><span class="bar"><i style="inline-size:77%"></i></span><span class="v">77%</span></li><li><span class="k">Channel 3</span><span class="bar"><i style="inline-size:55%"></i></span><span class="v">55%</span></li><li><span class="k">Channel 4</span><span class="bar"><i style="inline-size:32%"></i></span><span class="v">32%</span></li><li><span class="k">Channel 6</span><span class="bar"><i style="inline-size:0%"></i></span><span class="v">0%</span></li></ul><p class="note">Worked out as 22 minus the distance between the channels, divided by 22.</p></figure>
+<p>So channel 3 is no escape. It picks up noise from people on 1 and people on 6.</p>
+<h2>How to find your quietest channel</h2>
 <ol class="steps">
 <li>Open the Wi-Fi tab in Mawja.</li>
-<li>Tap “Show nearby networks” and allow location. Android requires that permission for reading Wi-Fi networks.</li>
+<li>Tap “Show nearby networks” and allow location, which Android requires.</li>
 <li>Read the number under “Quietest channel for your router”.</li>
-<li>Repeat in the evening, when your neighbours are home.</li>
+<li>Check again in the evening, when your neighbours are home.</li>
 </ol>
-<p>Mawja weighs how strong each network is and how much it overlaps, rather than just counting names. One loud neighbour can hurt more than four faint ones. On Windows, the command netsh wlan show networks mode=bssid lists a channel beside each network. Other free Wi-Fi analyser apps draw the same thing as a graph.</p>
-<h2>How to change the channel on your router</h2>
+<p>Any other Wi-Fi analyser app will do. On Windows, run netsh wlan show networks mode=bssid.</p>
+<h2>How to change the channel</h2>
 <ol class="steps">
-<li>Connect to the router and open its page. Stuck? See <a href="/en/blog/open-router-page/">how to open the router page</a>.</li>
-<li>Go to Wireless, then the 2.4 GHz network.</li>
-<li>Open the Channel list and swap Auto for your number.</li>
+<li>Open the <a href="/en/blog/open-router-page/">router page</a>, then Wireless.</li>
+<li>Choose 2.4 GHz and switch Channel from Auto to your number.</li>
 <li>Set Channel Width to 20 MHz.</li>
-<li>Save, then give your devices a minute to return.</li>
+<li>Save and give your devices a minute to return.</li>
 </ol>
-<p>On supported routers Mawja can do it without that page. Sign in through the app, and if your channel is crowded you’ll see “Switch to channel” with a number among the fixes. What it can change depends on the model. The <a href="/en/router/">router page</a> explains how.</p>
-<aside class="tip"><p>Write down the old channel first. If things get worse, going back takes a minute.</p></aside>
-<h2>Channel width: 20, 40 or 80 MHz?</h2>
-<table>
-<thead><tr><th scope="col">Band</th><th scope="col">Suggested width</th><th scope="col">Why</th></tr></thead>
-<tbody>
-<tr><th scope="row">2.4 GHz</th><td>20 MHz</td><td>40 fills most of the band and hits the neighbours</td></tr>
-<tr><th scope="row">5 GHz</th><td>80 MHz or Auto</td><td>There’s more room, so you can use the speed</td></tr>
-<tr><th scope="row">5 GHz with drops</th><td>40 MHz</td><td>A narrower channel finds a clean spot more easily</td></tr>
-</tbody>
-</table>
-<p><a href="https://support.apple.com/102766" rel="nofollow">Apple’s router recommendations</a> agree on 20 MHz for the lower band and Auto for the higher ones. If you live far from any neighbour, 40 MHz on 2.4 might help. Try it and measure.</p>
-<h2>5 GHz channels and radar</h2>
-<p>Wi-Fi shares some 5 GHz channels with radar, for example 52 to 64 and 100 to 140. The rule is called DFS. A router that detects radar has to leave the channel. To you it looks like Wi-Fi dropping for no reason, then returning on another channel.</p>
-<ul>
-<li>If those channels work well for you, stay. They’re often quiet.</li>
-<li>If you live near an airport or harbour and get sudden drops, try 36, 40, 44 or 48.</li>
-<li>If one device alone can’t see your 5 GHz network, it may not support that channel.</li>
-</ul>
-<h2>Did it help? Measure before and after</h2>
-<p>Test from the same spot at the same hour, three times before and three times after. Watch response time as well as speed, since a busy channel shows up there first. Our guide to <a href="/en/blog/measure-internet-speed/">measuring internet speed</a> covers the details.</p>
-<figure class="phone" data-shot="wifi" data-alt="Mawja’s Wi-Fi check, with an overlapping channels item that suggests moving the router to channel 6"></figure>
-<p>In “Check Wi-Fi”, three items cover this topic: “Networks on your channel”, “Overlapping channels” and “Channel busy time”. The last may say “Unknown”, because some routers don’t broadcast that information.</p>
+<aside class="tip"><p>Write down the old channel first, so you can go back if things get worse.</p></aside>
 <h2>When a new channel won’t help</h2>
-<div class="can"><div class="yes"><h3>Worth trying if</h3><ul><li>Evenings are slow but the signal is strong</li><li>You live in a building full of networks</li><li>Your router sits on a channel like 3 or 8</li></ul></div><div class="no"><h3>Skip it if</h3><ul><li>A wired computer is just as slow</li><li>The room is far away and the signal is weak</li><li>Someone at home is filling the line with a download</li></ul></div></div>
-<p>In big apartment blocks all three channels can be full. There, move nearby devices to <a href="/en/blog/wifi-24-vs-5ghz/">the 5 GHz band</a> instead of hunting for a free channel that doesn’t exist. For distant rooms, start with <a href="/en/blog/router-placement/">where the router stands</a>. And if you aren’t sure what’s slow, go through <a href="/en/blog/slow-wifi/">the slow Wi-Fi checklist</a>.</p>
-<h2>Which channel should a second router use?</h2>
-<p>If you use a second router or access point, keep the two apart: one on channel 1 and the other on 11, say. Leave the same network name on both. A repeater is different. It normally has to use the channel of the router it copies, so there’s nothing for you to choose.</p>
-<p>The same thinking applies to mesh kits. Most pick channels by themselves and hide the setting. If yours does, let it, and spend your effort on where the units stand.</p>
-<h3>Why the router drifts back to a busy channel</h3>
-<p>On Auto, many routers choose a channel when they start and then keep it for days. Restart at noon while the neighbours are out, and an “empty” channel can fill up by evening. Restart during the busy hour, or set the channel yourself and press the router’s final Save button.</p>
-<p>Power cuts are a good test. If your chosen channel is gone after one, it was never saved.</p>
-<h2>Common mistakes</h2>
-<ul>
-<li>Choosing 13 because it’s empty, then losing the TV.</li>
-<li>Copying a number from a friend or a video. Their neighbours aren’t yours.</li>
-<li>Changing channel, width and mode together. You won’t know which one mattered.</li>
-<li>Checking at 11 in the morning and judging the evening by it.</li>
-</ul>
+<div class="can"><div class="yes"><h3>Worth trying if</h3><ul><li>Evenings are slow but the signal is strong</li><li>Your building is full of networks</li><li>You’re on a channel like 3 or 8</li></ul></div><div class="no"><h3>Skip it if</h3><ul><li>A wired computer is slow too</li><li>The room is far and the signal weak</li><li>One device is filling the line</li></ul></div></div>
+<p>For the second list, start with <a href="/en/blog/slow-wifi/">slow Wi-Fi</a>.</p>
+<h2>More details</h2>
+<details class="more"><summary>Which channel width: 20, 40 or 80 MHz?</summary>
+<p>On 2.4 GHz use 20, because 40 fills most of the band and hits your neighbours. On 5 GHz use 80 or Auto, and try 40 if it drops. <a href="https://support.apple.com/102766" rel="nofollow">Apple</a> also recommends 20 MHz for 2.4 GHz and Auto for the higher bands.</p>
+</details>
+<details class="more"><summary>Why does 5 GHz drop, then come back?</summary>
+<p>Some channels, such as 52 to 64 and 100 to 140, are shared with radar. A router that detects radar must leave the channel, so Wi-Fi drops for a moment.</p>
+<p>If it keeps happening, choose 36, 40, 44 or 48. If your connection is steady, leave it alone.</p>
+</details>
+<details class="more"><summary>Can Mawja change it for me?</summary>
+<p>On supported routers, yes. Sign in to the router through the app. If your channel is crowded, “Switch to channel” appears among the fixes with a suggested number.</p>
+<p>What it can change depends on the model, and on others you use the router page yourself. See the <a href="/en/router/">router page</a>.</p>
+</details>
+<details class="more"><summary>I have two routers or an extender</summary>
+<p>Keep two cabled routers apart, one on 1 and the other on 11, with the same network name. A wireless extender normally uses the main router’s channel, so you have nothing to choose. Mesh kits usually pick by themselves.</p>
+</details>
+<details class="more"><summary>Why does the router go back to a busy channel?</summary>
+<p>On Auto, many routers choose a channel at startup and then stay on it. Start it at noon while the neighbours are out and it may be crowded by evening.</p>
+<p>Restart it at a busy hour, or set the channel yourself and press the final Save button. If your choice disappears after a power cut, it was never saved.</p>
+</details>
+<details class="more"><summary>How do I know it helped?</summary>
+<p>Test before and after from the same spot at the same hour, three times each. Watch response time too, because crowding shows there first. Don’t change channel, width and mode together.</p>
+<p>If all three channels are full in your building, move nearby devices to 5 GHz. If a device can’t see the network afterwards, you may have picked a channel it doesn’t support, such as 12 or 13.</p>
+</details>

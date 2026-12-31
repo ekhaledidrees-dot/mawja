@@ -1,92 +1,77 @@
 <!--
 {"title": "192.168.1.1 Not Opening? How to Open Your Router Page", "slug": "open-router-page", "description": "Find your router’s real IP address on Android, iPhone or Windows, open its login page, and fix 192.168.1.1 when it won’t load. Common addresses included.", "h1": "How to open your router’s page, and what to do when it won’t load", "category": "Router", "faq": [{"q": "Is 192.168.1.1 the address of every router?", "a": "No. It’s common, but many routers use 192.168.0.1 or something else. Your phone shows the right one under Gateway or Router in the Wi-Fi details."}, {"q": "Can I open the router page from outside my home?", "a": "Not on a normal setup, and that’s good for you. The address only works inside your network. Leave remote management off unless you truly need it."}, {"q": "Do I need internet to open the router page?", "a": "No. You only need to be connected to the router. The page opens even when the line is down, which is when you need it most."}, {"q": "Why does my browser say the connection isn’t private?", "a": "Many routers use a certificate they made themselves. On your own router’s address, at home, you can choose Advanced and continue."}, {"q": "What is the default router password?", "a": "Look at the sticker. Some older models use admin for both fields, while newer ones ask you to create a password the first time."}], "related": ["router", "router-password", "guide", "download"], "lang": "en"}
 -->
-<p>To open your router’s page, connect to its Wi-Fi, turn off mobile data and type the address printed on its sticker into the browser’s address bar. It’s usually 192.168.1.1 or 192.168.0.1. If it won’t load, the usual reasons are a wrong address, an active VPN, or a phone that’s connected to an extender and not to the router.</p>
-<aside class="cta"></aside>
+<p>Connect to the router’s Wi-Fi, turn off mobile data and type the address on its sticker into the browser’s address bar. It’s usually 192.168.1.1 or 192.168.0.1.</p>
 
 <h2>How do I find my router’s IP address?</h2>
-<p>Don’t guess. Your device already knows it and calls it Gateway or Router.</p>
+<p>Your device already knows it and calls it Gateway or Router. Open the details of the Wi-Fi network you’re on:</p>
 <table>
 <thead><tr><th scope="col">Device</th><th scope="col">Where to look</th></tr></thead>
 <tbody>
-<tr><th scope="row">Samsung</th><td>Settings, Connections, Wi-Fi, the gear beside your network, then View more</td></tr>
-<tr><th scope="row">Xiaomi and Redmi</th><td>Settings, Wi-Fi, tap your network’s name or arrow</td></tr>
-<tr><th scope="row">Pixel and similar</th><td>Settings, Network &amp; internet, Internet, the gear beside your network</td></tr>
-<tr><th scope="row">iPhone</th><td>Settings, Wi-Fi, the “i” beside your network, then Router</td></tr>
-<tr><th scope="row">Windows</th><td>Open Command Prompt, type ipconfig, read Default Gateway</td></tr>
-<tr><th scope="row">Mac</th><td>System Settings, Wi-Fi, Details, TCP/IP, then Router</td></tr>
+<tr><th scope="row">Samsung</th><td>Connections, Wi-Fi, gear, View more</td></tr>
+<tr><th scope="row">Xiaomi</th><td>Wi-Fi, your network’s arrow</td></tr>
+<tr><th scope="row">iPhone</th><td>Wi-Fi, the “i”, then Router</td></tr>
+<tr><th scope="row">Windows</th><td>Command Prompt, ipconfig, Default Gateway</td></tr>
 </tbody>
 </table>
-<p>Does your phone show only its own IP address, such as 192.168.1.25? Change the last part to 1. That guess works in most homes, because routers usually take the first number in the range.</p>
+<p>If you only see the phone’s own address, such as 192.168.1.25, change the last part to 1. That works in most homes.</p>
 
-<h2>Common router login addresses</h2>
+<h2>Common router addresses</h2>
 <table>
-<thead><tr><th scope="col">Router</th><th scope="col">Usual address</th><th scope="col">Note</th></tr></thead>
+<thead><tr><th scope="col">Router</th><th scope="col">Usual address</th></tr></thead>
 <tbody>
-<tr><th scope="row">TP-Link</th><td>192.168.0.1 or 192.168.1.1</td><td>The name tplinkwifi.net works as well</td></tr>
-<tr><th scope="row">Huawei fibre box</th><td>192.168.100.1</td><td>Providers sometimes change it</td></tr>
-<tr><th scope="row">Huawei 4G or 5G router</th><td>192.168.8.1</td><td>For devices that take a SIM</td></tr>
-<tr><th scope="row">ZTE</th><td>192.168.1.1 or 192.168.0.1</td><td>Depends on the model</td></tr>
+<tr><th scope="row">TP-Link</th><td>192.168.0.1 or 192.168.1.1</td></tr>
+<tr><th scope="row">Huawei fibre box</th><td>192.168.100.1</td></tr>
+<tr><th scope="row">Huawei 4G or 5G router</th><td>192.168.8.1</td></tr>
+<tr><th scope="row">ZTE</th><td>192.168.1.1 or 192.168.0.1</td></tr>
 </tbody>
 </table>
-<p>The TP-Link line comes from the company’s own <a href="https://www.tp-link.com/us/support/faq/87/" rel="nofollow">login guide</a>. The others are common defaults. If the table disagrees with your sticker or your Gateway line, believe those.</p>
+<p>TP-Link also accepts tplinkwifi.net, as its <a href="https://www.tp-link.com/us/support/faq/87/" rel="nofollow">login guide</a> says. If the table disagrees with your sticker or Gateway line, believe those.</p>
 
-<h2>192.168.1.1 won’t load: seven fixes in order</h2>
+<h2>192.168.1.1 won’t load: five fixes</h2>
 <ol class="steps">
-<li>Type it in the address bar, not the search box. If you get search results, write http://192.168.1.1 in full.</li>
-<li>Check the spelling. People often type 192.168.l.l with the letter L, or add an extra dot.</li>
-<li>Turn off mobile data. When the Wi-Fi has no internet, the phone may quietly use the SIM, and the SIM can’t reach your router.</li>
-<li>Turn off the VPN and any ad blocker that works as a VPN. They often hide local addresses.</li>
-<li>Try another browser or a private window. An old router page may fail in a new browser.</li>
-<li>Unplug the router for half a minute, plug it back in and wait three minutes. The page can freeze while the internet keeps working.</li>
-<li>Use a laptop and a cable. Some routers only accept management from a wired device.</li>
+<li>Type it in the address bar and not the search box. Watch for the letter l in place of the digit 1.</li>
+<li>Turn off mobile data. The SIM can’t reach your router.</li>
+<li>Turn off the VPN and any ad blocker that works like one.</li>
+<li>Leave the guest network. Many routers hide their page from it.</li>
+<li>Unplug the router for half a minute, wait three minutes, then try another browser.</li>
 </ol>
-<aside class="tip"><p>On a guest network? Many routers block their settings page there on purpose. Join the main network and try again.</p></aside>
+<p>Still nothing? Use a laptop and a cable. Some routers accept management only that way.</p>
 
-<h2>What the error message tells you</h2>
+<h2>Open the router without typing an address</h2>
+<p>Mawja finds the router for you. Open the Router tab on your home Wi-Fi and sign in once to see devices, passwords and a settings check.</p>
+<figure class="phone" data-shot="routerfix" data-alt="Router settings in Mawja with current and suggested values"></figure>
+<p>Support depends on the model. If the app can’t read yours, it offers “The router’s own page”. The <a href="/en/router/">router page</a> explains what to expect.</p>
+
+<h2>More details</h2>
+<details class="more"><summary>What does the error message mean?</summary>
 <table>
-<thead><tr><th scope="col">Message</th><th scope="col">What it means</th><th scope="col">Try</th></tr></thead>
+<thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead>
 <tbody>
-<tr><th scope="row">This site can’t be reached</th><td>Wrong address, or you’re not on that network</td><td>Read the Gateway line again</td></tr>
-<tr><th scope="row">Your connection is not private</th><td>The router signed its own certificate</td><td>Advanced, then continue</td></tr>
-<tr><th scope="row">Unsupported protocol</th><td>The router page is older than the browser allows</td><td>Another browser or an old laptop</td></tr>
-<tr><th scope="row">403 or Access denied</th><td>This device isn’t allowed to manage it</td><td>A cable, or the main network</td></tr>
-<tr><th scope="row">Too many attempts</th><td>Sign-in is locked for a while</td><td>Wait ten minutes, then type slowly</td></tr>
+<tr><th scope="row">This site can’t be reached</th><td>Check the Gateway line again</td></tr>
+<tr><th scope="row">Unsupported protocol</th><td>Try another browser</td></tr>
+<tr><th scope="row">Access denied</th><td>Use a cable or main network</td></tr>
+<tr><th scope="row">Too many attempts</th><td>Wait ten minutes, type slowly</td></tr>
 </tbody>
 </table>
-
-<h2>The page opens but the password is rejected</h2>
-<p>You need the admin password here, not the Wi-Fi password. Then check three details: capital letters, a zero that looks like an O, and whether the technician set a different one when he installed it.</p>
-<p>If nothing works, you’re left with a reset, and that can erase your internet account from the router. Read <a href="/en/blog/change-router-password/">how to change the router password</a> before you touch the button.</p>
-
-<h2>Does the router’s own app work instead?</h2>
-<p>Often, yes. TP-Link has Tether, and other makers have their own apps. They’re comfortable for the basics: the Wi-Fi name, the password and the guest network. They usually leave out the deeper settings, and some ask you to create an account first.</p>
-<p>Boxes supplied by an internet provider are a separate case. The provider may offer its own app, or lock part of the page. If a menu that you’ve seen in a video is missing on yours, that’s the likely reason, and only the provider can open it.</p>
-<p>A laptop is the most comfortable way to use the full page, because many were designed for a wide screen. On a phone, choose Desktop site in the browser menu and turn the phone sideways.</p>
-
-<h2>Two routers or an extender: which page do I open?</h2>
-<p>Many homes have the provider’s box plus a second router bought for coverage. Each has its own address and its own password.</p>
-<div class="cards">
-<div class="card"><i data-i="link"></i><strong>The provider’s box</strong><span>Holds the internet account, the line figures and the port settings.</span></div>
-<div class="card"><i data-i="wifi"></i><strong>Your own router</strong><span>Holds the Wi-Fi name and password if you’re connected to it.</span></div>
-<div class="card"><i data-i="repeat"></i><strong>An extender</strong><span>Often has a page with only a few settings, or just an app.</span></div>
-</div>
-<p>The Gateway line shows the one that runs the network you’re on right now. To reach the other one, join its Wi-Fi first.</p>
-
-<h2>You’re in. What’s worth changing?</h2>
-<p>Most of the page can stay as it is. These five are useful and low risk:</p>
+</details>
+<details class="more"><summary>The page opens but rejects my password</summary>
+<p>It wants the admin password, not the Wi-Fi one. Check capital letters and a zero that looks like an O. The technician may also have set his own.</p>
+<p>A factory reset is the last resort, because it can erase your internet account from the router. Read <a href="/en/blog/change-router-password/">how to change the router password</a> first.</p>
+</details>
+<details class="more"><summary>I have two routers. Which page do I open?</summary>
+<p>The provider’s box holds the internet account and the line figures. Your own router holds the Wi-Fi name and password if you’re connected to it.</p>
+<p>The Gateway line shows the one running the network you’re on now. To reach the other, join its Wi-Fi first.</p>
+</details>
+<details class="more"><summary>What’s worth changing, and what isn’t?</summary>
+<p>Worth it: the admin password, the Wi-Fi password and the 2.4 GHz channel in a crowded building. Check the list of <a href="/en/blog/connected-devices/">connected devices</a> too.</p>
+<p>Leave the WAN or Internet section alone. One wrong field there takes the whole home offline. Take a photo of the screen before every change.</p>
+</details>
+<details class="more"><summary>What do Mawja’s router messages mean?</summary>
 <ul>
-<li>The admin password, if it’s still the factory one.</li>
-<li>The Wi-Fi password, with WPA2 or WPA3 security.</li>
-<li>The 2.4 GHz channel, if you live in a crowded building.</li>
-<li>The DNS addresses, if you want to <a href="/en/blog/block-adult-sites-phone-router/">block adult sites for the whole home</a>.</li>
-<li>The list of <a href="/en/blog/connected-devices/">connected devices</a>, to see who’s using your line.</li>
+<li><strong>“A VPN is on and blocks access to the router”:</strong> tap “Turn off VPN”.</li>
+<li><strong>“The router did not answer”:</strong> join your home Wi-Fi.</li>
+<li><strong>“Someone else is signed in to the router”:</strong> sign out on the other device.</li>
 </ul>
-<aside class="tip warn"><p>Leave the WAN or Internet section alone unless you have its values written down. One wrong field there takes the whole home offline until the provider fixes it.</p></aside>
-<p>Take a photo of the screen before every change. It’s the easiest undo you’ll ever have.</p>
-
-<h2>Open the router from the Mawja app</h2>
-<p>Mawja finds the router for you, so there’s no address to type. The app asks for the user name and password once, then shows connected devices, passwords and a settings check in plain words. If your model isn’t one it can read, it offers “The router’s own page” inside the app.</p>
-<figure class="phone" data-shot="routerfix" data-alt="Router settings in Mawja with current and suggested values"></figure>
-<p>If you see “A VPN is on and blocks access to the router”, tap “Turn off VPN”. If you see “The router did not answer”, check that you’re on your home Wi-Fi. More cases are covered in <a href="/en/troubleshooting/">troubleshooting</a>.</p>
-<p>The password stays on your phone, and “Sign out of the router” erases it. Support depends on the model, so the app may do less on yours than on your neighbour’s.</p>
+<p>Your router password stays on the phone, and “Sign out of the router” erases it.</p>
+</details>

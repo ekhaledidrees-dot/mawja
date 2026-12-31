@@ -21,20 +21,8 @@
    "a": "Mawja doesn’t combine two SIMs’ speeds. Android uses one SIM for data at a time, and you can change which one with a tap."
   },
   {
-   "q": "Will calls to my second SIM still arrive while the first carries data?",
-   "a": "Normally yes, as long as the second SIM is on and has coverage. On some phones the internet pauses during the call."
-  },
-  {
    "q": "Does it work with an eSIM?",
    "a": "Mawja shows every active SIM that Android reports, physical or eSIM. We haven’t tried that on every model."
-  },
-  {
-   "q": "Do I need direct control to see both SIMs?",
-   "a": "No. The phone permission is enough for the name, network type and signal. Switching and changing modes need direct control."
-  },
-  {
-   "q": "Why did the mode return to Auto after I switched SIMs?",
-   "a": "Some phones, including certain Samsung models, reset it. Mawja restores your choice and says “The phone changed it, your choice is back”."
   },
   {
    "q": "Which SIM does the daily limit count?",
@@ -43,96 +31,61 @@
  ]
 }
 -->
-<p>With two SIMs in one phone, use the one that’s faster where you are for internet, and the number people know for calls. Mawja shows both on the first screen, each with its own network buttons and speed test.</p>
-<p>To swap the SIM that carries your data, tap “Use for internet” under it. There’s no need to dig through phone settings.</p>
-<aside class="cta"></aside>
-<ul class="facts"><li><i data-i="sim"></i><strong>Both SIMs</strong><span>On one screen</span></li><li><i data-i="repeat"></i><strong>Swap data</strong><span>With one tap</span></li><li><i data-i="cell"></i><strong>A mode each</strong><span>One doesn’t affect the other</span></li><li><i data-i="gauge"></i><strong>A test each</strong><span>Even while Wi-Fi is on</span></li></ul>
-<h2>What do I see for each SIM?</h2>
-<ul>
-<li>The operator’s name and whether it’s SIM 1 or SIM 2.</li>
-<li>The current network, such as 4G+ or 3G, and the signal in dBm. <a href="/en/blog/signal-dbm/">Reading dBm</a> explains that figure.</li>
-<li>An “Internet” label on the SIM that carries your data.</li>
-<li>Network mode buttons, with one line below that says what happened.</li>
-</ul>
+<p>Use the SIM that’s faster where you are for internet, and the number people know for calls. In Mawja you swap them by tapping “Use for internet”, and each SIM keeps its own network mode.</p>
 <figure class="phone" data-shot="home" data-alt="Mawja home screen with the data SIM, its signal and its mode buttons"></figure>
-<h2>How do I switch the data SIM?</h2>
+<h2>Which mode for which SIM?</h2>
+<table><thead><tr><th scope="col">SIM</th><th scope="col">Mode</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><th scope="row">For internet</th><td>4G + calls</td><td>Returns to 4G, still rings</td></tr>
+<tr><th scope="row">For calls and texts</th><td>Auto</td><td>Needs coverage, not speed</td></tr>
+<tr><th scope="row">Data with no calls</th><td>4G only</td><td>No ringing to lose</td></tr>
+</tbody></table>
+<p>Changing one SIM’s mode leaves the other alone.</p>
+<h2>When is this useful?</h2>
+<div class="can"><div class="yes"><h3>Useful if</h3><ul><li>Speeds differ from place to place</li><li>You swap the data SIM often</li><li>You want 4G on one only</li></ul></div><div class="no"><h3>Not useful if</h3><ul><li>The second SIM has no data</li><li>You want to add both speeds together</li><li>Your phone is older than Android 11</li></ul></div></div>
+<p>Older phones still show both SIMs and can test the data one. Swap them from the phone’s settings.</p>
+<h2>Mind your calling SIM</h2>
+<aside class="tip warn"><p>Don’t put “4G only” or “5G only” on a SIM where you expect calls until someone has rung it. Without VoLTE on that line, it won’t ring. <a href="/en/4g-only/">Locking 4G</a> explains the difference.</p></aside>
+<h2>More details</h2>
+<details class="more"><summary>How do I switch the data SIM?</summary>
 <ol class="steps">
-<li>Open Mawja, tap “Show 4G and 5G options” and allow the phone permission.</li>
-<li><a href="/en/guide/">Turn on direct control</a> if you haven’t. It’s done once, on Android 11 or newer.</li>
-<li>Scroll to the other SIM and tap “Use for internet”.</li>
+<li>Tap “Show 4G and 5G options” and allow the phone permission.</li>
+<li><a href="/en/guide/">Turn on direct control</a> once.</li>
+<li>Tap “Use for internet” under the other SIM.</li>
 <li>Wait for the “Internet” label to move to it.</li>
 </ol>
-<p>If data was on before the swap, the app turns it on for the new SIM too. Some phones keep a separate data switch for each SIM, which is why the internet can vanish after a manual change.</p>
-<h3>From the phone’s settings</h3>
-<p>On a Pixel, open Settings, then Network &amp; internet, then SIMs. There you can <a href="https://support.google.com/pixelphone/answer/9449293?hl=en">choose one SIM for calls and another for mobile data</a>. Other brands have a similar page, often called SIM manager. That route needs no app at all.</p>
-<h2>Which SIM should I use for data?</h2>
-<ol class="flow"><li><i data-i="gauge"></i><strong>Test one</strong><span>Where you sit</span></li><li><i data-i="gauge"></i><strong>Test the other</strong><span>Same chair</span></li><li><i data-i="data"></i><strong>Compare cost</strong><span>Per gigabyte</span></li><li><i data-i="check"></i><strong>Choose</strong><span>And set the mode</span></li></ol>
-<p>Start with speed in the place you spend most of your day. Then look at price: divide what the plan costs by its size. A plan at 10 for 5 GB works out at 2 per gigabyte, while 15 for 20 GB is under 1.</p>
-<table><thead><tr><th scope="col">Your situation</th><th scope="col">Use for data</th></tr></thead><tbody>
-<tr><th scope="row">Both are about equally fast</th><td>The cheaper one per gigabyte</td></tr>
-<tr><th scope="row">One is faster at home, slower at work</th><td>The one for wherever you use most data</td></tr>
-<tr><th scope="row">The first plan is nearly finished</th><td>The second, until renewal day</td></tr>
-<tr><th scope="row">One has no 4G in your area</th><td>The other</td></tr>
-</tbody></table>
-<h2>How to compare the two fairly</h2>
-<p>Tap “Measure speed” under each SIM. Testing the one that doesn’t carry data makes it the data SIM for a few seconds, so it needs direct control.</p>
-<figure class="bars"><figcaption>The most data a comparison can use</figcaption><ul><li><span class="k">Light test on both</span><span class="bar"><i style="inline-size:42%"></i></span><span class="v">40 MB</span></li><li><span class="k">Mode comparison on one</span><span class="bar"><i style="inline-size:50%"></i></span><span class="v">48 MB</span></li><li><span class="k">Mode comparison on both</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">96 MB</span></li></ul><p class="note">Worked out from the app’s limits: 20 MB for each light test and 12 MB for each mode, on a phone with four modes. The data comes out of the plan of the SIM being tested.</p></figure>
-<p>Sit in the same chair and test at the same hour, then repeat once in the evening. The full method is on the <a href="/en/sim-speed-test/">SIM speed test page</a>.</p>
-<figure class="phone" data-shot="compare" data-alt="Network modes compared on one SIM in Mawja with a result for each"></figure>
-<h2>Which mode for which SIM?</h2>
-<table><thead><tr><th scope="col">SIM</th><th scope="col">Its job</th><th scope="col">Suggested mode</th><th scope="col">Why</th></tr></thead><tbody>
-<tr><th scope="row">First</th><td>Internet</td><td>4G + calls</td><td>Stays on the faster network and still rings</td></tr>
-<tr><th scope="row">Second</th><td>Calls only</td><td>Auto</td><td>Takes whatever carries the call</td></tr>
-<tr><th scope="row">Second</th><td>Bank texts only</td><td>Auto</td><td>Needs coverage, not speed</td></tr>
-<tr><th scope="row">Either</th><td>Data with no calls</td><td>4G only</td><td>Missed calls don’t matter</td></tr>
-</tbody></table>
-<p>Changing one SIM’s mode leaves the other alone. There’s no reason to lock your calling SIM to 4G, and it could stop ringing if the line lacks VoLTE. <a href="/en/4g-only/">Locking 4G</a> explains the difference.</p>
-<aside class="tip warn"><p>Before you put “4G only” or “5G only” on a SIM where you expect important calls, have someone ring it.</p></aside>
-<h2>Why does data stop when I talk on the other SIM?</h2>
-<p>Most dual-SIM phones keep both SIMs listening but talk on one at a time. On Pixels older than the 8a, for example, <a href="https://support.google.com/pixelphone/answer/9449293?hl=en">a call on one SIM sends calls to the other to voicemail</a>.</p>
-<p>To see how yours behaves, play a video over the first SIM’s data and have someone call the second. If the video stops when you answer, yours is one of these phones. A few things can help:</p>
+<p>If mobile data was on, the app turns it on for the new SIM too. Without an app, on a Pixel, go to Settings, Network &amp; internet, then <a href="https://support.google.com/pixelphone/answer/9449293?hl=en">SIMs</a>. Other phones have a similar page.</p>
+</details>
+<details class="more"><summary>How do I choose the data SIM?</summary>
+<p>Tap “Measure speed” under each one, from the same spot at the same hour. Two light tests use 40 MB at most. Repeat once in the evening, because congestion can flip the result.</p>
+<p>If they’re close, take the cheaper one per gigabyte: divide the price of the plan by its size. The full method is on the <a href="/en/sim-speed-test/">SIM speed test page</a>.</p>
+</details>
+<details class="more"><summary>Why does data stop when I talk on the other SIM?</summary>
+<p>Many phones listen on both SIMs but talk on one. To check, play a video over the first SIM’s data and have someone call the second. If the video stops when you answer, yours is one of them.</p>
 <ul>
-<li>Look for a “Data during calls” option in your SIM settings and turn it on.</li>
-<li>Use Wi-Fi during long calls.</li>
-<li>Keep calls and data on a single SIM that supports VoLTE.</li>
+<li>Look in SIM settings for an option to use data during calls.</li>
+<li>Use Wi-Fi for long calls.</li>
+<li>Keep calls and data on one SIM that has VoLTE.</li>
 </ul>
-<p>Mawja can’t change this. It comes from the phone’s own hardware.</p>
-<h2>Can both SIMs use 5G?</h2>
-<p>It depends on the phone. Some allow 5G on one SIM at a time, normally the one used for data. If the 5G icon disappeared after a swap, make the 5G SIM your data SIM again and wait a minute somewhere you know it works. If the icon returns, the limit is in the phone and not the operator. The <a href="/en/5g-only/">5G modes page</a> helps you choose after that.</p>
-<h2>What if the phone resets the mode after a swap?</h2>
-<p>Mawja watches for exactly that moment, because some Samsung phones go back to automatic when the data SIM changes. Give it a few seconds and you’ll see “The phone changed it, your choice is back”.</p>
-<p>After three resets in an hour the app stops trying and tells you, instead of fighting the phone forever. Choose the mode from the phone’s own settings then, or leave it on Auto and compare speeds. You may not need a lock.</p>
-<h2>Three setups that work well</h2>
-<div class="cards"><div class="card"><i data-i="home"></i><strong>Travelling</strong><span>Home SIM on Auto for texts, a local SIM on 4G for data</span></div><div class="card"><i data-i="person"></i><strong>Work and personal</strong><span>Work number for calls, personal SIM for data, and the bills stay apart</span></div><div class="card"><i data-i="battery"></i><strong>A spare</strong><span>A small plan on the second SIM for when the first one fails</span></div></div>
-<p>For the third, keep the spare switched on and try it once a month. When the first goes down, open Mawja and tap “Use for internet” under the second.</p>
-<h2>A checklist before you travel</h2>
+<p>Mawja can’t change this, because it comes from the phone’s hardware.</p>
+</details>
+<details class="more"><summary>Why did the mode go back to Auto?</summary>
+<p>Some Samsung phones do that when the data SIM changes. Mawja restores your choice within seconds and says “The phone changed it, your choice is back”. If the phone insists, the app stops after three times in an hour and tells you.</p>
+<p>If the 5G icon vanished after the swap, your phone may allow 5G on one SIM only.</p>
+</details>
+<details class="more"><summary>Before you travel with two SIMs</summary>
 <ol class="steps">
 <li>Set up direct control at home, since it needs Wi-Fi.</li>
-<li>Return both SIMs to Auto. The network you locked may not exist where you’re going.</li>
-<li>Turn off roaming on your home SIM, but leave the SIM active so texts arrive.</li>
-<li>Fit the local SIM on arrival and tap “Use for internet” under it.</li>
-<li>Run one light test, and compare modes if things feel slow.</li>
+<li>Return both SIMs to Auto, because your usual network may not exist there.</li>
+<li>Turn off roaming on your home SIM, but keep it active for texts.</li>
+<li>Fit the local SIM and tap “Use for internet” under it.</li>
 </ol>
-<p>Settings are saved for each SIM separately, so the local one won’t disturb your own.</p>
-<h2>Common mistakes</h2>
-<ul>
-<li><strong>Two big plans.</strong> Only one is used at a time. A large plan and a small backup suit most people.</li>
-<li><strong>Testing one in the morning and one at night.</strong> Congestion can flip the result.</li>
-<li><strong>Forgetting the swap.</strong> Check the “Internet” label before a long video on the small plan.</li>
-<li><strong>Swapping during a call.</strong> Hang up first.</li>
-<li><strong>Leaving a SIM with no coverage on.</strong> The phone keeps searching for it, which can cost battery. Turn it off in settings for the day.</li>
-</ul>
-<h2>Which SIM used my data?</h2>
-<p>The <a href="/en/data-usage/">usage screen</a> adds up mobile data from both SIMs and doesn’t separate them. For what’s left on each plan, ask the operator. Before you move to the small plan, turn on “Selected apps only” so a background update can’t swallow it.</p>
-<h2>What do the messages mean?</h2>
-<table><thead><tr><th scope="col">Message</th><th scope="col">Meaning</th><th scope="col">Fix</th></tr></thead><tbody>
-<tr><th scope="row">No SIM card</th><td>Android reports no SIM</td><td>Reseat it or enable it in settings</td></tr>
-<tr><th scope="row">Direct control is needed to test the other SIM</th><td>The test has to swap SIMs briefly</td><td>Set it up, or swap by hand</td></tr>
-<tr><th scope="row">The phone rejected this change</th><td>Android didn’t accept the swap</td><td>Use the phone’s settings</td></tr>
-<tr><th scope="row">Mobile data is off</th><td>No SIM is carrying data</td><td>Turn on “Mobile data” on the home screen</td></tr>
+</details>
+<details class="more"><summary>Messages and what to do</summary>
+<table><thead><tr><th scope="col">Message</th><th scope="col">Fix</th></tr></thead><tbody>
+<tr><th scope="row">No SIM card</th><td>Reseat it or enable it</td></tr>
+<tr><th scope="row">Direct control is needed to test the other SIM</th><td>Set it up, or swap by hand</td></tr>
+<tr><th scope="row">The phone rejected this change</th><td>Swap in the phone’s settings</td></tr>
+<tr><th scope="row">Mobile data is off</th><td>Turn it on from Home</td></tr>
 </tbody></table>
-<h2>When won’t this help?</h2>
-<div class="can"><div class="yes"><h3>Useful if</h3><ul><li>Speeds differ between the two depending on where you are</li><li>You change the data SIM often</li><li>You want 4G on one and the other left alone</li></ul></div><div class="no"><h3>Not useful if</h3><ul><li>The second SIM has no data plan</li><li>You’re on Wi-Fi all day</li><li>You hoped to add the two speeds together</li><li>Your phone is older than Android 11 and you want to swap from the app</li></ul></div></div>
-<p>Older phones still show both SIMs and can test the data one. Swapping hasn’t been tried on every model. For the thinking behind the choice, read <a href="/en/blog/dual-sim-internet/">which SIM for data and which for calls</a>.</p>
-<h2>Is my call information private?</h2>
-<p>The app reads the operator’s name, network type, signal, and whether a call is in progress. It doesn’t read numbers, call history or messages, and nothing leaves the phone.</p>
+<p>Swapping hasn’t been tried on every phone model. The app doesn’t read your numbers or call history.</p>
+</details>

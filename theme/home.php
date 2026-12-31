@@ -24,7 +24,7 @@ global $wp_query;
 		<?php endforeach; ?>
 	</ul></nav>
 	<?php
-	echo mawja_post_cards( $wp_query->posts, 'h2', true );
+	echo mawja_post_cards( $wp_query->posts, 'h2' );
 	the_posts_pagination(
 		array(
 			'prev_text'          => mawja_t( 'السابق', 'Previous' ),
@@ -35,7 +35,7 @@ global $wp_query;
 	);
 	?>
 </div>
-<div class="wrap end"><?php echo mawja_endbar(); ?></div>
+<?php echo mawja_endbar(); ?>
 </div>
 <?php
 get_footer();

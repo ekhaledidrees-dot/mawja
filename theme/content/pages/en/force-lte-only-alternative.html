@@ -1,0 +1,70 @@
+<!--
+{
+ "slug": "force-lte-only-alternative",
+ "kind": "alternative",
+ "app": "Force LTE Only",
+ "group": "net",
+ "title": "Force LTE Only alternative: Mawja, free with no ads",
+ "description": "A Force LTE Only alternative with no ads and no root. See how Mawja compares, when to keep the app you have, and how to switch without losing calls.",
+ "h1": "Force LTE Only alternative: Mawja",
+ "lead": "Sets a mode for each SIM and restores it if the phone changes it.",
+ "shot": [
+  "modes",
+  "Network mode buttons in Mawja with 4G only locked and connected"
+ ],
+ "related": [
+  "4g-only",
+  "two-sims",
+  "5g-only",
+  "compare"
+ ],
+ "faq": [
+  {
+   "q": "Is Mawja the same as Force LTE Only?",
+   "a": "No. Both lock the network type, but Mawja needs a one-time setup and adds speed tests, a Wi-Fi check and router tools."
+  },
+  {
+   "q": "Is Mawja really free?",
+   "a": "Yes. There are no ads, purchases or accounts, and the code is open under GPL-3.0."
+  },
+  {
+   "q": "Can I use both apps?",
+   "a": "You can keep both installed, but change the network from only one. Mawja restores your choice, so it will fight changes made elsewhere."
+  },
+  {
+   "q": "Does Mawja work on every phone?",
+   "a": "No. Changing the network needs Android 11 or newer and a phone that accepts the command. It hasn’t been tried on every model."
+  }
+ ]
+}
+-->
+<p>Switch to Mawja if your phone keeps leaving 4G after you pick it, or if you want calls to keep coming through. Stay with Force LTE Only if it already works on your phone, because Mawja needs a one-time setup on Android 11 or newer.</p>
+<h2>At a glance</h2>
+<table><thead><tr><th scope="col">Feature</th><th scope="col">Mawja</th><th scope="col">Force LTE Only</th></tr></thead><tbody>
+<tr><th scope="row">Lock to 4G</th><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Lock to 5G</th><td>If the phone supports it</td><td>5G devices supported</td></tr>
+<tr><th scope="row">Mode that keeps calls</th><td>Yes</td><td>Not stated</td></tr>
+<tr><th scope="row">Restores a changed mode</th><td>Yes</td><td>Not stated</td></tr>
+<tr><th scope="row">Works on every phone</th><td>No</td><td>No</td></tr>
+<tr><th scope="row">Ads</th><td>No</td><td>Yes</td></tr>
+<tr><th scope="row">Price</th><td>Free</td><td>Free, with in-app purchases</td></tr>
+<tr><th scope="row">Open source</th><td>Yes</td><td>Not stated</td></tr>
+<tr><th scope="row">Where to get it</th><td>This site and GitHub</td><td>Google Play</td></tr>
+</tbody></table>
+<h2>Which one should you pick?</h2>
+<div class="can"><div class="yes"><h3>Mawja fits better if</h3><ul><li>Your phone undoes your choice by itself</li><li>You want a different mode on each SIM</li><li>You want to know which mode is fastest</li></ul></div><div class="no"><h3>Force LTE Only fits better if</h3><ul><li>It already works on your phone</li><li>Your phone is older than Android 11</li><li>You only install from Google Play</li></ul></div></div>
+<h2>How to switch</h2>
+<ol class="flow"><li><i data-i="undo"></i><strong>Go back to auto</strong><span>In your phone’s network settings</span></li><li><i data-i="down"></i><strong>Install Mawja</strong><span>One file</span></li><li><i data-i="key"></i><strong>Set up control</strong><span>Just once</span></li><li><i data-i="sim"></i><strong>Pick a mode</strong><span>4G + calls</span></li></ol>
+<p>Setup needs Wi-Fi for a moment. Start with your data SIM only, then ask someone to call you and check that it rings.</p>
+<h2>More details</h2>
+<details class="more"><summary>Why does the button do nothing on some phones?</summary>
+<p>The store page for Force LTE Only says plainly that it can’t support every phone, since some brands block forced network switching. That’s a limit of the phone, not a fault in the app.</p>
+<p>Mawja takes another route. You <a href="/en/guide/">turn on direct control</a> through Android’s wireless debugging, with no root or computer. It may work where another app didn’t, but a phone can refuse this too, and Mawja tells you if it does.</p>
+</details>
+<details class="more"><summary>What happens to my calls?</summary>
+<p>In any app, a strict 4G lock can stop your phone ringing if your line has no VoLTE. Mawja warns you first and offers “4G + calls”, which leaves 3G open for the call and then returns to 4G. A call that lands in those few seconds could be missed. See <a href="/en/4g-only/">4G only</a>.</p>
+</details>
+<details class="more"><summary>What happens after a restart?</summary>
+<p>Mawja remembers your choice, but Android switches direct control off when it restarts. It may need Wi-Fi or a tap to come back. And if there’s no network in the mode you picked, Mawja goes back to the previous one so you aren’t left offline.</p>
+</details>
+<p class="note">Sources, December 2026: <a href="https://play.google.com/store/apps/details?id=com.xsquarestudio.forcelte">Force LTE Only on Google Play</a>. “Not stated” means we didn’t find it on these pages. Names belong to their owners, and Mawja isn’t affiliated with them.</p>

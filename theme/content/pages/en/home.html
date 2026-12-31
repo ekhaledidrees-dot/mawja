@@ -8,31 +8,19 @@
  "faq": [
   {
    "q": "Is Mawja really free?",
-   "a": "Yes, all of it. There’s no paid version, no ads and no account. <a href=\"/en/open-source/\">The code is public</a> under GPL-3.0 if you’d like to check."
+   "a": "Yes, all of it. There’s no paid version, no ads and no account. <a href=\"/en/open-source/\">The code is public</a> if you’d like to check."
   },
   {
    "q": "Does it need root?",
-   "a": "No root and no computer. Changing the network mode needs <a href=\"/en/guide/\">a one-time setup</a> on the phone itself, with Android 11 or newer."
+   "a": "No root and no computer. Changing the network mode needs <a href=\"/en/guide/\">a one-time setup</a> on Android 11 or newer."
   },
   {
    "q": "Will I lose calls if I lock 4G?",
-   "a": "Choose “4G + calls” and calls still get through. “4G only” can block them if your line has no VoLTE, and the app warns you. More on <a href=\"/en/4g-only/\">the 4G page</a>."
-  },
-  {
-   "q": "Does it work with any router?",
-   "a": "Support is widest for TP-Link, Huawei, ZTE and Trendchip/Realtek routers, and depends on the model. Others open through their own page inside the app."
+   "a": "Choose “4G + calls” and calls still get through. “4G only” can block them if your line has no VoLTE, and the app warns you."
   },
   {
    "q": "Will it make my internet faster?",
-   "a": "It can’t raise the speed you pay for. It shows where speed is lost, stops your phone from falling to a slower network, and corrects Wi-Fi and router settings."
-  },
-  {
-   "q": "Why isn’t it on Google Play?",
-   "a": "You get it from this site or from GitHub. To be sure your file is genuine, use the <a href=\"/en/verify/\">verify page</a>."
-  },
-  {
-   "q": "Is there an iPhone or Windows version?",
-   "a": "No. Mawja is for Android phones only, from Android 8 up."
+   "a": "It can’t raise the speed you pay for. It shows where speed is lost, and stops your phone from falling to a slower network."
   }
  ]
 }
@@ -43,142 +31,65 @@
 <div class="wrap">
 <div class="text">
 <h1>Lock 4G. Know your SIM’s speed.</h1>
-<p class="lead">Mawja controls your phone’s network, Wi-Fi and router, without ads.</p>
-<p class="links">{{button Download Mawja free|big}} <a class="more" href="/en/guide/">How to turn it on</a></p>
+<p class="lead">Control your phone’s network, Wi-Fi and router from one app, without ads.</p>
+<p>{{button Download Mawja free|big}}</p>
 <ul class="spec"><li>Version {{version}}</li><li>Android 8 or newer</li><li>About {{size}} MB</li></ul>
 </div>
 {{shot home|Mawja home screen: signal strength and network mode buttons for each SIM||eager}}
 </div>
 </section>
 
-<section class="wrap block goals">
+<section class="band"><div class="wrap goals">
 <h2>What do you want to do?</h2>
 <fieldset class="tabs"><legend class="sr">Choose a task</legend>
 <input class="sr" type="radio" name="goal" id="g0" checked><label for="g0"><i data-i="cell"></i>Lock 4G</label>
 <input class="sr" type="radio" name="goal" id="g1"><label for="g1"><i data-i="speed"></i>Test speed</label>
 <input class="sr" type="radio" name="goal" id="g2"><label for="g2"><i data-i="wifi"></i>Fix Wi-Fi</label>
-<input class="sr" type="radio" name="goal" id="g3"><label for="g3"><i data-i="router"></i>Tune the router</label>
-<input class="sr" type="radio" name="goal" id="g4"><label for="g4"><i data-i="shield"></i>Protect my kids</label>
+<input class="sr" type="radio" name="goal" id="g3"><label for="g3"><i data-i="shield"></i>Protect kids</label>
 </fieldset>
-<div class="goal g0"><div>
-<ol class="flow"><li><i data-i="settings"></i><strong>Turn on control</strong><span>Once</span></li><li><i data-i="sim"></i><strong>Pick the SIM</strong><span>On the first screen</span></li><li><i data-i="cell"></i><strong>Tap a mode</strong><span>4G + calls</span></li><li><i data-i="check"></i><strong>Locked and connected</strong><span>It returns by itself after a drop</span></li></ol>
-<p>If there’s no 4G where you are, your phone goes back to its previous mode, so you’re never left offline. <a href="/en/4g-only/">Locking 4G in detail</a></p>
-</div>{{shot modecards|Network mode buttons for each SIM in Mawja}}</div>
-<div class="goal g1"><div>
-<ol class="flow"><li><i data-i="sim"></i><strong>Pick the SIM</strong><span>Even while Wi-Fi is on</span></li><li><i data-i="data"></i><strong>Read the cost</strong><span>Before you start</span></li><li><i data-i="speed"></i><strong>Measure</strong><span>Down, up and response</span></li><li><i data-i="repeat"></i><strong>Compare modes</strong><span>And find the fastest</span></li></ol>
-<p>A light test never uses more than 20 MB of your plan. <a href="/en/sim-speed-test/">How the SIM test works</a></p>
-</div>{{shot speed|SIM speed test result in Mawja}}</div>
-<div class="goal g2"><div>
-<ol class="flow"><li><i data-i="search"></i><strong>Check</strong><span>46 items</span></li><li><i data-i="alert"></i><strong>Start with the first problem</strong><span>The fix is beside it</span></li><li><i data-i="undo"></i><strong>Check again</strong><span>Compare before and after</span></li></ol>
-<p>Anything the phone can’t find out is listed as unknown, not counted as fine. <a href="/en/wifi-check/">What it checks</a></p>
-</div>{{shot wifi|Wi-Fi check result in Mawja}}</div>
-<div class="goal g3"><div>
-<ol class="flow"><li><i data-i="wifi"></i><strong>Join your Wi-Fi</strong><span>At home</span></li><li><i data-i="key"></i><strong>Sign in</strong><span>With the router password</span></li><li><i data-i="tune"></i><strong>Correct</strong><span>One item, or all</span></li><li><i data-i="undo"></i><strong>Undo a value</strong><span>If it doesn’t suit you</span></li></ol>
-<p>What the app can do depends on your router’s model. <a href="/en/router/">Supported routers</a></p>
-</div>{{shot router|Router screen in Mawja}}</div>
-<div class="goal g4"><div>
-<ol class="flow"><li><i data-i="shield"></i><strong>Turn on the block</strong><span>Tested right away</span></li><li><i data-i="people"></i><strong>Set a quota</strong><span>GB for each person</span></li><li><i data-i="moon"></i><strong>Choose a bedtime</strong><span>The internet stops</span></li><li><i data-i="lock"></i><strong>Lock with a PIN</strong><span>Only you know it</span></li></ol>
-<p>No tool is impossible to get around, so we list the known gaps. <a href="/en/block-adult-sites/">Blocking adult sites</a></p>
-</div>{{shot block|Block screen in Mawja}}</div>
-</section>
-
-<section class="wrap block">
-<h2>A tool for each internet problem</h2>
-{{bento}}
-<p class="links"><a class="btn ghost" href="/en/features/">All features</a></p>
-</section>
-
-<section class="wrap block">
-<h2>Pick a mode, see what it means</h2>
-{{modes}}
-</section>
-
-<section class="deep"><div class="wrap">
-<h2>What you won’t find in Mawja</h2>
-<ul class="zero">
-<li><i data-i="x"></i><strong>Ads</strong><span>Nothing pops up in the middle of a check</span></li>
-<li><i data-i="person"></i><strong>Signing up</strong><span>Open the app and start</span></li>
-<li><i data-i="eye-off"></i><strong>Data collection</strong><span>We have no server to receive it</span></li>
-<li><i data-i="lock"></i><strong>Hidden code</strong><span><a href="/en/open-source/">The code is public</a></span></li>
-</ul>
+<div class="goal g0"><ol class="flow"><li><i data-i="settings"></i><strong>Turn on control</strong><span>Once</span></li><li><i data-i="sim"></i><strong>Pick the SIM</strong><span>On the first screen</span></li><li><i data-i="check"></i><strong>Tap “4G + calls”</strong><span>Calls still get through</span></li></ol><p>No 4G where you are? Your phone goes back by itself. <a href="/en/4g-only/">Locking 4G</a></p></div>
+<div class="goal g1"><ol class="flow"><li><i data-i="sim"></i><strong>Pick the SIM</strong><span>Even while Wi-Fi is on</span></li><li><i data-i="data"></i><strong>Read the cost</strong><span>Before you start</span></li><li><i data-i="check"></i><strong>Measure</strong><span>Down, up and response</span></li></ol><p>A light test never uses more than 20 MB. <a href="/en/sim-speed-test/">SIM speed test</a></p></div>
+<div class="goal g2"><ol class="flow"><li><i data-i="search"></i><strong>Check</strong><span>46 items</span></li><li><i data-i="alert"></i><strong>Start with the first problem</strong><span>The fix is beside it</span></li><li><i data-i="check"></i><strong>Check again</strong><span>And compare</span></li></ol><p>Anything your phone can’t find out is listed as unknown. <a href="/en/wifi-check/">Wi-Fi check</a></p></div>
+<div class="goal g3"><ol class="flow"><li><i data-i="shield"></i><strong>Turn on the block</strong><span>On the phone or router</span></li><li><i data-i="moon"></i><strong>Set a bedtime</strong><span>The internet stops</span></li><li><i data-i="lock"></i><strong>Lock with a PIN</strong><span>Only you know it</span></li></ol><p>No tool is impossible to get around, so we list the gaps. <a href="/en/block-adult-sites/">Blocking sites</a></p></div>
 </div></section>
 
-<section class="wrap block">
+<section class="band tint"><div class="wrap">
+<h2>What’s inside</h2>
+<p>Most of it works as soon as you install. Changing the network mode and blocking need a <a href="/en/guide/">one-time setup</a> on your phone.</p>
+{{tools 6}}
+<p class="links"><a class="btn ghost" href="/en/features/">All features</a></p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>What you won’t find</h2>
+<ul class="zero"><li><i data-i="x"></i><strong>Ads</strong><span>None, ever</span></li><li><i data-i="person"></i><strong>An account</strong><span>Open and start</span></li><li><i data-i="eye-off"></i><strong>Data collection</strong><span>We have no server</span></li><li><i data-i="lock"></i><strong>Hidden code</strong><span>It’s all public</span></li></ul>
+</div></section>
+
+<section class="band deep"><div class="wrap show">
+<div><h2>Which mode is fastest where you are?</h2>
+<p>One tap tests 4G, 5G and the other modes on your SIM, and a second tap locks the fastest. You see how much data it will use before you start.</p>
+<p><a class="more" href="/en/sim-speed-test/">How the comparison works</a></p></div>
+{{shot compare|Speed comparison of network modes in Mawja, with a button to use the fastest}}
+</div></section>
+
+<section class="band"><div class="wrap">
 <h2>Screens from the app</h2>
 {{shotsrow}}
-</section>
+</div></section>
 
-<div class="block"></div>
-<!--text-->
-<p><strong>Mawja</strong> does the work of four apps: it holds your network mode, tests speed, checks Wi-Fi and gets you into your router. Open it when the internet slows down. It tells you where the problem is, repairs what it can, and says plainly what’s left for your provider.</p>
-<aside class="cta"></aside>
-<h2>How does Mawja work?</h2>
-<p>The app reads your network straight from your phone: signal strength and type, Wi-Fi, and the path to the router and on to the internet. None of it passes through a server of ours.</p>
-<p>There are two levels of tools. The first works as soon as you install it: checks, speed tests, router and data usage. The second needs <a href="/en/guide/">direct control</a>, because Android doesn’t let an ordinary app change the network type. You turn it on once, on your phone, without root or a computer.</p>
-<table><thead><tr><th scope="col">You want to</th><th scope="col">Without setup</th><th scope="col">With direct control</th></tr></thead><tbody>
-<tr><th scope="row">Find out why the internet is slow</th><td>Yes</td><td>Yes</td></tr>
-<tr><th scope="row">Test your data SIM</th><td>Yes</td><td>Yes</td></tr>
-<tr><th scope="row">Check Wi-Fi and router</th><td>Yes</td><td>Yes</td></tr>
-<tr><th scope="row">Lock 4G or 5G</th><td>No</td><td>Yes</td></tr>
-<tr><th scope="row">Compare network modes</th><td>No</td><td>Yes</td></tr>
-<tr><th scope="row">Block sites or apps</th><td>No</td><td>Yes</td></tr>
-</tbody></table>
-<h2>The internet is slow. Where do I start?</h2>
-<p>Don’t start by changing provider. Start with one question: is it slow on mobile data, or on your home Wi-Fi?</p>
-<div class="cards"><a class="card" href="/en/wifi-check/"><i data-i="wifi"></i><strong>Slow on Wi-Fi only</strong><span>Run the Wi-Fi check in your room, then beside the router</span></a><a class="card" href="/en/sim-speed-test/"><i data-i="sim"></i><strong>Slow on the SIM</strong><span>Test the speed, then compare modes in the same spot</span></a><a class="card" href="/en/quick-check/"><i data-i="search"></i><strong>Slow everywhere</strong><span>The quick check says phone, router or provider</span></a><a class="card" href="/en/outage-log/"><i data-i="clock"></i><strong>Drops and comes back</strong><span>The outage log collects times and lengths</span></a></div>
-<p>If only one app is slow, your network is probably fine and the trouble is at that app or site.</p>
-<h2>Which network mode suits me?</h2>
-<p>An easy rule: if you expect calls on this SIM, choose a mode with “calls” in its name.</p>
-<table><thead><tr><th scope="col">Your situation</th><th scope="col">Mode</th></tr></thead><tbody>
-<tr><th scope="row">My everyday phone, and I expect calls on it</th><td>4G + calls</td></tr>
-<tr><th scope="row">I get 5G in some places</th><td>5G/4G + calls</td></tr>
-<tr><th scope="row">The SIM is only for internet, in a tablet say</th><td>4G only</td></tr>
-<tr><th scope="row">5G keeps cutting out for me</th><td>No 5G</td></tr>
-<tr><th scope="row">I’m travelling, or I’m not sure</th><td>Auto</td></tr>
-</tbody></table>
-<p>“4G only” can block calls if your line has no VoLTE, and the app tells you before you rely on it. Our article on <a href="/en/blog/volte/">what VoLTE is</a> explains why.</p>
-<figure class="phone" data-shot="hold" data-alt="Two SIMs in Mawja, each with its own network mode"><figcaption>Each SIM has its own mode, and you can see when the app restored it</figcaption></figure>
-<h2>How much data does a speed test use?</h2>
-<p>Every real test downloads and uploads data, so there’s no such thing as a free one. We put a ceiling on each type, and you see the number before you tap.</p>
-<figure class="bars"><figcaption>The most each test can use</figcaption><ul><li><span class="k">Light test</span><span class="bar"><i style="inline-size:2.5%"></i></span><span class="v">20 MB</span></li><li><span class="k">Comparing four modes</span><span class="bar"><i style="inline-size:6%"></i></span><span class="v">48 MB</span></li><li><span class="k">Precise test</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">800 MB</span></li></ul><p class="note">These ceilings come from the app’s code and cover download and upload together. A test also stops after about 10 seconds in each direction, so a slow line uses far less.</p></figure>
-<p>Here’s the sum: on a 20 Mbps line, the download half of a precise test can’t use more than about 25 MB, because 20 megabits for 10 seconds is 200 megabits, or 25 megabytes.</p>
-<aside class="tip"><p>On a small plan, always use Light. You only need Precise on a fast network, when the app says the real speed is higher.</p></aside>
-<h2>What does it do for the whole home?</h2>
-<p>On your home Wi-Fi, your phone becomes a small control panel. See <a href="/en/connected-devices/">who’s connected right now</a>, change the <a href="/en/router-password/">Wi-Fi password</a>, and find out <a href="/en/room-signal/">which room has a weak signal</a>.</p>
-<ul class="facts"><li><i data-i="people"></i><strong>A share each</strong><span>In GB, daily or monthly</span></li><li><i data-i="moon"></i><strong>A bedtime</strong><span>When the internet stops</span></li><li><i data-i="qr"></i><strong>A code for guests</strong><span>No password to spell out</span></li><li><i data-i="undo"></i><strong>An undo button</strong><span>For settings and channel</span></li></ul>
-<p>Counting each device needs a router that does the counting, and only some TP-Link models do. With others, you link the phones at home and each Android phone counts itself, with its owner’s consent. <a href="/en/home-quotas/">Home quotas</a> has the details.</p>
-<p>Undo covers settings, channel and channel width. It doesn’t cover passwords, network name, encryption or WPS, so note the old value before you change those.</p>
-<h2>Is Mawja right for you?</h2>
-<div class="can"><div class="yes"><h3>A good fit if you want</h3><ul><li>Your phone to stay on 4G while calls still arrive</li><li>A clear answer: where is the problem?</li><li>Control of the home plan with no subscription</li><li>An app in English or Arabic</li></ul></div><div class="no"><h3>Not a fit if you want</h3><ul><li>A faster plan than the one you pay for</li><li>An iPhone or Windows app</li><li>Tower maps and exported logs</li><li>To install from Google Play</li></ul></div></div>
-<p>Still comparing? The <a href="/en/compare/">comparison page</a> puts four well-known apps side by side and says when another one suits you better.</p>
-<h2>What can no app do?</h2>
-<p>No app can strengthen a tower’s signal or go past the speed your provider sells you. What an app can do is stop your phone from leaving the faster network, show where speed is lost, and correct a wrong setting.</p>
-<p>Mawja also has limits of its own:</p>
-<ul>
-<li>Some phones refuse a mode or change it back. Mawja tries to restore your choice and tells you if the phone won’t have it.</li>
-<li>We haven’t tried it with every router model.</li>
-<li>Background checks run about every 15 minutes, so a short outage can slip by.</li>
-</ul>
-<aside class="tip warn"><p>Don’t leave a phone that someone relies on in an emergency on “4G only” or “5G only”. If the line doesn’t support calls that way, none may get out.</p></aside>
-<h2>How do I get going in five minutes?</h2>
-<ol>
-<li>Get the file from the <a href="/en/download/">download page</a>, open it, and allow the install when your phone asks.</li>
-<li>Tap “Quick check and fix” on the home screen. For most people, that’s enough.</li>
-<li>If your phone keeps dropping to 3G, turn on direct control and choose a mode.</li>
-<li>If the trouble is at home, open Wi-Fi, then Router.</li>
-</ol>
-<p>Pick up the rest at your own pace from <a href="/en/cards/">thirty short cards</a>, or look up the message you saw in <a href="/en/troubleshooting/">troubleshooting</a>.</p>
-<h2>Privacy and safety</h2>
-<p>No account, no analytics, and no server of ours. Everything the app connects to is listed in the <a href="/en/privacy/">privacy policy</a>: a test server when you run a speed test, a filter service when you turn on blocking, and GitHub once a week for the latest version number.</p>
-<p>All permissions are optional, and it never asks for contacts, messages or the camera. Get the file only from this site or GitHub, and <a href="/en/verify/">check its fingerprint</a> if it reached you some other way.</p>
-<h2>Who makes Mawja?</h2>
-<p>Khaled Idrees, an AI and SEO expert who also makes <a href="{{dalw}}en/">Dalw</a>. He turns paid, ad-filled apps into free ones, and he gives Mawja as the zakat of his knowledge and for the soul of his mother, Jahida Al-Sawadi, may God have mercy on her. The <a href="/en/about/">about page</a> tells the story.</p>
+<section class="band tint"><div class="wrap">
+<h2>Looking to replace another app?</h2>
+<p>Honest comparisons, including when the other app suits you better.</p>
+{{altchips 6}}
+</div></section>
+
+<section class="band"><div class="wrap">
 {{homefaq}}
-<!--/text-->
+</div></section>
 
+<section class="band tint"><div class="wrap">
+<h2>From the articles</h2>
+{{latest 3}}
 {{ownerstrip}}
-
-{{latest}}
-
-<div class="wrap end"><aside class="cta"></aside></div>
+</div></section>
 </div>

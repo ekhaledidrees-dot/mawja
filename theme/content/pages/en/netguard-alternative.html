@@ -1,0 +1,71 @@
+<!--
+{
+ "slug": "netguard-alternative",
+ "kind": "alternative",
+ "app": "NetGuard",
+ "group": "block",
+ "title": "NetGuard alternative without a VPN: Mawja, free",
+ "description": "A NetGuard alternative that cuts off an app without a VPN or root. An honest comparison with Mawja, what NetGuard does better, and when you should keep it.",
+ "h1": "NetGuard alternative: Mawja",
+ "lead": "Cuts an app off and leaves the VPN slot to you.",
+ "shot": [
+  "usage",
+  "The usage screen in Mawja with today’s limit and data per app"
+ ],
+ "related": [
+  "data-usage",
+  "block-adult-sites",
+  "glasswire-alternative",
+  "compare"
+ ],
+ "faq": [
+  {
+   "q": "Is Mawja the same as NetGuard?",
+   "a": "No. NetGuard is a dedicated firewall with rules per app and address. Mawja is a wider network tool with a simple block button for each app."
+  },
+  {
+   "q": "Which one is free?",
+   "a": "Both are free and open source. NetGuard sells its Pro features inside the app, and Mawja has no purchases."
+  },
+  {
+   "q": "Can I use both apps?",
+   "a": "You can, but block each app in one place so you know where to undo it. Leave “Block VPN apps” off in Mawja, as it may stop NetGuard."
+  },
+  {
+   "q": "Does Mawja need root?",
+   "a": "No. It needs a one-time setup inside the app, on Android 11 or newer."
+  }
+ ]
+}
+-->
+<p>Switch to Mawja if you want to cut off a few apps while your VPN keeps running. Stay with NetGuard if you want a full firewall: Mawja has no rules per address, doesn’t separate Wi-Fi from mobile data, and can’t block any app until you’ve set it up.</p>
+<h2>At a glance</h2>
+<table><thead><tr><th scope="col">Feature</th><th scope="col">Mawja</th><th scope="col">NetGuard</th></tr></thead><tbody>
+<tr><th scope="row">Block an app’s internet</th><td>Yes, after setup</td><td>Yes, through a VPN service</td></tr>
+<tr><th scope="row">Separate Wi-Fi and mobile rules</th><td>No</td><td>Yes</td></tr>
+<tr><th scope="row">Block a single address</th><td>No</td><td>Yes, in Pro</td></tr>
+<tr><th scope="row">Works beside another VPN</th><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">Oldest Android for app blocking</th><td>Android 14 expected</td><td>Android 5.1</td></tr>
+<tr><th scope="row">Daily data limit</th><td>Yes</td><td>Not stated</td></tr>
+<tr><th scope="row">Ads</th><td>No</td><td>No, says its page</td></tr>
+<tr><th scope="row">Price</th><td>Free</td><td>Free, Pro features paid</td></tr>
+<tr><th scope="row">Open source</th><td>Yes</td><td>Yes</td></tr>
+</tbody></table>
+<h2>Which one should you pick?</h2>
+<div class="can"><div class="yes"><h3>Mawja fits better if</h3><ul><li>You need a VPN for work or travel</li><li>You want a daily limit on your data</li><li>You want only a few apps online</li></ul></div><div class="no"><h3>NetGuard fits better if</h3><ul><li>You want to see which addresses apps contact</li><li>You want to block on mobile data only</li><li>Your phone is older than Android 14</li></ul></div></div>
+<h2>How to switch</h2>
+<ol class="flow"><li><i data-i="file"></i><strong>Note your list</strong><span>The apps you block</span></li><li><i data-i="down"></i><strong>Install Mawja</strong><span>One file</span></li><li><i data-i="key"></i><strong>Set up control</strong><span>Just once</span></li><li><i data-i="check"></i><strong>Block and test</strong><span>Then turn off NetGuard</span></li></ol>
+<p>Don’t turn NetGuard off until you’ve seen blocking work in Mawja on your phone.</p>
+<h2>More details</h2>
+<details class="more"><summary>What does NetGuard do better?</summary>
+<p>It allows or blocks each app on Wi-Fi and on mobile data, with options for roaming and for when the screen is on. Pro logs outgoing traffic, exports it as PCAP files and blocks single addresses. The developer states there’s no tracking or analytics.</p>
+<p>You can also set it as an always-on VPN in Android’s settings. Its FAQ notes that it can’t protect you during early boot.</p>
+</details>
+<details class="more"><summary>Why won’t NetGuard run beside another VPN?</summary>
+<p>It filters traffic on the phone by routing it through Android’s VPN service, and Android gives that service to one app at a time. The developer explains this openly. Mawja asks Android to cut the app off directly, so the VPN slot stays yours.</p>
+</details>
+<details class="more"><summary>What are the limits of blocking in Mawja?</summary>
+<p>It needs <a href="/en/guide/">direct control</a>, and the button is hidden if your phone doesn’t support it. A restart clears the block until control returns, so don’t rely on it for anything sensitive.</p>
+<p>System services don’t get the button. After your first block, open the app and check that it’s offline, as this hasn’t been tried on every model. More in <a href="/en/data-usage/">data usage</a>.</p>
+</details>
+<p class="note">Sources, December 2026: <a href="https://play.google.com/store/apps/details?id=eu.faircode.netguard">NetGuard on Google Play</a>, <a href="https://github.com/M66B/NetGuard">its repository</a> and <a href="https://github.com/M66B/NetGuard/blob/master/FAQ.md">its FAQ</a>. “Not stated” means we didn’t find it on these pages. Names belong to their owners, and Mawja isn’t affiliated with them.</p>

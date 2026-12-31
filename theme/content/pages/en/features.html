@@ -4,29 +4,20 @@
  "title": "Mawja features: 4G, 5G, Wi-Fi, router and data",
  "description": "Everything Mawja does on one page: network mode for each SIM, SIM speed test, Wi-Fi and router checks, home quotas, app data usage, blocking and an outage log.",
  "h1": "What Mawja can do",
- "lead": "Pick the one that sounds like your problem. Each has a page of its own.",
+ "lead": "Pick the one that sounds like your problem.",
  "related": [
-  "cards",
   "guide",
   "compare",
-  "download"
+  "cards"
  ],
  "faq": [
   {
    "q": "Are all the features free?",
-   "a": "Yes. There’s no paid version and nothing is locked. Optional support doesn’t unlock anything either."
-  },
-  {
-   "q": "Can I use just one of them?",
-   "a": "Yes. Each tool works by itself and asks for its permission when you open it. You don’t have to grant the others."
+   "a": "Yes. There’s no paid version and nothing is locked."
   },
   {
    "q": "Does it work offline?",
-   "a": "Mostly: network mode, router, Wi-Fi and usage all do. A speed test needs the internet, of course."
-  },
-  {
-   "q": "What’s new in the current version?",
-   "a": "A speed test for each SIM even with Wi-Fi on, a mode comparison, and a language switch. See the <a href=\"/en/changelog/\">changelog</a>."
+   "a": "Mostly. A speed test needs the internet, of course."
   },
   {
    "q": "Does it drain the battery?",
@@ -35,50 +26,8 @@
  ]
 }
 -->
-{{bento}}
-<aside class="cta"></aside>
-<h2>Which tool for which problem?</h2>
-<p>Start from what you’d say out loud, not from a tool’s name:</p>
-<table><thead><tr><th scope="col">What you’d say</th><th scope="col">Tool</th><th scope="col">What you’ll learn</th></tr></thead><tbody>
-<tr><th scope="row">It’s slow and I don’t know why</th><td><a href="/en/quick-check/">Quick check</a></td><td>Phone, router, provider or VPN</td></tr>
-<tr><th scope="row">My phone drops to 3G</th><td><a href="/en/4g-only/">4G only</a></td><td>The mode that keeps 4G and your calls</td></tr>
-<tr><th scope="row">Which SIM should get the data plan?</th><td><a href="/en/sim-speed-test/">SIM speed test</a></td><td>Each SIM’s speed where you are</td></tr>
-<tr><th scope="row">Wi-Fi is weak in my room</th><td><a href="/en/room-signal/">Room signal</a></td><td>The weakest room, and what helps</td></tr>
-<tr><th scope="row">Someone may be on my Wi-Fi</th><td><a href="/en/connected-devices/">Connected devices</a></td><td>Every device and its type</td></tr>
-<tr><th scope="row">My data runs out early</th><td><a href="/en/data-usage/">Data usage</a></td><td>The app that’s using it</td></tr>
-<tr><th scope="row">My kids are online until dawn</th><td><a href="/en/home-quotas/">Home quotas</a></td><td>A bedtime when the internet stops</td></tr>
-<tr><th scope="row">My provider denies the outages</th><td><a href="/en/outage-log/">Outage log</a></td><td>Times and lengths, ready to send</td></tr>
-</tbody></table>
+{{tools}}
 <h2>What works right away, and what needs setup?</h2>
-<div class="can"><div class="yes"><h3>Works once installed</h3><ul><li>Quick check and fix</li><li>Speed test for your data SIM</li><li>Wi-Fi and room checks</li><li>Router and home quotas</li><li>App usage and the outage log</li></ul></div><div class="no"><h3>Needs direct control</h3><ul><li>Changing each SIM’s network mode</li><li>Comparing modes</li><li>Blocking sites and apps</li><li>Cutting apps off the internet</li><li>Turning data off at your limit</li></ul></div></div>
-<p>You set it up once, on Android 11 or newer. The <a href="/en/guide/">guide</a> shows how.</p>
-<h2>Network: steady, instead of hopping</h2>
-<p>Phones favour the stronger signal, even when it belongs to a slower network. That’s why you can sit on 3G with 4G available in the same spot. With Mawja, you decide:</p>
-<ul>
-<li><strong>4G + calls:</strong> internet on 4G, with 3G open for calls only.</li>
-<li><strong>5G/4G + calls:</strong> the better of the two, whichever is there.</li>
-<li><strong>4G only or 5G only:</strong> never drops, but you may lose calls.</li>
-<li><strong>No 5G:</strong> for places where weak 5G keeps cutting out.</li>
-</ul>
-<p>Each SIM has its own mode, and your choice shows right away. If the phone changes it, the app puts it back. If the network you picked isn’t there, you return to the previous mode.</p>
-<figure class="phone" data-shot="modecards" data-alt="Network mode buttons for each SIM in Mawja"><figcaption>A warning appears under any mode that may block calls</figcaption></figure>
-<h2>Speed: numbers that make sense</h2>
-<p>A test in Mawja gives you four numbers, not one: download, upload, response time, and response time while the line is full. The last explains why calls break up even though the speed looks great.</p>
-<figure class="bars"><figcaption>The most data each test can use</figcaption><ul><li><span class="k">Light test</span><span class="bar"><i style="inline-size:2.5%"></i></span><span class="v">20 MB</span></li><li><span class="k">Comparing four modes</span><span class="bar"><i style="inline-size:6%"></i></span><span class="v">48 MB</span></li><li><span class="k">Precise test</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">800 MB</span></li></ul><p class="note">Ceilings from the app’s code. On slow lines the real figure is lower.</p></figure>
-<h2>Home: router and people</h2>
-<div class="cards"><a class="card" href="/en/router/"><i data-i="router"></i><strong>Router settings</strong><span>The value now, and a better one</span></a><a class="card" href="/en/router-password/"><i data-i="key"></i><strong>Passwords</strong><span>For Wi-Fi and for the router page</span></a><a class="card" href="/en/home-quotas/"><i data-i="people"></i><strong>A share each</strong><span>In GB, plus a bedtime</span></a><a class="card" href="/en/wifi-qr/"><i data-i="qr"></i><strong>A code for guests</strong><span>They scan it and connect</span></a></div>
-<p>What the app can do inside a router depends on the model. Support is widest for TP-Link, Huawei, ZTE and Trendchip/Realtek. Others open through the router’s own page. Undo covers settings, channel and channel width. It doesn’t cover passwords, network name, encryption or WPS, so write those down before you change them.</p>
-<h2>Start with the quick check</h2>
-<p>Not sure where the problem is? Tap “Quick check and fix”. It repairs what it can by itself, such as renewing the connection, and tells you what’s left for you to do.</p>
-<figure class="phone" data-shot="improved" data-alt="Quick check result in Mawja after a fix"><figcaption>What was fixed, and what’s left for you</figcaption></figure>
-<h2>True of every tool</h2>
-<ul class="facts"><li><i data-i="globe"></i><strong>Two languages</strong><span>English and Arabic</span></li><li><i data-i="moon"></i><strong>Dark theme</strong><span>Follows your phone</span></li><li><i data-i="x"></i><strong>No ads</strong><span>And no account</span></li><li><i data-i="lock"></i><strong>Open source</strong><span>Under GPL-3.0</span></li></ul>
-<p>Each tool works by itself. You don’t have to grant every permission or learn every screen. Use what you need and leave the rest.</p>
+<div class="can"><div class="yes"><h3>Works once installed</h3><ul><li>Quick check and Wi-Fi check</li><li>Speed test for your data SIM</li><li>Router and home quotas</li><li>App usage and the outage log</li></ul></div><div class="no"><h3>Needs a <a href="/en/guide/">one-time setup</a></h3><ul><li>Changing the network mode</li><li>Comparing modes</li><li>Blocking sites and apps</li><li>Cutting an app off the internet</li></ul></div></div>
 <h2>Limits, before you install</h2>
-<ul>
-<li>It can’t raise the speed you pay for or strengthen a tower’s signal. No app can.</li>
-<li>We haven’t tried it on every phone and router model.</li>
-<li>Background checks run about every 15 minutes, so a limit may be passed or a short outage missed.</li>
-<li>Blocking is a helper. Someone who knows Android settings may get around it.</li>
-</ul>
-<p>Before you decide, see the <a href="/en/compare/">comparison with other apps</a>, including when another one suits you better.</p>
+<ul><li>It can’t raise the speed you pay for or strengthen a tower’s signal.</li><li>What it can do inside a router depends on the model.</li><li>Background checks run about every 15 minutes, so a short outage can slip by.</li></ul>

@@ -25,16 +25,8 @@
    "a": "Direct control won’t work there. Tap “Choose the network in the phone menu” in the app: it opens your phone’s own menu if the maker allows it. The checks and speed test still work."
   },
   {
-   "q": "Does the lock survive a restart?",
-   "a": "Your choice is saved. Android switches wireless debugging off when it restarts, so direct control may need Wi-Fi or one tap to come back. The lock then returns."
-  },
-  {
    "q": "Can I lock one SIM and leave the other alone?",
    "a": "Yes. Each SIM has its own buttons, so you can keep your data SIM on 4G and the other on Auto. See <a href=\"/en/two-sims/\">two SIMs</a>."
-  },
-  {
-   "q": "Calls stopped reaching me. What now?",
-   "a": "Switch from “4G only” to “4G + calls”, or tap Auto to go back to normal."
   },
   {
    "q": "Will the lock drain my battery?",
@@ -43,104 +35,61 @@
  ]
 }
 -->
-<p>To lock an Android phone to 4G without root, install Mawja, turn on direct control once, then tap “4G + calls” under the SIM’s name. The mode changes right away, and Undo puts it back.</p>
-<p>If you’re certain your line can carry calls over 4G, “4G only” goes further and never lets the phone touch 3G.</p>
-<aside class="cta"></aside>
-<ul class="facts"><li><i data-i="sim"></i><strong>Per SIM</strong><span>Each keeps its own mode</span></li><li><i data-i="undo"></i><strong>Falls back</strong><span>If there’s no 4G here</span></li><li><i data-i="call"></i><strong>Calls</strong><span>A warning before you risk them</span></li><li><i data-i="phone"></i><strong>Android 11+</strong><span>And no root</span></li></ul>
-<h2>“4G only” or “4G + calls”?</h2>
-<p>This is the choice that matters most, because the wrong one can cost you calls.</p>
-<table><thead><tr><th scope="col">Mode</th><th scope="col">Internet</th><th scope="col">Calls</th><th scope="col">Who it suits</th></tr></thead><tbody>
-<tr><th scope="row">4G + calls</th><td>On 4G, and brought back after a drop</td><td>Get through, because 3G stays available</td><td>Your everyday phone</td></tr>
-<tr><th scope="row">4G only</th><td>Always on 4G</td><td>May not reach you without VoLTE</td><td>A data-only phone, or a line you’ve tested</td></tr>
-<tr><th scope="row">Auto</th><td>The phone picks from every network</td><td>Work as usual</td><td>Anyone whose phone stays put</td></tr>
+<p>To lock Android to 4G without root, tap “4G + calls” under the SIM’s name in Mawja. It needs Android 11 or newer and a one-time setup.</p>
+<ol class="flow"><li><i data-i="down"></i><strong>Install</strong><span>One file</span></li><li><i data-i="key"></i><strong>Set up</strong><span>Just once</span></li><li><i data-i="sim"></i><strong>Tap a mode</strong><span>Under the SIM</span></li><li><i data-i="check"></i><strong>Wait</strong><span>Locked and connected</span></li></ol>
+<h2>Which button should I tap?</h2>
+<table><thead><tr><th scope="col">Mode</th><th scope="col">Internet</th><th scope="col">Calls</th></tr></thead><tbody>
+<tr><th scope="row">4G + calls</th><td>Brought back to 4G</td><td>Get through on 3G</td></tr>
+<tr><th scope="row">4G only</th><td>Always 4G</td><td>May fail without VoLTE</td></tr>
+<tr><th scope="row">Auto</th><td>Phone decides</td><td>Work as usual</td></tr>
 </tbody></table>
-<p>A 4G network can’t carry an old-style phone call. Either <a href="https://www.ericsson.com/en/reports-and-papers/white-papers/voice-and-video-calling-over-lte--securing-high-quality-communication-services-over-ip-networks">the phone drops to 2G or 3G for the call, or the call travels as data, which is VoLTE</a>. “4G only” closes the first door. If the second one isn’t open on your line, the phone simply won’t ring.</p>
-<h2>How do I know if my line has VoLTE?</h2>
-<p>Try it. You’ll have your answer in a minute:</p>
+<p>Start with the first. It suits the phone you carry every day.</p>
+<h2>Mind your calls</h2>
+<aside class="tip warn"><p>“4G only” can stop your phone ringing if your line doesn’t support <a href="/en/blog/volte/">calls over 4G, known as VoLTE</a>. Choose it, then ask someone to call you. If it doesn’t ring, go back to “4G + calls”.</p></aside>
+<h2>When does locking help?</h2>
+<div class="can"><div class="yes"><h3>It helps if</h3><ul><li>Your phone hops between 4G and 3G</li><li>It stays on 3G after calls</li><li>You share the connection with a laptop</li></ul></div><div class="no"><h3>It won’t help if</h3><ul><li>4G is very weak where you are</li><li>The tower is crowded</li><li>Your plan has run out or been slowed</li></ul></div></div>
+<p>Mawja doesn’t make the network faster. It keeps your phone from leaving the faster one. To be sure, <a href="/en/sim-speed-test/">compare the modes where you are</a>.</p>
+<h2>More details</h2>
+<details class="more"><summary>The full setup, step by step</summary>
 <ol class="steps">
-<li>Choose “4G only” for the SIM and wait for “Locked and connected”.</li>
-<li>Ask someone to call you.</li>
-<li>If it rings, calls work over 4G where you are.</li>
-<li>If it doesn’t, tap “4G + calls” straight away.</li>
+<li><a href="/en/download/">Download Mawja</a> and open it.</li>
+<li>Tap “Show 4G and 5G options” and allow the phone permission.</li>
+<li>Tap any mode and follow “Enable control” while you’re on Wi-Fi.</li>
+<li>Tap “4G + calls” under the SIM marked “Internet”.</li>
+<li>Wait up to 45 seconds. To go back, tap “Undo” or Auto.</li>
 </ol>
-<p>The result is for this SIM in this phone. An operator can support VoLTE on one model and not on another. There’s more in <a href="/en/blog/volte/">what VoLTE is</a>.</p>
-<h2>How to lock 4G, step by step</h2>
-<ol class="flow"><li><i data-i="down"></i><strong>Install</strong><span>One file</span></li><li><i data-i="key"></i><strong>Set up</strong><span>Just once</span></li><li><i data-i="sim"></i><strong>Pick a SIM</strong><span>Then a mode</span></li><li><i data-i="check"></i><strong>Confirm</strong><span>Locked and connected</span></li></ol>
-<ol class="steps">
-<li><a href="/en/download/">Download Mawja</a> and install it.</li>
-<li>Tap “Show 4G and 5G options” and allow the phone permission, so the app can read your SIMs.</li>
-<li>Tap any mode. The “Enable control” screen opens with its three steps. You need Wi-Fi for that moment only, and the <a href="/en/guide/">setup guide</a> walks you through it.</li>
-<li>Under the SIM marked “Internet”, tap “4G + calls”.</li>
-<li>Read the line that appears under the buttons. Changed your mind? Tap “Undo”.</li>
-</ol>
+<p>The third step has pictures in the <a href="/en/guide/">setup guide</a>.</p>
 <figure class="phone" data-shot="hold" data-alt="Two SIMs in Mawja, each with its own network mode"></figure>
-<h2>What happens after I tap?</h2>
-<p>Your choice is written to the phone at once and you’ll see “Chosen, waiting for the network…”. Mawja then watches the SIM for up to 45 seconds, because finding a network can be slow on a weak signal.</p>
-<ul>
-<li>If the SIM connects in the new mode, the choice stays.</li>
-<li>If service is lost, the app restores what you had before, so you aren’t left offline.</li>
-<li>If you tap another mode while waiting, the first is dropped. The last tap wins.</li>
-</ul>
-<aside class="tip"><p>Don’t switch during a call. The app will refuse and say “End the call first”, since the change would cut the line.</p></aside>
-<h2>How does Mawja bring the phone back to 4G?</h2>
-<p>This is what “4G + calls” does. A call takes the phone down to 3G, and afterwards it lingers there. Mawja steps in like this:</p>
-<ul>
-<li>It waits ten seconds, because phones often return by themselves.</li>
-<li>It briefly shuts out the slower networks, for 15 seconds at most, so the phone picks up 4G. Then it allows them again.</li>
-<li>It leaves you alone during phone calls and WhatsApp calls.</li>
-<li>It does nothing while you’re on Wi-Fi, where there’d be no benefit.</li>
-</ul>
-<p>When 4G is weak and the phone keeps falling off it, the app spaces out its attempts instead of interrupting you over and over:</p>
-<figure class="bars"><figcaption>Wait before the next attempt</figcaption><ul><li><span class="k">After one failure</span><span class="bar"><i style="inline-size:5%"></i></span><span class="v">3 minutes</span></li><li><span class="k">After two</span><span class="bar"><i style="inline-size:17%"></i></span><span class="v">10 minutes</span></li><li><span class="k">After three</span><span class="bar"><i style="inline-size:33%"></i></span><span class="v">20 minutes</span></li><li><span class="k">After four</span><span class="bar"><i style="inline-size:50%"></i></span><span class="v">30 minutes</span></li><li><span class="k">Five or more</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">60 minutes</span></li></ul><p class="note">These figures come from the app’s own code. The count starts over once 4G has held for five minutes or more.</p></figure>
-<h2>What if the phone changes the mode by itself?</h2>
-<p>Some phones, certain Samsung models among them, go back to automatic when you switch the data SIM or restart. Mawja puts your choice back and tells you: “The phone changed it, your choice is back”.</p>
-<p>It does this three times an hour at most. If the phone insists, the app stops and says “The phone keeps changing this mode”. At that point the block comes from the phone or the operator, and tapping again won’t help.</p>
-<h2>Is the *#*#4636#*#* menu enough?</h2>
-<p>On many phones that code opens a testing menu with an “LTE only” option. Try it first: it’s free and needs no app.</p>
-<table><thead><tr><th scope="col">Question</th><th scope="col">Hidden menu</th><th scope="col">Mawja</th></tr></thead><tbody>
-<tr><th scope="row">Needs setup?</th><td>No</td><td>Once, on Android 11 or newer</td></tr>
-<tr><th scope="row">Opens on every phone?</th><td>No, some makers hide it</td><td>Depends on the phone accepting the command</td></tr>
-<tr><th scope="row">Watches and restores your choice?</th><td>No</td><td>Yes</td></tr>
-<tr><th scope="row">Warns you about calls?</th><td>No</td><td>Yes</td></tr>
-<tr><th scope="row">Goes back if service is lost?</th><td>No</td><td>Yes</td></tr>
+</details>
+<details class="more"><summary>How does Mawja bring the phone back to 4G?</summary>
+<p>It waits ten seconds after a drop, because phones often return by themselves. Then it shuts out slower networks for up to 15 seconds and allows them again. A call that arrives in those seconds could be missed.</p>
+<p>It holds off during phone and WhatsApp calls, and while you’re on Wi-Fi. If 4G is weak, it spaces out its attempts: 3 minutes, then 10, 20, 30, and hourly after that.</p>
+</details>
+<details class="more"><summary>Is my 4G signal strong enough?</summary>
+<p>Read the figure under the SIM’s name while the phone is on 4G. Closer to zero is stronger.</p>
+<table><thead><tr><th scope="col">Reading</th><th scope="col">What the app says</th><th scope="col">Lock it?</th></tr></thead><tbody>
+<tr><th scope="row">−95 or higher</th><td>Good or Excellent</td><td>Yes</td></tr>
+<tr><th scope="row">−96 to −105</th><td>Fair</td><td>Yes, then test speed</td></tr>
+<tr><th scope="row">−106 to −115</th><td>Weak</td><td>Try it and watch</td></tr>
+<tr><th scope="row">Below −115</th><td>Very weak</td><td>No</td></tr>
 </tbody></table>
-<p>The options are explained in <a href="/en/blog/secret-code-4636/">the 4636 code</a>. There’s also the preferred network type in your phone’s own SIM settings. It usually offers 4G with 3G and 2G as a fallback, not 4G alone.</p>
-<h2>Is there a quick settings tile?</h2>
-<p>Yes. Mawja adds a tile called “Lock 4G” that you can place beside Wi-Fi and Bluetooth. One tap puts your data SIM on “4G only”. A second tap returns it to Auto.</p>
-<aside class="tip warn"><p>The tile uses the strict mode, not the one that protects calls. If your line has no VoLTE, choose the mode inside the app instead.</p></aside>
-<h2>Is my 4G signal strong enough?</h2>
-<p>Under each SIM’s name there’s a figure such as −93 dBm. It’s negative, and closer to zero is stronger. Check it while the phone is on 4G, in the place you normally sit. This is how the app grades it:</p>
-<table><thead><tr><th scope="col">Reading on 4G</th><th scope="col">What the app calls it</th><th scope="col">Lock it?</th></tr></thead><tbody>
-<tr><th scope="row">−85 or higher</th><td>Excellent</td><td>Yes</td></tr>
-<tr><th scope="row">−86 to −95</th><td>Good</td><td>Yes</td></tr>
-<tr><th scope="row">−96 to −105</th><td>Fair</td><td>Yes, then run a speed test</td></tr>
-<tr><th scope="row">−106 to −115</th><td>Weak</td><td>Try it and watch for drop-outs</td></tr>
-<tr><th scope="row">Below −115</th><td>Very weak</td><td>No, you’d get 4G that keeps cutting out</td></tr>
+</details>
+<details class="more"><summary>The 4636 code or Mawja?</summary>
+<p>Dialling <code dir="ltr">*#*#4636#*#*</code> opens a menu on some phones with a 4G-only option. Try it first, since it’s free and needs no app. Many phones hide it, though. It also won’t restore your choice if the phone changes it, or warn you about calls.</p>
+<p>For a wider comparison, see the <a href="/en/force-lte-only-alternative/">Force LTE Only alternative</a>.</p>
+</details>
+<details class="more"><summary>The “Lock 4G” quick settings tile</summary>
+<p>Add it beside Wi-Fi and Bluetooth. One tap puts your data SIM on “4G only”, and a second returns it to Auto. The tile uses the strict mode, so without VoLTE you should choose from inside the app.</p>
+</details>
+<details class="more"><summary>Messages and what to do</summary>
+<table><thead><tr><th scope="col">Message</th><th scope="col">Fix</th></tr></thead><tbody>
+<tr><th scope="row">Saved, this SIM has no signal now</th><td>Move somewhere with coverage</td></tr>
+<tr><th scope="row">No network here in this mode, went back</th><td>No 4G here, try elsewhere</td></tr>
+<tr><th scope="row">This network is not available here now</th><td>Try again later</td></tr>
+<tr><th scope="row">Network lost. Choose Auto</th><td>Tap Auto, restart if needed</td></tr>
+<tr><th scope="row">The phone rejected this change</th><td>Check that direct control is enabled</td></tr>
+<tr><th scope="row">The phone keeps changing this mode</th><td>Blocked by phone or operator</td></tr>
+<tr><th scope="row">Network lock stopped</th><td>Join Wi-Fi, tap “Turn on again”</td></tr>
 </tbody></table>
-<p>If the figure is poor, move to a window or another floor before you change any setting. <a href="/en/blog/signal-dbm/">Reading dBm</a> has the details.</p>
-<h2>When does locking 4G help?</h2>
-<div class="can"><div class="yes"><h3>It helps when</h3><ul><li>Your phone hops between 4G and 3G while you sit still</li><li>3G is stronger, so the phone prefers it although it’s slower</li><li>You’re sharing the connection with a laptop</li><li>The phone stays on 3G after every call</li></ul></div><div class="no"><h3>It won’t help when</h3><ul><li>4G is very weak where you are</li><li>The cell tower is crowded</li><li>Your data plan has run out or been slowed down</li><li>The phone itself has no 4G</li></ul></div></div>
-<p>Mawja doesn’t make the network faster or the signal stronger. It stops your phone leaving the faster network while that network is there. Rather than guess, <a href="/en/sim-speed-test/">compare the modes on your own SIM</a>.</p>
-<figure class="phone" data-shot="compare" data-alt="Mode comparison in Mawja showing 4G only ahead of Auto"></figure>
-<h2>Mistakes people make</h2>
-<ul>
-<li><strong>Locking both SIMs.</strong> Lock the one you use for data. The SIM you keep for calls gains nothing and may stop ringing.</li>
-<li><strong>Judging too soon.</strong> Give it the full 45 seconds before you tap something else.</li>
-<li><strong>Testing on Wi-Fi.</strong> A browser speed test measures your home line while Wi-Fi is on. Test the SIM itself.</li>
-<li><strong>Travelling with it on.</strong> Where there’s no 4G, “4G only” can leave you with no service at all. Go back to Auto first, especially if you may need an emergency call.</li>
-</ul>
-<h2>What do the messages mean?</h2>
-<table><thead><tr><th scope="col">Message</th><th scope="col">Meaning</th><th scope="col">What to do</th></tr></thead><tbody>
-<tr><th scope="row">Locked and connected</th><td>The mode works and the SIM is online</td><td>Nothing</td></tr>
-<tr><th scope="row">Saved, this SIM has no signal now</th><td>The choice was stored, but there was no service to begin with</td><td>Move somewhere with coverage</td></tr>
-<tr><th scope="row">No network here in this mode, went back</th><td>No 4G for your line here</td><td>Try again elsewhere</td></tr>
-<tr><th scope="row">This network is not available here now</th><td>The phone stayed on another network</td><td>Try later</td></tr>
-<tr><th scope="row">Network lost. Choose Auto</th><td>Going back didn’t work</td><td>Tap Auto, then restart if needed</td></tr>
-<tr><th scope="row">The phone rejected this change</th><td>Android refused the command</td><td>Check that direct control is enabled</td></tr>
-<tr><th scope="row">Network lock stopped</th><td>Direct control is off, usually after a restart</td><td>Join Wi-Fi and tap “Turn on again”</td></tr>
-</tbody></table>
-<h2>How do I turn the lock off?</h2>
-<p>Tap Auto under the SIM. Or tap “Stop” in the notification, which returns every locked SIM to Auto. Do this before you uninstall the app, so no setting is left behind.</p>
-<h2>What does the app see?</h2>
-<p>The phone permission is used to read your SIMs and network type. Mawja doesn’t read who you call or your messages, and there’s no server of ours to receive anything. More on the <a href="/en/privacy/">privacy page</a>.</p>
-<p>Locking hasn’t been tried on every phone model. If yours refuses, tell us the model and Android version through the <a href="/en/contact/">contact page</a>.</p>
+<p>Some phones, certain Samsung models included, change the mode by themselves. Mawja restores it up to three times an hour. Locking hasn’t been tried on every model.</p>
+</details>

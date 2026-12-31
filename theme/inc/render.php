@@ -26,7 +26,7 @@ function mawja_shot( $name, $alt = '', $caption = '', $eager = false ) {
 		esc_attr( $alt ),
 		$eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'
 	);
-	return '<figure class="shot' . ( $caption ? ' has-cap' : '' ) . '"><div class="phone">' . $img . '</div>' . ( $caption ? '<figcaption>' . esc_html( $caption ) . '</figcaption>' : '' ) . '</figure>';
+	return '<figure class="shot' . ( $caption ? ' has-cap' : '' ) . '" style="--w:' . round( 400 * $sizes[ $file ][0] / $sizes[ $file ][1] ) . 'px;--a:' . $sizes[ $file ][0] . '/' . $sizes[ $file ][1] . '"><div class="phone">' . $img . '</div>' . ( $caption ? '<figcaption>' . esc_html( $caption ) . '</figcaption>' : '' ) . '</figure>';
 }
 
 /** هل توجد هذه اللقطة في لغة الصفحة؟ */
@@ -104,26 +104,6 @@ function mawja_verify_box() {
 	return '<div class="checker" data-known="' . esc_attr( wp_json_encode( (object) $known ) ) . '" data-say="' . esc_attr( wp_json_encode( $say, JSON_UNESCAPED_UNICODE ) ) . '"><label class="btn">' . mawja_t( 'اختيار ملف APK', 'Choose an APK file' ) . '<input type="file" accept=".apk,application/vnd.android.package-archive"></label><p class="out" role="status">' . mawja_t( 'يُفحص داخل متصفحك ولا يُرفع.', 'Checked inside your browser, never uploaded.' ) . '</p><code dir="ltr" hidden></code></div>';
 }
 
-/** أوضاع الشبكة: اضغط وضعًا ترى ما يعنيه. يعمل بلا JavaScript. */
-function mawja_modes() {
-	$m = array(
-		array( 'نت 4G ومكالمات', '4G + calls', 'النت على 4G، والمكالمات تصل.', 'Internet on 4G, and calls get through.', 'يبقى 3G متاحًا للمكالمات، ثم يعود الهاتف إلى 4G. قد تفوت مكالمة في ثواني العودة.', '3G stays available for calls, then the phone returns to 4G. A call can be missed in the seconds it takes to return.' ),
-		array( 'نت 5G/4G ومكالمات', '5G/4G + calls', 'الأسرع المتاح من الاثنين.', 'The better of the two, whichever is there.', 'يناسب من عنده 5G في بعض الأماكن فقط.', 'Good when 5G reaches only some of the places you go.' ),
-		array( 'فقط 4G', '4G only', 'لا نزول إلى 3G أبدًا.', 'Never drops to 3G.', 'إن لم يدعم خطك VoLTE فقد لا تصلك المكالمات. التطبيق ينبّهك قبلها.', 'If your line has no VoLTE, calls may not reach you. The app warns you first.' ),
-		array( 'تلقائي', 'Auto', 'الهاتف يختار وحده.', 'The phone decides.', 'هكذا يعمل هاتفك قبل موجة، وترجع إليه بضغطة.', 'How your phone worked before Mawja, and one tap brings it back.' ),
-	);
-	$en = 'en' === mawja_lang() ? 1 : 0;
-	$h  = '<div class="modes"><fieldset><legend class="sr">' . mawja_t( 'وضع الشبكة', 'Network mode' ) . '</legend>';
-	foreach ( $m as $i => $r ) {
-		$h .= '<input class="sr" type="radio" name="mode" id="mode' . $i . '"' . ( $i ? '' : ' checked' ) . '><label for="mode' . $i . '">' . $r[ $en ] . '</label>';
-	}
-	$h .= '</fieldset>';
-	foreach ( $m as $i => $r ) {
-		$h .= '<div class="mode m' . $i . '"><p class="say">' . $r[ 2 + $en ] . '</p><p>' . $r[ 4 + $en ] . '</p></div>';
-	}
-	return $h . '</div>';
-}
-
 /** صندوق الدعم: المبلغ ثم الطريقة ثم الوصل. */
 function mawja_give() {
 	$p    = MAWJA_PAY;
@@ -190,55 +170,93 @@ function mawja_post_cards( $posts, $level = 'h3', $text = false ) {
 	return $h . '</ul>';
 }
 
-/** مقالات مختارة للرئيسية: من كل قسم أحدثه، ثم البقية. */
-function mawja_latest( $count = 8 ) {
-	$posts = get_posts( array( 'post_type' => mawja_type(), 'numberposts' => 60 ) );
-	if ( ! $posts ) {
-		return '';
-	}
-	$first = array();
-	$rest  = array();
-	$seen  = array();
+/** مقالات صفوفًا: صورة صغيرة بجانب العنوان. */
+function mawja_post_rows( $posts, $level = 'h3' ) {
+	$h = '<ul class="rows">';
 	foreach ( $posts as $p ) {
-		$t = get_the_terms( $p, mawja_tax() );
-		$t = $t && ! is_wp_error( $t ) ? $t[0]->term_id : 0;
-		if ( isset( $seen[ $t ] ) && $seen[ $t ] >= 2 ) {
-			$rest[] = $p;
-		} else {
-			$seen[ $t ] = isset( $seen[ $t ] ) ? $seen[ $t ] + 1 : 1;
-			$first[]    = $p;
-		}
+		$h .= '<li>' . mawja_cover( mawja_lang() . '-post-' . $p->post_name ) . '<' . $level . '><a href="' . esc_url( get_permalink( $p ) ) . '">' . esc_html( get_the_title( $p ) ) . '</a></' . $level . '></li>';
 	}
-	return '<section class="tint"><div class="wrap"><h2>' . mawja_t( 'من المقالات', 'From the articles' ) . '</h2>' . mawja_post_cards( array_slice( array_merge( $first, $rest ), 0, $count ) ) . '<p><a class="btn ghost" href="' . esc_url( mawja_url( 'blog' ) ) . '">' . mawja_t( 'كل المقالات', 'All articles' ) . '</a></p></div></section>';
+	return $h . '</ul>';
 }
 
-/** شبكة الأدوات: الثلاث الأولى كبيرة بصورة، والبقية بطاقات. */
-function mawja_bento( $limit = 0 ) {
-	$big = array( '4g-only' => 'modecards', 'sim-speed-test' => 'compare', 'home-quotas' => 'house' );
-	$h   = '<div class="bento">';
-	$n   = 0;
-	foreach ( mawja_features() as $slug => $f ) {
-		if ( $limit && ++$n > $limit ) {
-			break;
+/** أحدث مقال من كل قسم، للرئيسية. */
+function mawja_latest( $count = 3 ) {
+	$pick = array();
+	foreach ( get_posts( array( 'post_type' => mawja_type(), 'numberposts' => 60 ) ) as $p ) {
+		$t = get_the_terms( $p, mawja_tax() );
+		$t = $t && ! is_wp_error( $t ) ? $t[0]->term_id : 0;
+		if ( ! isset( $pick[ $t ] ) ) {
+			$pick[ $t ] = $p;
 		}
-		$en   = 'en' === mawja_lang() ? 1 : 0;
-		$shot = isset( $big[ $slug ] ) && mawja_has_shot( $big[ $slug ] ) ? $big[ $slug ] : '';
-		$h   .= '<a class="tool' . ( $shot ? ' big b-' . $slug : '' ) . '" href="' . esc_url( mawja_url( $slug ) ) . '"><span class="tool-t">' . mawja_icon( $f[0] ) . '<strong>' . esc_html( $f[ 1 + $en ] ) . '</strong><span>' . esc_html( $f[ 3 + $en ] ) . '</span></span>' . ( $shot ? mawja_shot( $shot ) : '' ) . '</a>';
 	}
-	return $h . '</div>';
+	return mawja_post_rows( array_slice( $pick, 0, $count ) );
+}
+
+/** بطاقة واحدة تُضغط: أيقونة واسم وسطر قصير. */
+function mawja_pick( $slug, $icon, $name, $text ) {
+	return '<li><a href="' . esc_url( mawja_url( $slug ) ) . '">' . ( $icon ? mawja_icon( $icon ) : '' ) . '<strong>' . esc_html( $name ) . '</strong><span>' . esc_html( $text ) . '</span></a></li>';
+}
+
+/** بطاقات الميزات: أول عدد منها، أو كلها بمجموعاتها حين لا يُذكر عدد. */
+function mawja_tools( $limit = 0 ) {
+	$all  = mawja_features();
+	$en   = 'en' === mawja_lang() ? 1 : 0;
+	$list = function ( $slugs ) use ( $all, $en ) {
+		$h = '<ul class="picks">';
+		foreach ( $slugs as $s ) {
+			$h .= isset( $all[ $s ] ) ? mawja_pick( $s, $all[ $s ][0], $all[ $s ][ 1 + $en ], $all[ $s ][ 3 + $en ] ) : '';
+		}
+		return $h . '</ul>';
+	};
+	if ( $limit ) {
+		return $list( array_slice( array_keys( $all ), 0, $limit ) );
+	}
+	$h = '';
+	foreach ( mawja_feature_groups() as $g ) {
+		$h .= '<h2>' . esc_html( $g[0] ) . '</h2>' . $list( $g[1] );
+	}
+	return $h;
+}
+
+/** البدائل: بطاقات بمجموعاتها في صفحة المقارنات. */
+function mawja_alt_cards() {
+	$all = mawja_alts();
+	$en  = 'en' === mawja_lang() ? 1 : 0;
+	$h   = '';
+	foreach ( array( 'net' => array( 'شبكة الهاتف', 'Mobile network' ), 'wifi speed' => array( 'الواي فاي والسرعة', 'Wi-Fi and speed' ), 'block' => array( 'الباقة والحجب', 'Data and blocking' ), 'router' => array( 'الراوتر', 'Router' ) ) as $g => $t ) {
+		$li = '';
+		foreach ( $all as $s => $a ) {
+			$li .= in_array( $a[1], explode( ' ', $g ), true ) ? mawja_pick( $s, '', mawja_name( $s ), $a[ 2 + $en ] ) : '';
+		}
+		$h .= $li ? '<h2>' . $t[ $en ] . '</h2><ul class="picks">' . $li . '</ul>' : '';
+	}
+	return $h;
+}
+
+/** البدائل: روابط صغيرة. */
+function mawja_alt_chips( $count = 6 ) {
+	$pick = array_slice( array_intersect( array( 'fing-alternative', 'speedtest-alternative', 'force-lte-only-alternative', 'netguard-alternative', 'wifi-analyzer-alternative', 'tether-alternative' ), array_keys( mawja_alts() ) ), 0, $count );
+	return mawja_chips( array_merge( $pick, array( 'compare' ) ), array( 'compare' => mawja_t( 'كل البدائل', 'All alternatives' ) ) );
+}
+
+function mawja_chips( $slugs, $names = array() ) {
+	$h = '<ul class="chips">';
+	foreach ( $slugs as $s ) {
+		$h .= '<li><a href="' . esc_url( mawja_url( $s ) ) . '">' . esc_html( isset( $names[ $s ] ) ? $names[ $s ] : mawja_name( $s ) ) . '</a></li>';
+	}
+	return $h . '</ul>';
 }
 
 /** صف لقطات حقيقية يُمرَّر أفقيًا. */
 function mawja_shots_row() {
 	$all = array(
-		'modes'   => array( 'نوع الشبكة لكل شريحة', 'A mode for each SIM' ),
-		'speed'   => array( 'قياس سرعة الشريحة', 'SIM speed test' ),
-		'wifi'    => array( 'فحص الواي فاي', 'Wi-Fi check' ),
-		'rooms'   => array( 'إشارة الغرف', 'Signal in each room' ),
-		'router'  => array( 'الراوتر وسرعة الخط', 'Router and line speed' ),
-		'house'   => array( 'حصص البيت', 'Home quotas' ),
-		'usage'   => array( 'استهلاك التطبيقات', 'Data use per app' ),
-		'block'   => array( 'المنع', 'Blocking' ),
+		'modes'  => array( 'وضع كل شريحة', 'Each SIM’s mode' ),
+		'speed'  => array( 'قياس السرعة', 'Speed test' ),
+		'wifi'   => array( 'فحص الواي فاي', 'Wi-Fi check' ),
+		'rooms'  => array( 'إشارة الغرف', 'Room signal' ),
+		'router' => array( 'الراوتر', 'Router' ),
+		'house'  => array( 'حصص البيت', 'Home quotas' ),
+		'usage'  => array( 'الاستهلاك', 'Data usage' ),
 	);
 	$h = '<ul class="shots-row" tabindex="0" aria-label="' . mawja_t( 'صور من التطبيق', 'Screens from the app' ) . '">';
 	foreach ( $all as $k => $t ) {
@@ -249,14 +267,14 @@ function mawja_shots_row() {
 	return $h . '</ul>';
 }
 
-/** شريط صاحب التطبيق. */
+/** سطر صاحب التطبيق في الرئيسية. */
 function mawja_owner() {
-	return '<section class="wrap owner"><img src="' . esc_url( mawja_asset( 'owner.webp' ) ) . '" width="360" height="357" alt="' . mawja_t( 'م. خالد ادريس', 'Khaled Idrees' ) . '" loading="lazy"><div><h2>' . mawja_t( 'صنعته ليكون مجانيًا، وبدعمك يستمر', 'Made to be free. Your support keeps it going' ) . '</h2><p>' . mawja_t( 'م. خالد ادريس، خبير ذكاء اصطناعي (AI) وتحسين محركات البحث (SEO). أحوّل التطبيقات المدفوعة المليئة بالإعلانات إلى تطبيقات مجانية. إن أفادك موجة فادعمه بما تقدر، أو ادعُ لوالدتي.', 'I’m Khaled Idrees, an AI and SEO expert. I turn paid, ad-filled apps into free ones. If Mawja helped you, support it with what you can, or say a prayer for my mother.' ) . '</p><p class="links"><a class="btn" href="' . esc_url( mawja_url( 'support' ) ) . '">' . mawja_name( 'support' ) . '</a> <a class="btn ghost" href="' . esc_url( mawja_url( 'about' ) ) . '">' . mawja_name( 'about' ) . '</a></p></div></section>';
+	return '<div class="owner"><img src="' . esc_url( mawja_asset( 'owner.webp' ) ) . '" width="360" height="357" alt="" loading="lazy"><p>' . mawja_t( 'صنعه م. خالد ادريس، ويستمر بدعم من أفادهم.', 'Made by Khaled Idrees, kept going by the people it helps.' ) . '<br><a href="' . esc_url( mawja_url( 'about' ) ) . '">' . mawja_name( 'about' ) . '</a> <a href="' . esc_url( mawja_url( 'support' ) ) . '">' . mawja_name( 'support' ) . '</a></p></div>';
 }
 
-/** شريط الدعم الهادئ في آخر الصفحات. */
-function mawja_support_strip() {
-	return '<aside class="give-strip">' . mawja_icon( 'heart' ) . '<p>' . mawja_t( '<strong>أفادك هذا؟</strong> موجة بلا إعلانات، ويستمر بدعم من أفادهم. 5 دولارات تكفي، أو دعوة لوالدتي.', '<strong>Did this help?</strong> Mawja has no ads and lives on support from the people it helps. $5 is plenty, or a prayer for my mother.' ) . '</p><a class="btn ghost small" href="' . esc_url( mawja_url( 'support' ) ) . '">' . mawja_name( 'support' ) . '</a></aside>';
+/** سطر الدعم في آخر المقال. */
+function mawja_support_line() {
+	return '<p class="give-line">' . mawja_icon( 'heart' ) . '<span>' . mawja_t( 'أفادك المقال؟ ', 'Did this help? ' ) . '<a href="' . esc_url( mawja_url( 'support' ) ) . '">' . mawja_name( 'support' ) . '</a></span></p>';
 }
 
 /** كتل المحتوى المتفق عليها في COMPONENTS.md: أيقونات، لقطات، شريط التحميل، ملاحظات. */
@@ -268,7 +286,8 @@ function mawja_blocks( $html ) {
 		},
 		$html
 	);
-	$html = preg_replace( '#<aside class="cta">\s*</aside>#', mawja_endbar(), $html );
+	// زر التحميل في أول الصفحة وآخرها فقط، فلا أشرطة وسط المحتوى.
+	$html = preg_replace( '#<(aside|div) class="cta">\s*</\1>#', '', $html );
 	$html = preg_replace_callback(
 		'#<aside class="tip( warn)?">#',
 		function ( $m ) {
@@ -330,8 +349,6 @@ function mawja_tokens( $html ) {
 					return mawja_download_box();
 				case 'checker':
 					return mawja_verify_box();
-				case 'modes':
-					return mawja_modes();
 				case 'payname':
 					return mawja_t( MAWJA_PAY['name_ar'], MAWJA_PAY['name_en'] );
 				case 'paynamear':
@@ -341,15 +358,19 @@ function mawja_tokens( $html ) {
 				case 'cards':
 					return mawja_cards();
 				case 'latest':
-					return mawja_latest( 8 );
-				case 'bento':
-					return mawja_bento( (int) $g( 0 ) );
+					return mawja_latest( $g( 0 ) ? (int) $g( 0 ) : 3 );
+				case 'tools':
+					return mawja_tools( (int) $g( 0 ) );
+				case 'alts':
+					return mawja_alt_cards();
+				case 'altchips':
+					return mawja_alt_chips( $g( 0 ) ? (int) $g( 0 ) : 6 );
 				case 'shotsrow':
 					return mawja_shots_row();
 				case 'ownerstrip':
 					return mawja_owner();
 				case 'homefaq':
-					return mawja_faq( mawja_meta() );
+					return mawja_faq( mawja_meta(), 4 );
 			}
 			return '';
 		},
@@ -392,35 +413,70 @@ function mawja_toc_html( $items, $faq = false ) {
 	return $h . '</ol></details>';
 }
 
-/** جداول المحتوى داخل إطار يتمرر وحده. */
+/** الجداول: كل خلية تحمل اسم عمودها، فيصير الجدول العريض بطاقات على الهاتف بلا تمرير. */
 add_filter(
 	'the_content',
 	function ( $html ) {
-$n    = 0;
-		$html = preg_replace_callback(
-			'#(?<!tabindex="0">)<table\b[^>]*>(?=(.{0,900}))#su',
-			function ( $m ) use ( &$n ) {
-				$n++;
-				// اسم فريد لكل جدول من رؤوس أعمدته، لقارئات الشاشة.
-				$th = preg_match_all( '#<th[^>]*>(.*?)</th>#su', explode( '</tr>', $m[1] )[0], $h ) ? implode( mawja_t( '، ', ', ' ), array_filter( array_map( 'trim', array_map( 'wp_strip_all_tags', $h[1] ) ) ) ) : '';
-				return '<div class="table" tabindex="0" role="region" aria-label="' . esc_attr( mawja_t( 'جدول ', 'Table ' ) . $n . ( $th ? ': ' . $th : '' ) ) . '">' . $m[0];
+		return preg_replace_callback(
+			'#<table\b[^>]*>(.*?)</table>#su',
+			function ( $m ) {
+				$head = preg_match( '#<thead>(.*?)</thead>#su', $m[1], $t ) && preg_match_all( '#<th[^>]*>(.*?)</th>#su', $t[1], $h ) ? array_map( 'wp_strip_all_tags', $h[1] ) : array();
+				$cols = count( $head );
+				$body = preg_replace_callback(
+					'#<tr>(.*?)</tr>#su',
+					function ( $r ) use ( $head ) {
+						$i = 0;
+						return '<tr>' . preg_replace_callback(
+							'#<(th|td)\b([^>]*)>#',
+							function ( $c ) use ( &$i, $head ) {
+								$n = isset( $head[ $i ] ) ? $head[ $i ] : '';
+								++$i;
+								return 'td' === $c[1] && $n ? '<td data-l="' . esc_attr( $n ) . '"' . $c[2] . '>' : $c[0];
+							},
+							$r[1]
+						) . '</tr>';
+					},
+					$m[1]
+				);
+				return '<table' . ( $cols > 3 ? ' class="stack"' : '' ) . '>' . $body . '</table>';
 			},
 			$html
 		);
-		return str_replace( '</table>', '</table></div>', $html );
 	},
 	21
 );
 
-function mawja_faq( $meta ) {
+/** يلف كل عنوان h2 ومحتواه في قسم مستقل، فتنفصل الأقسام بوضوح. */
+function mawja_sections( $html ) {
+	$parts = preg_split( '#(?=<h2\b|<div class="mother")#', $html );
+	$out   = array( '' );
+	$depth = 0;
+	foreach ( $parts as $p ) {
+		if ( 0 === $depth && preg_match( '#^<(h2|div class="mother")#', $p ) ) {
+			$out[] = $p;
+		} else {
+			$out[ count( $out ) - 1 ] .= $p;
+		}
+		$tags   = '(?:div|section|details|aside|figure|ul|ol|table|nav)';
+		$depth += preg_match_all( '#<' . $tags . '\b#', $p ) - preg_match_all( '#</' . $tags . '>#', $p );
+	}
+	$intro = trim( (string) preg_replace( '#<!--.*?-->#s', '', array_shift( $out ) ) );
+	$h     = $intro ? '<div class="intro">' . $intro . '</div>' : '';
+	foreach ( $out as $p ) {
+		$h .= 0 === strpos( $p, '<h2' ) ? '<section class="sec">' . preg_replace( '#^(<h2.*?</h2>)(.*)$#su', '$1<div class="in">$2</div>', trim( $p ) ) . '</section>' : $p;
+	}
+	return $h;
+}
+
+function mawja_faq( $meta, $limit = 0 ) {
 	if ( empty( $meta['faq'] ) ) {
 		return '';
 	}
-	$h = '<section class="faq"><h2 id="faq">' . mawja_t( 'أسئلة شائعة', 'Common questions' ) . '</h2>';
-	foreach ( $meta['faq'] as $f ) {
+	$h = '<section class="sec faq"><h2 id="faq">' . mawja_t( 'أسئلة شائعة', 'Common questions' ) . '</h2><div class="in">';
+	foreach ( $limit ? array_slice( $meta['faq'], 0, $limit ) : $meta['faq'] as $f ) {
 		$h .= '<details><summary>' . esc_html( $f['q'] ) . '</summary><p>' . mawja_tokens( wp_kses( $f['a'], array( 'a' => array( 'href' => true ), 'strong' => array(), 'bdi' => array() ) ) ) . '</p></details>';
 	}
-	return $h . '</section>';
+	return $h . '</div></section>';
 }
 
 /** ما بعد المحتوى: صفحات مفيدة، ثم بطاقات مقالات. تُكمل المقالات من روابطها إلى هذه الصفحة ثم من قسمها. */
@@ -462,18 +518,24 @@ function mawja_after( $meta, $count = 3 ) {
 			}
 		}
 	}
-	$h = '';
-	if ( $pages ) {
-		$h .= '<nav class="useful" aria-labelledby="useful"><h2 id="useful" class="h-small">' . mawja_t( 'صفحات تهمك', 'Useful pages' ) . '</h2><ul class="chips">';
-		foreach ( $pages as $r => $n ) {
-			$h .= '<li><a href="' . esc_url( mawja_url( $r ) ) . '">' . esc_html( $n ) . '</a></li>';
-		}
-		$h .= '</ul></nav>';
+	if ( mawja_is_article() ) {
+		return $posts ? '<nav class="next" aria-labelledby="next"><h2 id="next" class="h-small">' . mawja_t( 'اقرأ أيضًا', 'Read next' ) . '</h2>' . mawja_post_rows( array_slice( $posts, 0, $count ) ) . '</nav>' : '';
 	}
-	if ( $posts ) {
-		$h .= '<section class="next" aria-labelledby="next"><h2 id="next" class="h-small">' . mawja_t( 'اقرأ أيضًا', 'Read next' ) . '</h2>' . mawja_post_cards( array_slice( $posts, 0, $count ) ) . '</section>';
+	// صفحة بديل: ثلاث بدائل أخرى، من مجموعتها أولًا.
+	$alts = mawja_alts();
+	if ( isset( $alts[ $slug ] ) ) {
+		$group = $alts[ $slug ][1];
+		unset( $alts[ $slug ] );
+		$near  = array_filter(
+			$alts,
+			function ( $a ) use ( $group ) {
+				return $a[1] === $group || ( 'speed' === $group && 'wifi' === $a[1] );
+			}
+		);
+		$pages = array_fill_keys( array_slice( array_keys( $near + $alts ), 0, 3 ), 1 );
 	}
-	return $h;
+	$pages = array_slice( array_keys( $pages ), 0, 3 );
+	return $pages ? '<nav class="wrap useful" aria-labelledby="useful"><h2 id="useful" class="h-small">' . ( isset( mawja_all_alts()[ $slug ] ) ? mawja_t( 'بدائل أخرى', 'Other alternatives' ) : mawja_t( 'صفحات تهمك', 'Useful pages' ) ) . '</h2>' . mawja_chips( $pages ) . '</nav>' : '';
 }
 
 /** مسار التصفح: مصفوفة (الاسم، الرابط). */
@@ -494,6 +556,8 @@ function mawja_trail() {
 	if ( $slug && 'home' !== $slug ) {
 		if ( isset( mawja_all_features()[ $slug ] ) ) {
 			$t[] = array( mawja_name( 'features' ), mawja_url( 'features' ) );
+		} elseif ( isset( mawja_all_alts()[ $slug ] ) ) {
+			$t[] = array( mawja_name( 'compare' ), mawja_url( 'compare' ) );
 		}
 		$t[] = array( mawja_name( $slug ), mawja_url( $slug ) );
 	}
@@ -520,6 +584,7 @@ function mawja_crumbs() {
 	return $h . '</ol></nav>';
 }
 
+/** نهاية الصفحة: جملة وزر واحد. */
 function mawja_endbar() {
-	return '<div class="cta"><img src="' . esc_url( mawja_asset( 'icon.svg' ) ) . '" width="52" height="52" alt="" loading="lazy"><p>' . mawja_t( '<strong>موجة</strong> مجاني، بلا إعلانات، ومفتوح المصدر.', '<strong>Mawja</strong> is free, ad-free and open source.' ) . '</p>' . mawja_button( mawja_t( 'تحميل التطبيق', 'Download the app' ) ) . '</div>';
+	return '<div class="end"><p>' . mawja_t( 'موجة مجاني، بلا إعلانات ولا حساب.', 'Mawja is free, with no ads and no account.' ) . '</p>' . mawja_button() . '</div>';
 }

@@ -4,17 +4,16 @@
  "title": "Mawja troubleshooting: setup, 4G, calls, router",
  "description": "Quick fixes for Mawja: setup that won’t finish, a phone that slips back to 3G, missing calls, Restricted setting, a router that won’t open, and blocking.",
  "h1": "Troubleshooting",
- "lead": "Find the message you saw. The fix is beside it.",
+ "lead": "Open what sounds like your problem. The fix is beside the message.",
  "related": [
   "guide",
   "faq",
-  "contact",
-  "quick-check"
+  "contact"
  ],
  "faq": [
   {
    "q": "Why does it work on one phone and not another?",
-   "a": "Every maker changes Android a little. Some block changing the network type or close background apps. Tell us the model so we know."
+   "a": "Every maker changes Android a little. Some block changing the network type or close background apps."
   },
   {
    "q": "Should I reinstall the app to fix a problem?",
@@ -23,82 +22,71 @@
   {
    "q": "Can Mawja damage my phone?",
    "a": "It changes settings that Android already has and doesn’t alter the system. “Auto” hands network choice back to the phone."
-  },
-  {
-   "q": "Mawja fixed something in my router and now it’s worse. What do I do?",
-   "a": "Put the settings back from the router screen. That covers settings, channel and channel width. Then change one item at a time to find the one that caused it."
   }
  ]
 }
 -->
-<p>Before anything else, three steps that solve a good share of cases:</p>
+<p>Try these three first. They solve a good share of cases.</p>
 <ol class="flow"><li><i data-i="down"></i><strong>Update Mawja</strong><span>To the latest version</span></li><li><i data-i="globe"></i><strong>Turn off the VPN</strong><span>Even just to test</span></li><li><i data-i="repeat"></i><strong>Restart</strong><span>The phone, then the router</span></li></ol>
-<p>Still stuck? Choose where the trouble is:</p>
-<div class="cards"><a class="card" href="#install"><i data-i="file"></i><strong>Installing</strong><span>Not installed, or Restricted setting</span></a><a class="card" href="#setup"><i data-i="key"></i><strong>Setup</strong><span>The code or the connection</span></a><a class="card" href="#network"><i data-i="cell"></i><strong>Network and calls</strong><span>Back to 3G, or no ringing</span></a><a class="card" href="#speed"><i data-i="speed"></i><strong>Speed test</strong><span>Won’t start, or an odd number</span></a><a class="card" href="#router"><i data-i="router"></i><strong>Router</strong><span>Won’t open, or refuses</span></a><a class="card" href="#block"><i data-i="shield"></i><strong>Blocking and alerts</strong><span>Not blocking, or the log stopped</span></a></div>
-<h2 id="install">The app won’t install</h2>
+<h2>Where is the problem?</h2>
+<details class="more" id="install"><summary>The app won’t install</summary>
 <table><thead><tr><th scope="col">What you see</th><th scope="col">What to do</th></tr></thead><tbody>
-<tr><th scope="row">“Unknown sources”</th><td>Allow your browser to install from that same message, then go back</td></tr>
-<tr><th scope="row">“App not installed”</th><td>Delete any copy from another source, then install the official file</td></tr>
-<tr><th scope="row">“There was a problem parsing the package”</th><td>The file is incomplete, or Android is older than 8. Download again</td></tr>
-<tr><th scope="row">“Restricted setting”</th><td>App info page, three dots, then “Allow restricted settings”</td></tr>
+<tr><th scope="row">“Unknown sources”</th><td>Allow your browser from that message</td></tr>
+<tr><th scope="row">“App not installed”</th><td>Delete any copy from another source</td></tr>
+<tr><th scope="row">“Problem parsing the package”</th><td>Download again. Android 8+ is needed</td></tr>
+<tr><th scope="row">“Restricted setting”</th><td><a href="/en/download/#restricted">Allow restricted settings</a></td></tr>
 </tbody></table>
-<p>The <a href="/en/download/">download page</a> has the full steps.</p>
-<h2 id="setup">Setup won’t finish</h2>
-<table><thead><tr><th scope="col">What happens</th><th scope="col">Cause</th><th scope="col">Fix</th></tr></thead><tbody>
-<tr><th scope="row">No code notification</th><td>Notifications are off</td><td>Allow them for Mawja in your phone’s settings</td></tr>
-<tr><th scope="row">“Wrong code”</th><td>The code screen was closed, so the code changed</td><td>Type the one showing now, with that screen still open</td></tr>
-<tr><th scope="row">“Could not connect to the phone”</th><td>Wi-Fi dropped, or a VPN is on</td><td>Turn wireless debugging off and on</td></tr>
-<tr><th scope="row">“Needs Android 11 or newer”</th><td>The phone is older</td><td>Try “Choose the network in the phone menu”</td></tr>
-<tr><th scope="row">Stopped after a restart</th><td>Android turns it off at startup</td><td>Open Mawja on Wi-Fi and tap to turn it back on</td></tr>
+</details>
+<details class="more" id="setup"><summary>Setup won’t finish</summary>
+<table><thead><tr><th scope="col">What happens</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">No code notification</th><td>Allow Mawja’s notifications</td></tr>
+<tr><th scope="row">“Wrong code”</th><td>Type the code showing now</td></tr>
+<tr><th scope="row">“Could not connect to the phone”</th><td>Turn off the VPN, restart wireless debugging</td></tr>
+<tr><th scope="row">“Needs Android 11 or newer”</th><td>Try “Choose the network in the phone menu”</td></tr>
+<tr><th scope="row">Stopped after a restart</th><td>Open Mawja on Wi-Fi and tap to turn it on</td></tr>
+</tbody></table><p>The <a href="/en/guide/">setup guide</a> has every step.</p>
+</details>
+<details class="more" id="network"><summary>The phone goes back to 3G or changes mode</summary>
+<table><thead><tr><th scope="col">What you see</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">“The phone changed it, your choice is back”</th><td>Nothing</td></tr>
+<tr><th scope="row">“The phone keeps changing this mode”</th><td>Try “4G + calls”</td></tr>
+<tr><th scope="row">“Weak 4G here, trying again”</th><td>Move towards a window. It retries</td></tr>
+<tr><th scope="row">“Network lock stopped”</th><td>Tap “Turn on again”, allow battery use</td></tr>
+<tr><th scope="row">“The phone rejected this change”</th><td>Try another mode</td></tr>
 </tbody></table>
-<p>The <a href="/en/guide/">setup guide</a> covers it all, with pictures.</p>
-<h2 id="network">The phone goes back to 3G or changes mode</h2>
-<ul>
-<li><strong>“The phone changed it, your choice is back”:</strong> Mawja is doing its job. Nothing to do.</li>
-<li><strong>“The phone keeps changing this mode”:</strong> your phone rejects it. Try “4G + calls” instead of “4G only”.</li>
-<li><strong>“Weak 4G here, trying again”:</strong> the app will retry by itself in a few minutes. Move towards a window.</li>
-<li><strong>“Network lock stopped”:</strong> tap “Turn on again”, and exclude Mawja from battery saving.</li>
-<li><strong>“End the call first”:</strong> the mode can’t change during a call.</li>
-<li><strong>“The phone rejected this change”:</strong> the maker blocks it. Try another mode, or the phone’s own menu.</li>
-</ul>
-<figure class="phone" data-shot="hold" data-alt="Network lock status for each SIM in Mawja"><figcaption>The line under the buttons says what’s happening now</figcaption></figure>
-<h2>Calls don’t reach me</h2>
+</details>
+<details class="more" id="calls"><summary>Calls don’t reach me</summary>
 <p>You’re probably on “4G only” or “5G only”. Choose a mode with “calls” in its name, or Auto, then ask someone to ring you.</p>
-<div class="can"><div class="yes"><h3>It’s the mode if</h3><ul><li>It began after you locked 4G</li><li>Calls return on Auto</li></ul></div><div class="no"><h3>It isn’t Mawja if</h3><ul><li>It still happens on Auto</li><li>The SIM is out of coverage</li><li>Call forwarding is on at your operator</li></ul></div></div>
-<h2 id="speed">The speed test doesn’t work</h2>
+<p>If it still happens on Auto, the cause is coverage or call forwarding at your operator.</p>
+</details>
+<details class="more" id="speed"><summary>The speed test doesn’t work</summary>
 <table><thead><tr><th scope="col">What you see</th><th scope="col">What to do</th></tr></thead><tbody>
-<tr><th scope="row">“Mobile data is off”</th><td>Turn it on, then test the SIM</td></tr>
-<tr><th scope="row">“Direct control is needed”</th><td>You’re testing the SIM that isn’t carrying data. <a href="/en/guide/">Set it up</a> or switch your data SIM</td></tr>
+<tr><th scope="row">“Mobile data is off”</th><td>Turn it on, then test</td></tr>
+<tr><th scope="row">“Direct control is needed”</th><td><a href="/en/guide/">Set it up</a> or switch data SIM</td></tr>
 <tr><th scope="row">“The VPN blocks testing the SIM”</th><td>Turn it off for a moment</td></tr>
-<tr><th scope="row">“Could not reach the test server”</th><td>Try in a few minutes, or on another network</td></tr>
-<tr><th scope="row">“No internet on this SIM now”</th><td>The plan has run out or there’s no coverage. Try opening a site</td></tr>
+<tr><th scope="row">“Could not reach the test server”</th><td>Try again in a few minutes</td></tr>
+<tr><th scope="row">“No internet on this SIM now”</th><td>Plan finished, or no coverage</td></tr>
 <tr><th scope="row">“The real speed is higher”</th><td>Choose Precise instead of Light</td></tr>
-<tr><th scope="row">“The modes are about the same here”</th><td>That’s not an error. Leave the phone on Auto</td></tr>
 </tbody></table>
-<h2 id="router">The router won’t open</h2>
-<ol>
-<li>Make sure you’re on your home Wi-Fi, not mobile data, and the VPN is off.</li>
-<li>The user name and password are on a sticker behind the router. If there isn’t one, see the <a href="/en/blog/router-default-login/">default logins</a>.</li>
-<li>If the app says the router locked sign-in, wait for the time shown.</li>
-<li>Tap “The router’s own page”. If it opens there but Mawja can’t read it, send us a report.</li>
-<li>If you’re told the keyboard is in Arabic, switch it to English before typing the password.</li>
-</ol>
-<aside class="tip warn"><p>Lost the internet after changing a setting, channel or channel width? Don’t reset the router just yet. Open Mawja on your home Wi-Fi and use the button that puts the settings back. It can’t bring back an old password, network name, encryption or WPS choice.</p></aside>
-<h2 id="block">The block isn’t working</h2>
-<ul>
-<li><strong>“This VPN bypasses the block”:</strong> turn on “Block VPN apps”, or remove that app.</li>
-<li><strong>“The filter can’t be reached on this network”:</strong> the network refuses the service. Block from the <a href="/en/router/">router</a> instead.</li>
-<li><strong>A normal site stopped opening:</strong> turn the block off for a moment and try. If it opens, the service misfiled it.</li>
-</ul>
-<h2>Alerts, the log or limits stop by themselves</h2>
-<p>Many phones close apps to save battery. In your phone’s settings, open Mawja’s page, then Battery, and choose Unrestricted. On Xiaomi phones, also turn on Autostart. The wording varies by maker.</p>
-<h2>How do I put everything back?</h2>
-<ol>
-<li>Choose Auto for each SIM.</li>
-<li>Turn off “Selected apps only” and the daily limit, and reconnect any app you cut off.</li>
-<li>Turn off the site block.</li>
-<li>In Settings, tap “Turn off direct control”.</li>
-</ol>
-<p>Your phone’s settings are then as they were. Changes you made inside the router stay there until you change them back.</p>
+</details>
+<details class="more" id="router"><summary>The router won’t open</summary>
+<ol><li>Join your home Wi-Fi and turn off the VPN.</li><li>Try the name and password on the router’s sticker, or the <a href="/en/blog/router-default-login/">default logins</a>.</li><li>If the router locked sign-in, wait for the time shown.</li><li>Tap “The router’s own page”. If it only opens there, send us a report.</li></ol>
+</details>
+<details class="more" id="undo"><summary>I lost the internet after a router change</summary>
+<p>Don’t reset the router just yet. Open Mawja on your home Wi-Fi and use the button that puts the settings back. It covers settings, channel and channel width, not the password, network name, encryption or WPS.</p>
+</details>
+<details class="more" id="block"><summary>The block isn’t working</summary>
+<table><thead><tr><th scope="col">What you see</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">“This VPN bypasses the block”</th><td>Turn on “Block VPN apps”</td></tr>
+<tr><th scope="row">“The filter can’t be reached on this network”</th><td>Block from the <a href="/en/router/">router</a></td></tr>
+<tr><th scope="row">A normal site won’t open</th><td>Turn the block off and try</td></tr>
+</tbody></table>
+</details>
+<details class="more" id="alerts"><summary>Alerts or the log stop by themselves</summary>
+<p>Many phones close apps to save battery. Open Mawja’s page in your phone’s settings, then Battery, and choose Unrestricted. On Xiaomi phones, also turn on Autostart.</p>
+</details>
+<details class="more" id="reset"><summary>How do I put everything back?</summary>
+<ol><li>Choose Auto for each SIM.</li><li>Turn off the daily limit and the block, and reconnect any app you cut off.</li><li>In Settings, tap “Turn off direct control”.</li></ol><p>Changes you made inside the router stay there until you change them back.</p>
+</details>
 <h2>Still stuck?</h2>
-<p><a href="/en/contact/">Write to us</a> with your phone model, Android version, the Mawja version from Settings, and the message you saw. For router trouble, add the router’s model. Never send passwords.</p>
+<p><a href="/en/contact/">Write to us</a> with your phone model, Android version and the message you saw. Never send passwords.</p>

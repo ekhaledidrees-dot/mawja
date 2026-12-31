@@ -21,14 +21,6 @@
    "a": "An iPhone can appear among the router’s devices and be paused there, bedtime included, if your model allows. Counting its usage needs a router that counts each device, because Mawja doesn’t run on iPhone."
   },
   {
-   "q": "Will family members know their usage is visible?",
-   "a": "Yes. A linked phone keeps a notification saying its usage is visible on the home owner’s phone, and sharing can be stopped from there."
-  },
-  {
-   "q": "Can you see my family’s usage?",
-   "a": "No. We have no server at all. The numbers travel between the phones in your home, over your own network."
-  },
-  {
    "q": "What if my own phone is off?",
    "a": "Counting and cutting run from your phone while it’s on the home Wi-Fi. They pick up again when it’s back, so a cut may come late."
   },
@@ -43,90 +35,62 @@
  ]
 }
 -->
-<p>To set an internet limit for each person at home, open the “Usage” tab in Mawja and choose “Home network”. Add a name, attach that person’s devices, and give them a quota in GB per day, week or month. When it runs out you get an alert or, if you choose, the internet pauses on their devices alone while everyone else carries on.</p>
-<aside class="cta"></aside>
-<ul class="facts"><li><i data-i="person"></i><strong>Per person</strong><span>quota and devices</span></li><li><i data-i="moon"></i><strong>Bedtime</strong><span>off and on by itself</span></li><li><i data-i="clock"></i><strong>Every 15 minutes</strong><span>figures are checked</span></li><li><i data-i="lock"></i><strong>Stays at home</strong><span>no server, no account</span></li></ul>
-<h2>How does the app count each device?</h2>
-<p>Read this before you set anything up, because the answer depends on your router:</p>
-<table><thead><tr><th scope="col">Your router</th><th scope="col">How usage is counted</th><th scope="col">Who is counted</th></tr></thead><tbody>
-<tr><th scope="row">Some TP-Link models</th><td>The router counts each device and Mawja reads it</td><td>Everything, TVs and iPhones included</td></tr>
-<tr><th scope="row">All others</th><td>You link the phones at home and each counts itself</td><td>Android phones with Mawja only</td></tr>
+<p>In Mawja you add a name for each person at home, attach their devices and set a quota in GB. When it runs out you get an alert, or the internet pauses on their devices alone.</p>
+<ol class="flow"><li><i data-i="data"></i><strong>Open</strong><span>“Usage”, then “Home network”</span></li><li><i data-i="person"></i><strong>Add a person</strong><span>name and quota</span></li><li><i data-i="phone"></i><strong>Pick devices</strong><span>from the list</span></li><li><i data-i="moon"></i><strong>Choose the cut</strong><span>at the limit or bedtime</span></li></ol>
+<h2>Can my router do it?</h2>
+<p>A quota needs counting and cutting, and your router may manage only one:</p>
+<table><thead><tr><th scope="col">Feature</th><th scope="col">What it needs</th></tr></thead><tbody>
+<tr><th scope="row">Alerts</th><td>A counter</td></tr>
+<tr><th scope="row">Cut at the limit</th><td>A counter, and blocking</td></tr>
+<tr><th scope="row">Bedtime</th><td>A router that can block</td></tr>
+<tr><th scope="row">“Pause” button</th><td>A router that can block</td></tr>
 </tbody></table>
-<p>Most home routers don’t count per device. The app then says: “This router does not count each device. Link the phones so each counts itself”. <a href="/en/blog/router-data-usage/">Router data usage</a> explains why so few of them do.</p>
-<h2>What will work on my router?</h2>
-<p>A quota is two jobs, counting and cutting. Your router may manage one and not the other.</p>
-<table><thead><tr><th scope="col">Feature</th><th scope="col">Needs a counter?</th><th scope="col">Needs a router that can block?</th></tr></thead><tbody>
-<tr><th scope="row">Alert when a quota is nearly used</th><td>Yes</td><td>No</td></tr>
-<tr><th scope="row">Cut internet when it runs out</th><td>Yes</td><td>Yes</td></tr>
-<tr><th scope="row">Cut internet at bedtime</th><td>No</td><td>Yes</td></tr>
-<tr><th scope="row">The instant “Pause” button</th><td>No</td><td>Yes</td></tr>
-</tbody></table>
-<p>So bedtime can work even on a router that counts nothing. If yours can’t block a device, the two cut-off switches don’t appear and the alerts remain.</p>
-<h2>How do I set up home quotas?</h2>
-<ol class="steps">
-<li>Connect to your home Wi-Fi and sign in to your <a href="/en/router/">router</a> once from Mawja.</li>
-<li>Open “Usage”, then “Home network”.</li>
-<li>Tap “Set the home plan” and enter its size, renewal day and what’s been used so far.</li>
-<li>Tap “Add a person”. Give a name and a “Quota in GB”, then choose daily, weekly or monthly.</li>
-<li>Tick their devices. Each device belongs to one person, so moving it moves its count too.</li>
-<li>Turn on “Cut internet when it runs out” if you want more than an alert.</li>
-<li>Turn on “Cut internet at bedtime”, set the hours, and save.</li>
-</ol>
-<figure class="phone" data-shot="person" data-alt="One person’s settings in Mawja: 30 GB a month and a bedtime from 23:00 to 7:00"></figure>
-<p>Weeks start on Saturday. Months start on your plan’s renewal day, not on the first. If you renew on the 31st, shorter months renew on their last day.</p>
-<h2>How do I link the phones at home?</h2>
-<ol class="flow"><li><i data-i="phone"></i><strong>Install</strong><span>Mawja on the other phone</span></li><li><i data-i="share"></i><strong>Turn on</strong><span>“Share this phone’s counter”</span></li><li><i data-i="key"></i><strong>Read the code</strong><span>six digits</span></li><li><i data-i="check"></i><strong>Tap “Link”</strong><span>on your phone</span></li></ol>
-<p>Both phones use the same screen: “Usage”, “Home network”, “Link phones at home”. On your son’s phone, turn sharing on, then allow the notification and usage access. A code appears. On yours, tap “Find phones”, then “Link” beside the name.</p>
-<p>The code window stays open for ten minutes. Five wrong codes pause it for a minute, then a new code shows. Counting starts from the moment you link, so don’t expect last week’s figures.</p>
-<h2>What does the linked person see?</h2>
-<p>A notification that stays put, saying their usage is visible on your phone, and how much of their quota is left. They’re told “Your quota is almost used up”, then “Your quota is used up”. If they block the notification, sharing doesn’t run at all. This is built for an agreement, not for spying.</p>
-<h2>How many GB does each person need?</h2>
-<p>Video decides it. Here’s how long 30 GB lasts:</p>
-<figure class="bars"><figcaption>Hours of video from 30 GB</figcaption><ul><li><span class="k">Low quality</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">100 hours</span></li><li><span class="k">Medium quality</span><span class="bar"><i style="inline-size:43%"></i></span><span class="v">43 hours</span></li><li><span class="k">Standard definition</span><span class="bar"><i style="inline-size:30%"></i></span><span class="v">30 hours</span></li><li><span class="k">High definition</span><span class="bar"><i style="inline-size:10%"></i></span><span class="v">10 hours</span></li><li><span class="k">4K</span><span class="bar"><i style="inline-size:4%"></i></span><span class="v">4 hours</span></li></ul><p class="note">30 divided by the top hourly figure on <a href="https://help.netflix.com/en/node/87">Netflix’s data page</a>: 0.3, 0.7, 1, 3 and 7 GB.</p></figure>
-<p>Low quality lasts ten times longer than HD. Lowering the video setting on a teenager’s phone can do more than raising the quota.</p>
-<h2>How do I split a plan that’s too small?</h2>
-<p>Spend the first month only watching. You’ll learn who really uses the data, and often it’s a device, not a person: a TV that plays all day, or a phone copying photos to the cloud. Here’s one way to divide 140 GB between four people:</p>
-<table><thead><tr><th scope="col">For</th><th scope="col">Quota in GB</th><th scope="col">Why</th></tr></thead><tbody>
-<tr><th scope="row">Whoever works or studies from home</th><td>45</td><td>Video calls and files</td></tr>
-<tr><th scope="row">Two adults</th><td>30 each</td><td>Browsing and some video</td></tr>
-<tr><th scope="row">A child</th><td>15 plus a bedtime</td><td>A time is clearer than a number</td></tr>
-<tr><th scope="row">Kept back</th><td>20</td><td>Guests and updates</td></tr>
-</tbody></table>
-<p>That adds up to 140. Don’t hand out all of it to people, or the first big update will eat somebody’s share.</p>
-<h2>When will the home plan run out?</h2>
-<figure class="phone" data-shot="usage" data-alt="The Usage tab in Mawja for this phone; the home section is one tap away"></figure>
-<p>You’ll see a line such as “At this rate it runs out on 29/12”. It needs at least three days of counting before it will guess. If the plan will last, you see the renewal date instead.</p>
-<p>Alerts come twice in each period, at 80% and when it’s gone, for each person and for the whole plan.</p>
-<h2>Someone needs more before the month ends</h2>
-<p>When a quota is used up, an “Add 5 GB” button appears beside the name. It applies to this period only, and the normal limit returns with the next one. People with quota left have a “Pause” button instead, which cuts them off right away until you tap “Resume”.</p>
-<h2>Setting a bedtime for children</h2>
-<p>The app suggests 23:00 to 7:00, and you can change both. The start and end are scheduled rather than left to the 15-minute round, though they can run a minute or two late. Your phone has to be home and on Wi-Fi at the time. If it often isn’t, <a href="/en/blog/kids-internet-schedule/">cutting the internet at bedtime</a> covers ways to do it in the router itself.</p>
-<h2>How could someone get around a quota?</h2>
-<p>Better to know the gaps now than to think this is a padlock:</p>
-<table><thead><tr><th scope="col">Way around</th><th scope="col">What happens</th><th scope="col">What you can do</th></tr></thead><tbody>
-<tr><th scope="row">The phone changes its hardware address</th><td>It shows up as a new, unassigned device</td><td>Check “Unassigned devices” and give it back to its owner</td></tr>
-<tr><th scope="row">They switch to mobile data</th><td>It isn’t counted or cut</td><td>Agree on it, or set a limit on that SIM</td></tr>
-<tr><th scope="row">They borrow someone’s device</th><td>It counts against that device’s owner</td><td>Quotas follow devices, not hands</td></tr>
-<tr><th scope="row">They join a neighbour’s Wi-Fi</th><td>It’s outside your network</td><td>That’s a conversation, not a setting</td></tr>
-</tbody></table>
-<p>The new-device alert on the <a href="/en/router/">router</a> page catches the first one within hours.</p>
+<p>Only some TP-Link models count each device. For the rest, you link the Android phones at home and each counts itself.</p>
 <h2>Alert or cut-off?</h2>
-<p>A cut-off suits a device nobody needs for school or work, like a games tablet or the TV. For an adult’s phone an alert is kinder. Losing the internet mid-call causes more trouble than a few GB.</p>
-<aside class="tip"><p>Tell everyone about the quotas before you turn cutting on. Someone who can see their limit paces themselves. Someone who’s surprised by it looks for a way around.</p></aside>
-<h2>Messages you may see</h2>
-<h3>“Limit not working yet: no device added”</h3>
-<p>Open the person and tick at least one device.</p>
-<h3>“This is not the router being counted”</h3>
-<p>You replaced the router or joined another network. If it’s your new home router, tap “Count from this router”.</p>
-<h3>“Device usage comes from the router”</h3>
-<p>You haven’t signed in yet, or the router password changed. Tap “Sign in to the router”.</p>
-<h3>“No phone is sharing now”</h3>
-<p>The other phone hasn’t turned sharing on, or it’s on a different Wi-Fi. Guest networks usually stop phones from seeing each other.</p>
-<h3>“Not linked. Check the code and try again”</h3>
-<p>The code changed or the ten minutes ran out. Tap “Show pairing code” on the other phone.</p>
-<h3>“… of it by devices we could not identify”</h3>
-<p>Some data went to a device the app can’t name. Look through “Unassigned devices”. It may be a guest, or a neighbour who learned the password.</p>
-<h2>Limits to know about</h2>
-<div class="can"><div class="yes"><h3>Good for</h3><ul><li>a capped plan shared by a household</li><li>a bedtime on children’s devices</li><li>finding out where the data went before month’s end</li></ul></div><div class="no"><h3>Not good for</h3><ul><li>stopping on the exact last GB: checks run about every 15 minutes, so someone may go slightly over</li><li>a phone that moves to its own mobile data, which isn’t counted; for your phone see <a href="/en/data-usage/">data usage</a></li><li>a router that neither counts nor blocks</li></ul></div></div>
-<h2>Without Mawja</h2>
-<p>Some routers have parental controls or a schedule for each device on their own page, and those work even when your phone is out. Android has a data limit in its settings, but it covers that one phone, not the home. If your router’s own tools are enough, use them.</p>
+<div class="cards"><div class="card"><i data-i="info"></i><strong>Alert</strong><span>For an adult who works or studies</span></div><div class="card"><i data-i="moon"></i><strong>Bedtime</strong><span>For children; clearer than a number</span></div><div class="card"><i data-i="x"></i><strong>Cut-off</strong><span>For game consoles and TVs</span></div></div>
+<p>Start with a month of alerts only. You’ll learn who really uses the data before you cut anyone off.</p>
+<h2>What a quota can’t control</h2>
+<aside class="tip warn"><p>Checks run about every 15 minutes, while your phone is on the home Wi-Fi. Someone may go slightly over, and a cut can come late if you’re out.</p></aside>
+<p>Quotas cover home Wi-Fi only. A phone that switches to mobile data isn’t counted. For your own phone, see <a href="/en/data-usage/">data usage</a>.</p>
+<h2>More details</h2>
+<details class="more"><summary>How do I link the phones at home?</summary>
+<ol class="steps">
+<li>Install Mawja on the other phone and open “Usage”, “Home network”, “Link phones at home”.</li>
+<li>Turn on “Share this phone’s counter” there, and allow the notification and usage access.</li>
+<li>On your phone tap “Find phones”, then “Link”, and type the six digits.</li>
+</ol>
+<p>The code lasts ten minutes, and counting starts when you link. The other person sees a permanent notification that their usage is visible to you, and can stop sharing.</p>
+</details>
+<details class="more"><summary>What do I fill in for each person?</summary>
+<figure class="phone" data-shot="person" data-alt="One person’s settings in Mawja: 30 GB a month and a bedtime from 23:00 to 7:00"></figure>
+<p>A name, a “Quota in GB” and a period: daily, weekly or monthly. Weeks start on Saturday, and months start on your plan’s renewal day.</p>
+<p>The suggested bedtime is 23:00 to 7:00. If the two cut-off switches are missing, your router can’t block a device.</p>
+</details>
+<details class="more"><summary>How much video does a quota allow?</summary>
+<figure class="bars"><figcaption>Hours of video from 30 GB</figcaption><ul><li><span class="k">Low quality</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">100 hours</span></li><li><span class="k">Medium quality</span><span class="bar"><i style="inline-size:43%"></i></span><span class="v">43 hours</span></li><li><span class="k">Standard definition</span><span class="bar"><i style="inline-size:30%"></i></span><span class="v">30 hours</span></li><li><span class="k">High definition</span><span class="bar"><i style="inline-size:10%"></i></span><span class="v">10 hours</span></li></ul><p class="note">Worked out from the top hourly figures on <a href="https://help.netflix.com/en/node/87">Netflix’s data page</a>.</p></figure>
+<p>Lowering quality on one phone can help more than raising its quota. Keep part of the home plan unshared, for guests and updates.</p>
+</details>
+<details class="more"><summary>When will the plan run out, and can I add more?</summary>
+<p>Tap “Set the home plan” and enter its size and renewal day. After three days of counting, Mawja tells you the date it runs out at this rate, if it won’t last until renewal.</p>
+<p>Alerts come at 80% and at the end, for each person and for the whole plan. When someone’s quota is gone, an “Add 5 GB” button appears for this period only.</p>
+</details>
+<details class="more"><summary>Messages you may see</summary>
+<table><thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">“Limit not working yet: no device added”</th><td>Open the person, pick a device</td></tr>
+<tr><th scope="row">“This is not the router being counted”</th><td>New router? “Count from this router”</td></tr>
+<tr><th scope="row">“Device usage comes from the router”</th><td>Tap “Sign in to the router”</td></tr>
+<tr><th scope="row">“No phone is sharing now”</th><td>Turn sharing on there</td></tr>
+<tr><th scope="row">“Not linked. Check the code and try again”</th><td>Get a new code</td></tr>
+</tbody></table>
+<p>If something appears under “Unassigned devices”, identify it with <a href="/en/connected-devices/">connected devices</a>, then give it to its owner.</p>
+</details>
+<details class="more"><summary>Can someone get around a quota?</summary>
+<p>Yes, because quotas follow devices, not people:</p>
+<table><thead><tr><th scope="col">Way around</th><th scope="col">What happens</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><th scope="row">Changing the phone’s address</th><td>Shows as an unassigned device</td><td>Give it back to its owner</td></tr>
+<tr><th scope="row">Using mobile data</th><td>Not counted, not cut</td><td>Agree on it together</td></tr>
+<tr><th scope="row">Borrowing a phone</th><td>Counts against its owner</td><td>The app can’t solve this</td></tr>
+<tr><th scope="row">Stopping sharing</th><td>Their counter stops</td><td>Talk to them</td></tr>
+</tbody></table>
+<p>So tell everyone about the quotas before you turn cutting on. People who can see what’s left usually pace themselves.</p>
+</details>

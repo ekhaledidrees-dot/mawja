@@ -19,27 +19,59 @@ const MAWJA_VERIFY = array();
 /** صفحات الميزات بترتيب القائمة: المسار => (الأيقونة، العربي، الإنجليزي، الوصف العربي، الوصف الإنجليزي). */
 function mawja_all_features() {
 	return array(
-		'4g-only'           => array( 'cell', 'تثبيت 4G', '4G only', 'لكل شريحة وضعها، والمكالمات تصل', 'A mode for each SIM, and calls still arrive' ),
-		'sim-speed-test'    => array( 'speed', 'سرعة الشريحة', 'SIM speed test', 'قياس كل شريحة ولو كان الواي فاي يعمل', 'Test each SIM even while Wi-Fi is on' ),
-		'wifi-check'        => array( 'wifi', 'فحص الواي فاي', 'Wi-Fi check', 'فيه 46 بندًا، ومع كل مشكلة حلها', '46 checks, and a fix beside each problem' ),
-		'router'            => array( 'router', 'الراوتر', 'Router', 'كلمات السر والمتصلون والإعدادات', 'Passwords, devices and settings' ),
-		'home-quotas'       => array( 'people', 'حصص البيت', 'Home quotas', 'حد بالغيغا لكل شخص، ووقت نوم', 'A limit in GB for each person, and a bedtime' ),
-		'data-usage'        => array( 'chart', 'استهلاك البيانات', 'Data usage', 'أي تطبيق يسحب باقتك، وحد لليوم', 'Which app eats your data, and a daily limit' ),
-		'block-adult-sites' => array( 'shield', 'حجب المواقع الإباحية', 'Block adult sites', 'على الهاتف ومن الراوتر، برمز قفل', 'On the phone and the router, behind a PIN' ),
-		'outage-log'        => array( 'clock', 'سجل الانقطاع', 'Outage log', 'متى انقطع النت وكم دام، لشركة الإنترنت', 'When it dropped and for how long, for your provider' ),
-		'quick-check'       => array( 'search', 'الفحص السريع', 'Quick check', 'من الهاتف أم الراوتر أم الشركة أم VPN', 'Phone, router, provider or VPN?' ),
-		'5g-only'           => array( 'gauge', 'تثبيت 5G', '5G only', 'وحدها أو مع 4G، أو إيقافها', 'Alone, with 4G, or switched off' ),
-		'two-sims'          => array( 'sim', 'شريحتان', 'Two SIMs', 'شريحة للإنترنت وأخرى للمكالمات', 'One SIM for data, one for calls' ),
-		'room-signal'       => array( 'room', 'إشارة الغرف', 'Room signal', 'قس كل غرفة واعرف أين تضع الراوتر', 'Measure each room and place the router well' ),
-		'connected-devices' => array( 'tv', 'الأجهزة المتصلة', 'Connected devices', 'من على شبكتك، وإيقاف الغريب', 'Who is on your network, and blocking strangers' ),
-		'router-password'   => array( 'key', 'كلمة سر الراوتر', 'Router password', 'كلمة الواي فاي وكلمة صفحة الراوتر', 'The Wi-Fi password and the admin password' ),
-		'wifi-qr'           => array( 'qr', 'مشاركة برمز QR', 'Wi-Fi QR code', 'يصوّر الضيف الرمز فيتصل', 'Guests scan it and connect' ),
+		'4g-only'           => array( 'cell', 'تثبيت 4G', '4G only', 'لكل شريحة وضعها', 'A mode for each SIM' ),
+		'sim-speed-test'    => array( 'speed', 'سرعة الشريحة', 'SIM speed test', 'ولو كان الواي فاي يعمل', 'Even while Wi-Fi is on' ),
+		'wifi-check'        => array( 'wifi', 'فحص الواي فاي', 'Wi-Fi check', 'المشكلة وحلها بجانبها', 'Each problem with its fix' ),
+		'router'            => array( 'router', 'الراوتر', 'Router', 'إعداداته من هاتفك', 'Its settings, on your phone' ),
+		'home-quotas'       => array( 'people', 'حصص البيت', 'Home quotas', 'حد بالغيغا لكل شخص', 'A limit in GB per person' ),
+		'block-adult-sites' => array( 'shield', 'حجب المواقع الإباحية', 'Block adult sites', 'على الهاتف ومن الراوتر', 'On the phone and router' ),
+		'data-usage'        => array( 'chart', 'استهلاك البيانات', 'Data usage', 'أي تطبيق يسحب باقتك', 'Which app eats your data' ),
+		'quick-check'       => array( 'search', 'الفحص السريع', 'Quick check', 'من أين المشكلة؟', 'Where is the problem?' ),
+		'outage-log'        => array( 'clock', 'سجل الانقطاع', 'Outage log', 'متى انقطع وكم دام', 'When it dropped, how long' ),
+		'5g-only'           => array( 'gauge', 'تثبيت 5G', '5G only', 'وحدها أو مع 4G', 'Alone or with 4G' ),
+		'two-sims'          => array( 'sim', 'شريحتان', 'Two SIMs', 'للنت واحدة وللمكالمات أخرى', 'One for data, one for calls' ),
+		'room-signal'       => array( 'room', 'إشارة الغرف', 'Room signal', 'أين تضع الراوتر؟', 'Where to put the router' ),
+		'connected-devices' => array( 'tv', 'الأجهزة المتصلة', 'Connected devices', 'من على شبكتك الآن؟', 'Who is on your network' ),
+		'router-password'   => array( 'key', 'كلمة سر الراوتر', 'Router password', 'للواي فاي ولصفحة الراوتر', 'For Wi-Fi and the router' ),
+		'wifi-qr'           => array( 'qr', 'مشاركة برمز QR', 'Wi-Fi QR code', 'يصوّره الضيف فيتصل', 'Guests scan and connect' ),
 	);
 }
 
 /** الميزات التي وصلت صفحاتها فقط. */
 function mawja_features() {
 	return array_filter( mawja_all_features(), 'mawja_has', ARRAY_FILTER_USE_KEY );
+}
+
+/** مجموعات الميزات في صفحة «كل الميزات». */
+function mawja_feature_groups() {
+	return array(
+		array( mawja_t( 'شبكة الهاتف', 'Mobile network' ), array( '4g-only', 'sim-speed-test', '5g-only', 'two-sims' ) ),
+		array( mawja_t( 'الواي فاي والراوتر', 'Wi-Fi and router' ), array( 'wifi-check', 'router', 'room-signal', 'connected-devices', 'router-password', 'wifi-qr' ) ),
+		array( mawja_t( 'الفحص والباقة والحماية', 'Checks, data and protection' ), array( 'quick-check', 'outage-log', 'data-usage', 'home-quotas', 'block-adult-sites' ) ),
+	);
+}
+
+/** صفحات «بديل عن تطبيق كذا»: المسار => (التطبيق، المجموعة، الفرق بالعربية، الفرق بالإنجليزية). */
+function mawja_all_alts() {
+	return array(
+		'force-lte-only-alternative'    => array( 'Force LTE Only', 'net', 'يغيّر الوضع ويعيده إن تبدّل', 'Sets the mode and restores it' ),
+		'netmonitor-alternative'        => array( 'Netmonitor', 'net', 'يقارن الأوضاع بدل رسم الأبراج', 'Compares modes, not towers' ),
+		'network-cell-info-alternative' => array( 'Network Cell Info', 'net', 'وضع كل شريحة أمامك بوضوح', 'Each SIM’s mode at a glance' ),
+		'fing-alternative'              => array( 'Fing', 'wifi', 'يوقف الجهاز من راوترك إن دعم', 'Blocks through your router, if supported' ),
+		'wifi-analyzer-alternative'     => array( 'WiFi Analyzer', 'wifi', 'يسمّي لك أهدأ قناة', 'Names the quietest channel' ),
+		'wifiman-alternative'           => array( 'WiFiman', 'wifi', 'مع كل مشكلة حلها', 'A fix beside each problem' ),
+		'speedtest-alternative'         => array( 'Speedtest', 'speed', 'يقيس الشريحة والواي فاي يعمل', 'Tests the SIM while Wi-Fi is on' ),
+		'netguard-alternative'          => array( 'NetGuard', 'block', 'يقطع النت عن تطبيق تختاره', 'Cuts off the app you choose' ),
+		'glasswire-alternative'         => array( 'GlassWire', 'block', 'يكشف من يسحب الباقة ويحدّها', 'Shows what eats data, sets a limit' ),
+		'blocksite-alternative'         => array( 'BlockSite', 'block', 'يحجب من الهاتف أو الراوتر', 'Blocks on the phone or router' ),
+		'tether-alternative'            => array( 'TP-Link Tether', 'router', 'لراوترات أكثر من شركة', 'Routers from several makers' ),
+		'netcut-alternative'            => array( 'NetCut', 'router', 'يوقف المتطفل من إعدادات الراوتر', 'Blocks strangers in router settings' ),
+	);
+}
+
+/** البدائل التي وصلت صفحاتها فقط. */
+function mawja_alts() {
+	return array_filter( mawja_all_alts(), 'mawja_has', ARRAY_FILTER_USE_KEY );
 }
 
 /** هل استُوردت هذه الصفحة؟ القائمة يحفظها الاستيراد. */
@@ -58,7 +90,7 @@ function mawja_names() {
 		'download'        => array( 'تحميل التطبيق', 'Download' ),
 		'features'        => array( 'الميزات', 'Features' ),
 		'guide'           => array( 'دليل التفعيل', 'Setup guide' ),
-		'compare'         => array( 'مقارنة التطبيقات', 'Compare apps' ),
+		'compare'         => array( 'بدائل ومقارنات', 'Alternatives' ),
 		'faq'             => array( 'الأسئلة الشائعة', 'FAQ' ),
 		'troubleshooting' => array( 'حل المشاكل', 'Troubleshooting' ),
 		'verify'          => array( 'التحقق من الملف', 'Verify the file' ),
@@ -74,6 +106,9 @@ function mawja_names() {
 	);
 	foreach ( mawja_all_features() as $slug => $f ) {
 		$names[ $slug ] = array( $f[1], $f[2] );
+	}
+	foreach ( mawja_all_alts() as $slug => $a ) {
+		$names[ $slug ] = array( 'بديل ' . $a[0], $a[0] . ' alternative' );
 	}
 	return $names;
 }

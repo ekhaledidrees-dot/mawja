@@ -1,92 +1,68 @@
 <!--
-{"title": "How to Test Your Internet Speed and Read the Results", "slug": "measure-internet-speed", "description": "Test your internet speed properly on Wi-Fi and on a SIM: where to stand, what to switch off, what download, upload and ping mean, and when to complain.", "h1": "How do I test my internet speed properly?", "category": "Speed", "faq": [{"q": "Why do two speed test sites give different results?", "a": "Each one uses a different server and a different moment. Pick one site, stay with it, and compare its results only with each other."}, {"q": "Does a speed test use my data?", "a": "Yes, because it downloads and uploads real data. In Mawja, Light uses up to about 20 MB and Precise can use up to about 800 MB on a very fast line. The limit is shown before you start."}, {"q": "Is 50 Mbps fast enough?", "a": "For most homes, yes. Netflix recommends 15 Mbps for one 4K stream, so 50 Mbps can carry three of them, with little left for anything else."}, {"q": "Why is upload so much slower than download?", "a": "Most DSL, cable and mobile plans are built that way, because homes download far more than they send. Fibre plans are often closer to equal."}, {"q": "Can I test my SIM without turning Wi-Fi off?", "a": "In a browser, no: the test uses whichever connection the phone is on. Mawja can send its test over the SIM alone while Wi-Fi stays on."}], "related": ["sim-speed-test", "wifi-check", "quick-check", "download"], "lang": "en"}
+{"title": "How to Test Your Internet Speed and Read the Results", "slug": "measure-internet-speed", "description": "Test your internet speed properly on Wi-Fi and on a SIM: where to stand, what to switch off, what download, upload and ping mean, and when to complain.", "h1": "How do I test my internet speed properly?", "category": "Speed", "faq": [{"q": "Why do two speed test sites give different results?", "a": "Each one uses a different server and a different moment. Pick one site, stay with it, and compare its results only with each other."}, {"q": "Does a speed test use my data?", "a": "Yes, because it downloads and uploads real data. The amount depends on the test and on how fast your line is."}, {"q": "Is 50 Mbps fast enough?", "a": "For most homes, yes. Netflix recommends 15 Mbps for one 4K stream, so 50 Mbps can carry three of them, with little left for anything else."}, {"q": "Why is upload so much slower than download?", "a": "Most DSL, cable and mobile plans are built that way, because homes download far more than they send. Fibre plans are often closer to equal."}], "related": ["sim-speed-test", "wifi-check", "quick-check", "download"], "lang": "en"}
 -->
-<p>To test your internet speed, stand next to the router, pause every download, turn off your VPN and run the same test three times. Take the middle result. Then repeat it in the evening, because one number at one moment tells you very little.</p>
-<aside class="cta"></aside>
+<p>Stand next to the router, pause every download, turn off your VPN and run the same speed test three times. Keep the middle result, then repeat in the evening.</p>
 
 <h2>The five-minute method</h2>
 <ol class="flow">
-<li><i data-i="router"></i><strong>Stand close</strong><span>One or two metres from the router</span></li>
-<li><i data-i="x"></i><strong>Go quiet</strong><span>No downloads, no VPN, no TV streaming</span></li>
+<li><i data-i="router"></i><strong>Stand close</strong><span>One or two metres away</span></li>
+<li><i data-i="x"></i><strong>Go quiet</strong><span>No downloads, no VPN</span></li>
 <li><i data-i="repeat"></i><strong>Test three times</strong><span>Keep the middle number</span></li>
-<li><i data-i="clock"></i><strong>Do it again at 9 pm</strong><span>The busy hour shows the real line</span></li>
+<li><i data-i="clock"></i><strong>Again at 9 pm</strong><span>The busy hour</span></li>
 </ol>
-<ol class="steps">
-<li>Connect to the 5 GHz Wi-Fi network if your router has one. The older 2.4 GHz band can be the slowest part of the whole path.</li>
-<li>Ask everyone at home to stop video and game downloads for five minutes.</li>
-<li>Turn off any VPN. It adds a second server between you and the test.</li>
-<li>Open a test such as <a href="https://speed.cloudflare.com" rel="nofollow">speed.cloudflare.com</a>, or tap “Measure speed” in Mawja.</li>
-<li>Write down three things: download, upload and response time.</li>
-<li>Repeat twice, then do the whole set once more in the evening.</li>
-</ol>
-<p>Have a laptop with a network cable? Use it for one round. A wired result removes Wi-Fi from the picture, so it’s the fairest number to hold against your contract.</p>
+<p>Use the 5 GHz Wi-Fi, or a cable if you can. Any test will do, such as <a href="https://speed.cloudflare.com" rel="nofollow">speed.cloudflare.com</a>, as long as you stay with the same one.</p>
 
 <h2>What do download, upload and ping mean?</h2>
 <table>
 <thead><tr><th scope="col">Number</th><th scope="col">What it is</th><th scope="col">You notice it when</th></tr></thead>
 <tbody>
-<tr><th scope="row">Download (Mbps)</th><td>How fast data reaches you</td><td>A video buffers or an update takes all night</td></tr>
-<tr><th scope="row">Upload (Mbps)</th><td>How fast data leaves you</td><td>You send a video, or your face freezes on a call</td></tr>
-<tr><th scope="row">Ping or response time (ms)</th><td>How long one small message takes, there and back</td><td>Games lag and pages hesitate before loading</td></tr>
-<tr><th scope="row">Response time under load</th><td>The same, while the line is busy</td><td>Calls break up as soon as someone downloads</td></tr>
+<tr><th scope="row">Download</th><td>Speed of data reaching you</td><td>Videos buffer</td></tr>
+<tr><th scope="row">Upload</th><td>Speed of data leaving you</td><td>Your video call freezes</td></tr>
+<tr><th scope="row">Ping (ms)</th><td>Delay of one small message</td><td>Games lag</td></tr>
+<tr><th scope="row">Ping under load</th><td>The same, on a busy line</td><td>Calls break up during downloads</td></tr>
 </tbody>
 </table>
-<p>The last row is the one people skip, and it explains a lot of “fast but awful” connections. If it jumps from 30 ms to 300 ms during a download, read <a href="/en/blog/high-ping/">how to fix high ping</a>.</p>
+<p>A big jump in the last row has its own fix: see <a href="/en/blog/high-ping/">high ping</a>.</p>
 
-<h2>Mbps or MB/s? Divide by eight</h2>
-<p>Providers sell megabits per second (Mbps). Browsers and download managers show megabytes per second (MB/s). One byte is eight bits, so divide the plan by eight to get the number you’ll see on a download.</p>
-<figure class="bars"><figcaption>Fastest possible download rate for common plans</figcaption><ul>
-<li><span class="k">10 Mbps</span><span class="bar"><i style="inline-size:10%"></i></span><span class="v">1.25 MB/s</span></li>
-<li><span class="k">25 Mbps</span><span class="bar"><i style="inline-size:25%"></i></span><span class="v">3.1 MB/s</span></li>
-<li><span class="k">50 Mbps</span><span class="bar"><i style="inline-size:50%"></i></span><span class="v">6.25 MB/s</span></li>
-<li><span class="k">100 Mbps</span><span class="bar"><i style="inline-size:100%"></i></span><span class="v">12.5 MB/s</span></li>
-</ul><p class="note">Computed: Mbps divided by 8. Real downloads land a little lower, because part of the line carries addressing and error checks.</p></figure>
-<p>So a 100 Mbps plan that downloads at 11 MB/s isn’t broken. It’s doing its job.</p>
-
-<h2>What is a good internet speed?</h2>
-<p>Work out the need instead of chasing a big number. Netflix asks for <a href="https://help.netflix.com/en/node/306" rel="nofollow">3 Mbps for 720p, 5 Mbps for 1080p and 15 Mbps for 4K</a>. Zoom lists <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0060761" rel="nofollow">2.6 Mbps up and 1.8 Mbps down for a 720p group call</a>, and 1080p needs more.</p>
-<p>Add up what happens in your home at the same time. One 4K film, one 1080p film and one group call come to about 22 Mbps. Add a third for updates and phones in the background, and a steady 30 Mbps covers that evening.</p>
-<aside class="tip"><p>Steady beats fast. A line that always gives 20 Mbps feels better than one that swings between 5 and 80.</p></aside>
+<h2>My speed is lower than my plan. Where is it lost?</h2>
+<table>
+<thead><tr><th scope="col">What you see</th><th scope="col">Probable fault</th></tr></thead>
+<tbody>
+<tr><th scope="row">Fast near the router, slow elsewhere</th><td>Your Wi-Fi</td></tr>
+<tr><th scope="row">Slow on one device only</th><td>That device</td></tr>
+<tr><th scope="row">Slow on a cable, all day</th><td>The line or the plan</td></tr>
+<tr><th scope="row">Slow evenings, fine at dawn</th><td>A crowded provider</td></tr>
+</tbody>
+</table>
+<p>If the fault is inside your home, start with <a href="/en/blog/improve-wifi-signal/">improving your Wi-Fi</a>. A bigger plan won’t help there.</p>
 
 <h2>How do I test a SIM card’s speed?</h2>
-<p>In a browser you must turn Wi-Fi off first, or you’ll measure your home line by mistake. With two SIMs, you also have to switch the one used for data.</p>
-<p>Mawja 1.7 has another way: tap “Measure speed”, choose the SIM at the top, and the test travels over that SIM even while Wi-Fi is on. Testing the SIM that isn’t carrying your data needs <a href="/en/guide/">direct control</a>, which is a one-time setup. The full walkthrough is on the <a href="/en/sim-speed-test/">SIM speed test</a> page.</p>
-<figure class="phone" data-shot="speed" data-alt="Speed test in Mawja: 38.4 Mbps down, with upload and response time"></figure>
-<p>“Light” keeps the test small. “Precise” suits fast networks, where a small test ends before the line reaches full speed. If you see “The real speed is higher. Choose ‘Precise’”, the light test wasn’t enough.</p>
+<p>In a browser, turn Wi-Fi off first, or you’ll measure your home line by mistake.</p>
+<p>In Mawja, tap “Measure speed” and choose the SIM at the top. The test travels over that SIM while Wi-Fi stays on. The SIM that isn’t carrying your data needs <a href="/en/guide/">direct control</a>, a one-time setup on Android 11 or later.</p>
+<p>“Light” uses up to about 20 MB. “Precise” can use up to about 800 MB on a very fast line, and the app shows the limit before you start.</p>
 
-<h2>Six mistakes that spoil the number</h2>
+<h2>More details</h2>
+<details class="more"><summary>Mbps or MB/s: why does my download look slow?</summary>
+<p>Providers sell megabits (Mbps). Browsers show megabytes (MB/s). One byte is eight bits, so divide by eight: a 100 Mbps plan downloads at 12.5 MB/s at the very most.</p>
+<p>Real downloads land a little lower, because part of the line carries addressing and error checks. Around 11 MB/s on that plan is healthy.</p>
+</details>
+<details class="more"><summary>How much speed do I need?</summary>
+<p>Netflix recommends <a href="https://help.netflix.com/en/node/306" rel="nofollow">3 Mbps for 720p, 5 Mbps for 1080p and 15 Mbps for 4K</a>. Add up what runs at the same time in your home, then add a third for updates and phones in the background.</p>
+<p>One 4K film and one 1080p film come to 20 Mbps, so a steady 27 Mbps covers that evening. Steady matters more than fast.</p>
+</details>
+<details class="more"><summary>What spoils a speed test?</summary>
 <ul>
-<li><strong>Testing from the bedroom.</strong> That measures your walls. It’s useful, but it says nothing about the provider.</li>
-<li><strong>Leaving the VPN on.</strong> You’re testing the VPN company’s server.</li>
-<li><strong>Comparing two sites.</strong> Different servers, different answers.</li>
-<li><strong>Testing during a phone update.</strong> The update and the test share the line.</li>
-<li><strong>Using an old laptop or phone.</strong> An old Wi-Fi chip may never show 200 Mbps, however good the line is.</li>
-<li><strong>Trusting one test.</strong> One result is a photo. You need the film.</li>
+<li><strong>A far room.</strong> It measures your walls and not the line.</li>
+<li><strong>A VPN.</strong> You’re testing its server.</li>
+<li><strong>Two different sites.</strong> Their results can’t be compared.</li>
+<li><strong>An update in the background.</strong> It shares the line with the test.</li>
+<li><strong>An old device.</strong> Its Wi-Fi chip may be the limit.</li>
 </ul>
-
-<h2>My speed is lower than my plan. What now?</h2>
-<table>
-<thead><tr><th scope="col">What you see</th><th scope="col">Where the fault probably is</th></tr></thead>
-<tbody>
-<tr><th scope="row">Fast near the router, slow in one room</th><td>Your Wi-Fi</td></tr>
-<tr><th scope="row">Slow on one device, fine on another</th><td>That device</td></tr>
-<tr><th scope="row">Slow on a cable too, all day</th><td>The line or the plan</td></tr>
-<tr><th scope="row">Slow every evening, fine at dawn</th><td>The provider is crowded</td></tr>
-</tbody>
-</table>
-<p>If it’s inside your home, start with <a href="/en/blog/improve-wifi-signal/">improving your Wi-Fi</a>. If it’s the line or the provider, collect proof before you call: two tests a day, morning and evening, for three days, all on a cable or beside the router.</p>
-<p>Check your data allowance too. Many plans slow down after a limit instead of cutting off, and the test can’t tell you that. Your provider’s app can.</p>
-<p>On DSL there’s one more limit, the phone wire. If the router reports a line speed of 12 Mbps, no plan above that will reach you until the line improves.</p>
-
-<h2>Which part of the path is slow?</h2>
-<p>Three tests from three places answer this, and you don’t need any tools:</p>
-<ol class="steps">
-<li>On a cable, or one metre from the router. This is your line.</li>
-<li>In the room where you use the internet most. The gap between this and the first number is lost in your Wi-Fi.</li>
-<li>On mobile data, outdoors. This tells you whether the phone itself can go faster.</li>
-</ol>
-<p>An example: 48 Mbps beside the router, 11 Mbps in the bedroom and 60 Mbps on mobile data. The line is healthy, the phone is healthy, and the bedroom is the problem. A bigger plan would change nothing there.</p>
-
-<h2>What to say when you call the provider</h2>
-<p>Keep it to three facts: the plan you pay for, your results with dates and times, and the words “tested on a cable, with nothing else running”. Ask for a line check and a ticket number.</p>
-<p>No app raises the speed you pay for, and that includes ours. A test shows where the speed is lost, so you spend your effort in the right place.</p>
+</details>
+<details class="more"><summary>What should I tell the provider?</summary>
+<p>Test twice a day for three days, on a cable or beside the router. Then give them the plan you pay for, your results with dates and times, and the fact that nothing else was running.</p>
+<p>Check your allowance first. Many plans slow down after a limit instead of cutting off. On DSL, the phone wire can also hold the speed below the plan.</p>
+</details>
+<details class="more"><summary>Can an app make the internet faster?</summary>
+<p>No app raises the speed you pay for, and that includes ours. A test shows where the speed is lost, so you fix the right thing: the Wi-Fi, the device or the line.</p>
+</details>

@@ -16,13 +16,13 @@ $day                = get_the_modified_date( 'Y-m-d' );
 	<div class="wrap body">
 		<?php echo mawja_toc_html( $toc, ! empty( $m['faq'] ) ); ?>
 		<div class="prose">
-		<?php echo $html; ?>
+		<?php echo mawja_sections( $html ); ?>
 		<?php echo mawja_faq( $m ); ?>
-		<?php echo mawja_support_strip(); ?>
+		<?php echo mawja_support_line(); ?>
 		<?php echo mawja_after( $m ); ?>
 		</div>
 	</div>
-	<div class="wrap end"><?php echo mawja_endbar(); ?></div>
+	<?php echo mawja_endbar(); ?>
 </article>
 <?php
 get_footer();

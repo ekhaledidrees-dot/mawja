@@ -72,8 +72,8 @@ function mawja_import( $force, $live ) {
 	$admin = get_users( array( 'role' => 'administrator', 'number' => 1, 'fields' => 'ID' ) );
 	$by    = $admin ? array( 'post_author' => (int) $admin[0] ) : array();
 
-	// محتوى التنصيب الافتراضي، إن لم يُلمس.
-	foreach ( array( 1, 2 ) as $id ) {
+	// محتوى التنصيب الافتراضي، في أول تشغيل فقط وإن لم يُلمس. لا يُحذف غيره أبدًا.
+	foreach ( get_option( 'mawja_pages' ) ? array() : array( 1, 2 ) as $id ) {
 		$p = get_post( $id );
 		if ( $p && 'publish' === $p->post_status && $p->post_date === $p->post_modified && ! get_post_meta( $id, '_mawja_key', true ) ) {
 			wp_trash_post( $id );

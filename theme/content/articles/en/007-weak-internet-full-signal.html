@@ -1,24 +1,33 @@
 <!--
-{"title": "Full Bars but Slow Mobile Data? Causes and Fixes", "slug": "weak-internet-full-signal", "description": "Full signal but slow internet usually means a crowded tower or interference. Learn to read dBm and SINR, tell the causes apart, and try seven quick fixes.", "h1": "Full signal but slow internet: why it happens and what to try", "category": "Mobile network", "faq": [{"q": "Why is my data slow only in the evening?", "a": "That’s the usual sign of a crowded tower. Test at dawn from the same spot. If it’s much faster, your phone isn’t the problem."}, {"q": "Does airplane mode really help?", "a": "Sometimes. It makes the phone register again, so it may join a better cell. It won’t help if every cell nearby is full."}, {"q": "What is a good signal in dBm?", "a": "For 4G, about -80 dBm or closer to zero is excellent, and below -100 is poor. The scale is negative, so -85 is stronger than -105."}, {"q": "Can an app boost my signal?", "a": "No. An app can’t change the radio or the tower. It can show the numbers, compare networks and keep the phone on the one that works better."}, {"q": "Do signal booster stickers work?", "a": "No. A sticker has no power and no connection to the antenna. Licensed repeaters exist, but ask your operator first, since many countries restrict them."}], "related": ["sim-speed-test", "4g-only", "quick-check", "download"], "lang": "en"}
+{"title": "Full Bars but Slow Mobile Data? Causes and Fixes", "slug": "weak-internet-full-signal", "description": "Full signal but slow internet usually means a crowded tower or interference. Learn to read dBm and SINR, tell the causes apart, and try five quick fixes.", "h1": "Full signal but slow internet: why it happens and what to try", "category": "Mobile network", "faq": [{"q": "Does airplane mode really help?", "a": "Sometimes. It makes the phone register again, so it may join a better cell. It won’t help if every cell nearby is full."}, {"q": "Can an app boost my signal?", "a": "No. An app can’t change the radio or the tower. It can show the numbers, compare networks and keep the phone on the one that works better."}, {"q": "Do signal booster stickers work?", "a": "No. A sticker has no power and no connection to the antenna. Licensed repeaters exist, but ask your operator first, since many countries restrict them."}], "related": ["sim-speed-test", "4g-only", "quick-check", "download"], "lang": "en"}
 -->
-<p>Slow internet with full bars usually means the tower is crowded or the signal is noisy. The bars show how strongly the tower reaches you. They don’t show how many people are sharing it. Try another network type, move to a different side of the building, and test again at a quiet hour to learn which cause is yours.</p>
-<aside class="cta"></aside>
+<p>Slow internet with full bars usually means the tower is crowded or the signal is noisy. Bars show how strongly the tower reaches you, and not how many people share it.</p>
 
-<h2>What do signal bars actually measure?</h2>
-<p>Think of a restaurant close to your home. The road is excellent, yet there’s a long queue at the door. The bars describe the road. The queue is the tower’s load, and nothing on your screen shows it.</p>
-<p>There’s also no common scale. Every phone maker decides when to draw three bars and when to draw four, so two phones side by side can disagree. The number that means something is measured in dBm.</p>
-
-<h2>How do I see my signal strength in dBm?</h2>
-<ul>
-<li><strong>Samsung:</strong> Settings, About phone, Status information, SIM card status, then Signal strength.</li>
-<li><strong>Xiaomi:</strong> Settings, About phone, All specs, Status, your SIM, then Signal strength.</li>
-<li><strong>Pixel:</strong> Settings, About phone, the SIM’s status line, then Signal strength.</li>
-</ul>
-<p>It’s always a negative number, and closer to zero is stronger. The scale is logarithmic: 3 dB is about double the power and 10 dB is ten times. A 10 dB gap between the bedroom and the balcony is a big one.</p>
-
-<h2>4G signal strength chart</h2>
+<h2>Crowded tower or weak coverage?</h2>
 <table>
-<thead><tr><th scope="col">Level</th><th scope="col">Strength (RSRP, dBm)</th><th scope="col">Quality (SINR, dB)</th></tr></thead>
+<thead><tr><th scope="col">Sign</th><th scope="col">Crowded tower</th><th scope="col">Weak coverage</th></tr></thead>
+<tbody>
+<tr><th scope="row">Signal number</th><td>Good and stable</td><td>Low or jumping</td></tr>
+<tr><th scope="row">Time of day</th><td>Worse in the evening</td><td>Bad all day</td></tr>
+<tr><th scope="row">Moving to a window</th><td>Little change</td><td>Clear improvement</td></tr>
+<tr><th scope="row">Calls</th><td>Usually fine</td><td>Break up</td></tr>
+</tbody>
+</table>
+<p>Test at dawn from the same chair. If it’s much faster then, your phone isn’t the problem.</p>
+
+<h2>Five fixes to try now</h2>
+<ol class="steps">
+<li>Check your data balance. Many operators slow you down instead of cutting you off.</li>
+<li>Turn airplane mode on for ten seconds, then off.</li>
+<li>Turn off the VPN and pause any backup or update.</li>
+<li>Move to the other side of the home. That window may face another tower.</li>
+<li>Switch from 5G to 4G, or the other way round.</li>
+</ol>
+<p>Change one thing, then test again. Otherwise you won’t know which one worked.</p>
+
+<h2>What is a good signal in dBm?</h2>
+<table>
+<thead><tr><th scope="col">Level</th><th scope="col">Strength (RSRP)</th><th scope="col">Quality (SINR)</th></tr></thead>
 <tbody>
 <tr><th scope="row">Excellent</th><td>-80 or closer to zero</td><td>20 or more</td></tr>
 <tr><th scope="row">Good</th><td>-80 to -90</td><td>13 to 20</td></tr>
@@ -26,68 +35,40 @@
 <tr><th scope="row">Poor</th><td>Below -100</td><td>0 or less</td></tr>
 </tbody>
 </table>
-<p>These limits come from <a href="https://wiki.teltonika-networks.com/view/Mobile_Signal_Strength_Recommendations" rel="nofollow">Teltonika’s signal guide</a>, a company that makes SIM routers. Others draw the lines a little differently, so treat them as a rough guide.</p>
+<p>The limits are from <a href="https://wiki.teltonika-networks.com/view/Mobile_Signal_Strength_Recommendations" rel="nofollow">Teltonika</a>, which makes SIM routers. The numbers are negative, so -85 is stronger than -105. Use them as a rough guide.</p>
 
-<h2>Strength and quality aren’t the same thing</h2>
-<p>Strength is how loud the voice is. Quality is how clear it is. In a noisy room a friend can shout and you still won’t understand him. The same happens when three towers reach your phone at once: strength is high, quality is low, and speed collapses.</p>
-<p>It’s common on high floors that can see many towers, and on the border between two cells.</p>
-<div class="cards">
-<div class="card"><i data-i="check"></i><strong>Strong and clear, still slow</strong><span>A crowded tower or your data plan. There’s nothing to repair in the phone.</span></div>
-<div class="card"><i data-i="alert"></i><strong>Strong but noisy</strong><span>Interference. Try another side of the building or another network type.</span></div>
-<div class="card"><i data-i="signal"></i><strong>Weak but clear</strong><span>You’re far from the tower in a quiet place. It may work well enough.</span></div>
-<div class="card"><i data-i="x"></i><strong>Weak and noisy</strong><span>A coverage problem. Go near a window or use Wi-Fi.</span></div>
-</div>
-<p>Most phones show only strength in the normal menu. Quality appears in network tools, or on the page of a SIM router.</p>
-
-<h2>Six likely causes, most common first</h2>
-<ol class="steps">
-<li><strong>A crowded tower.</strong> Fine at dawn, poor in the evening, in the same chair.</li>
-<li><strong>Your high-speed data is finished.</strong> Many operators slow you down instead of cutting you off. Check the balance first, since it takes ten seconds.</li>
-<li><strong>Something is downloading in the background.</strong> Photo backup and system updates are the usual ones. The <a href="/en/data-usage/">data usage</a> screen names the app.</li>
-<li><strong>Interference, or jumping between towers.</strong> The speed rises and falls every few seconds.</li>
-<li><strong>A VPN or a slow DNS server.</strong> The speed test looks good, yet pages hesitate.</li>
-<li><strong>The site itself.</strong> Try two others before you blame the network.</li>
-</ol>
-
-<h2>How to fix slow data with full signal</h2>
-<ol class="steps">
-<li>Turn airplane mode on for ten seconds, then off.</li>
-<li>Turn off the VPN and test again.</li>
-<li>Pause backup and updates on mobile data.</li>
-<li>Walk to the other side of the home and read the dBm again. That window may face another tower.</li>
-<li>Switch from 5G to 4G, or the other way round. One of them is often less busy.</li>
-<li>Remove a metal or magnetic case and compare.</li>
-<li>Try the SIM in another phone, in the same spot. If it’s slow there too, your phone is innocent.</li>
-</ol>
-<aside class="tip"><p>Change one thing, then test. If you change four at once and it works, you’ll never know which one did it.</p></aside>
-
-<h2>Crowded tower or weak coverage?</h2>
-<table>
-<thead><tr><th scope="col">Sign</th><th scope="col">Crowded tower</th><th scope="col">Weak coverage</th></tr></thead>
-<tbody>
-<tr><th scope="row">Signal number</th><td>Good and stable</td><td>Low or jumping</td></tr>
-<tr><th scope="row">Time of day</th><td>Worse in the evening and at events</td><td>Bad all day</td></tr>
-<tr><th scope="row">Moving to a window</th><td>Little change</td><td>Clear improvement</td></tr>
-<tr><th scope="row">Calls</th><td>Usually fine</td><td>Break up</td></tr>
-<tr><th scope="row">What helps</th><td>Another network type, another hour, another operator</td><td>A better spot, Wi-Fi calling, an operator with a nearer tower</td></tr>
-</tbody>
-</table>
-
-<h2>Phone settings that quietly slow you down</h2>
-<ul>
-<li><strong>Data Saver.</strong> Apps can’t refresh in the background, so everything loads from zero when you open it.</li>
-<li><strong>The wrong data SIM.</strong> After a restart or a swap, the phone may move to the second SIM with the smaller plan.</li>
-<li><strong>A changed APN.</strong> Open the APN page and choose Reset to default.</li>
-<li><strong>Preferred network stuck on 3G.</strong> It’s easy to forget after a test. Set it back to automatic.</li>
-<li><strong>Private DNS typed wrong.</strong> Sites fail to open even though the signal is perfect.</li>
-</ul>
-
-<h2>Compare networks by measuring, not by feeling</h2>
-<p>In Mawja, “Quick check and fix” tells you first whether the fault is in the phone, the operator or a VPN. A message such as “Your bundle ended or the operator has a fault” saves you from hunting through settings.</p>
-<p>Then “Compare modes” tests each network type on your SIM, where you’re sitting, and names the fastest.</p>
+<h2>Which network type is fastest where you sit?</h2>
+<p>In Mawja, “Compare modes” tests each network type on your SIM and names the fastest. It uses real data and shows the limit first.</p>
 <figure class="phone" data-shot="compare" data-alt="Mode comparison in Mawja: 4G only is faster than Auto"></figure>
-<p>If one is clearly ahead, you can <a href="/en/4g-only/">lock the phone to 4G</a> or to another mode. Changing the mode needs <a href="/en/guide/">direct control</a>. The signal itself won’t get any stronger. You’re only choosing the better of what’s already there.</p>
+<p>If one is clearly ahead, you can <a href="/en/4g-only/">lock the phone to it</a>, which needs direct control on Android 11 or later. The signal won’t get stronger. You’re choosing the better of what’s already there.</p>
 
-<h2>When should I contact the operator?</h2>
-<p>Call when the speed is poor at every hour, in more than one place, and on a second phone. Give them your address, the times, and three speed results with the dBm beside each one. Ask whether the tower has a known fault or an upgrade date.</p>
-<p>If they confirm that the area is crowded and offer nothing, compare another operator before you renew. Borrow a friend’s SIM for an evening, or test your second SIM the same way. The <a href="/en/sim-speed-test/">SIM speed test</a> page shows how to do that with Wi-Fi still on.</p>
+<h2>More details</h2>
+<details class="more"><summary>Where do I find the dBm number?</summary>
+<ul>
+<li><strong>Samsung:</strong> Settings, About phone, Status information, SIM card status.</li>
+<li><strong>Xiaomi:</strong> Settings, About phone, All specs, Status, your SIM.</li>
+<li><strong>Pixel:</strong> Settings, About phone, then the SIM’s status.</li>
+</ul>
+<p>Most phones show only strength there. Quality appears in network apps or on the page of a SIM router.</p>
+</details>
+<details class="more"><summary>Strong signal, poor quality: what does that mean?</summary>
+<p>Strength is how loud the voice is, and quality is how clear it is. When several towers reach your phone at once, strength is high and speed still collapses.</p>
+<p>It’s common on high floors. Move to the other side of the building or change the network type.</p>
+</details>
+<details class="more"><summary>Which phone settings slow the internet down?</summary>
+<ul>
+<li><strong>Data Saver:</strong> apps can’t refresh in the background.</li>
+<li><strong>The wrong data SIM:</strong> it may switch after a restart.</li>
+<li><strong>A changed APN:</strong> open the APN page and reset it.</li>
+<li><strong>Network type on 3G:</strong> easy to forget after a test.</li>
+<li><strong>Private DNS typed wrong:</strong> sites don’t open at all.</li>
+</ul>
+</details>
+<details class="more"><summary>Is it my phone, or the operator?</summary>
+<p>Put the SIM in another phone in the same spot. If it’s slow there too, your phone is innocent.</p>
+<p>In Mawja, <a href="/en/quick-check/">Quick check and fix</a> points to the phone, the operator or a VPN. “Your bundle ended or the operator has a fault” means there’s nothing to repair in your settings.</p>
+</details>
+<details class="more"><summary>When should I contact the operator?</summary>
+<p>Call when it’s slow at every hour, in more than one place and on a second phone. Give them the address, the times and three speed results.</p>
+<p>If they confirm that the area is crowded, test another operator’s SIM for an evening before you renew. The <a href="/en/sim-speed-test/">SIM speed test</a> works with Wi-Fi still on.</p>
+</details>

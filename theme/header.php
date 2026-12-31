@@ -28,7 +28,7 @@ $mawja_cur   = function ( $slug ) use ( $mawja_now ) {
 	<nav id="menu" class="nav" aria-label="<?php echo mawja_t( 'القائمة الرئيسية', 'Main menu' ); ?>">
 		<details class="drop" name="menu"><summary><?php echo mawja_t( 'الميزات', 'Features' ); ?></summary>
 			<ul class="tools">
-			<?php foreach ( mawja_features() as $s => $f ) : ?>
+			<?php foreach ( array_slice( mawja_features(), 0, 8, true ) as $s => $f ) : ?>
 				<li><a href="<?php echo esc_url( mawja_url( $s ) ); ?>"<?php echo $mawja_cur( $s ); ?>><?php echo mawja_icon( $f[0] ) . esc_html( mawja_name( $s ) ); ?></a></li>
 			<?php endforeach; ?>
 				<li><a class="all" href="<?php echo esc_url( mawja_url( 'features' ) ); ?>"<?php echo $mawja_cur( 'features' ); ?>><?php echo mawja_t( 'كل الميزات', 'All features' ); ?></a></li>
@@ -36,7 +36,7 @@ $mawja_cur   = function ( $slug ) use ( $mawja_now ) {
 		</details>
 		<details class="drop" name="menu"><summary><?php echo mawja_t( 'المساعدة', 'Help' ); ?></summary>
 			<ul>
-			<?php foreach ( array( 'guide', 'cards', 'faq', 'troubleshooting', 'compare', 'verify', 'about', 'contact' ) as $s ) : ?>
+			<?php foreach ( array( 'guide', 'faq', 'troubleshooting', 'compare', 'contact' ) as $s ) : ?>
 				<li><a href="<?php echo esc_url( mawja_url( $s ) ); ?>"<?php echo $mawja_cur( $s ); ?>><?php echo esc_html( mawja_name( $s ) ); ?></a></li>
 			<?php endforeach; ?>
 			</ul>

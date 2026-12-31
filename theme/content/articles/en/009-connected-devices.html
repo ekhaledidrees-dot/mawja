@@ -1,99 +1,77 @@
 <!--
 {"title": "Who Is on My Wi-Fi? See Connected Devices and Block Them", "slug": "connected-devices", "description": "See every device connected to your Wi-Fi from the router page or your phone, work out which ones are yours, and remove a stranger so they don’t come back.", "h1": "Who’s on my Wi-Fi? How to see connected devices and remove a stranger", "category": "Router", "faq": [{"q": "Can someone use my Wi-Fi without the password?", "a": "It’s possible if the network is open, if WPS is on, or if an old phone shared the password through an app. Turn off WPS and use WPA2 or WPA3."}, {"q": "Can the neighbour see what I browse?", "a": "Someone on your Wi-Fi can’t normally read secure sites. They can use your data, slow the line and reach the router page or shared folders, which is reason enough to remove them."}, {"q": "Will the person know I blocked them?", "a": "They’ll see that Wi-Fi connects without internet, or that it refuses them. The router doesn’t send a message with your name."}, {"q": "Why does the router show more devices than I own?", "a": "Lists often keep devices that left hours ago, and one phone can appear twice because it uses a random address. Count the wireless clients that are active now."}], "related": ["connected-devices", "router", "home-quotas", "router-password"], "lang": "en"}
 -->
-<p>To see who’s on your Wi-Fi, sign in to your router’s page and open the list called Connected Devices, Clients or DHCP Client List. Each line is one device with its name and address. If one isn’t yours, change the Wi-Fi password. Blocking alone can be bypassed.</p>
-<aside class="cta"></aside>
+<p>Sign in to your router’s page and open the list called Connected Devices, Clients or DHCP Client List. If a device isn’t yours, change the Wi-Fi password, because blocking alone can be bypassed.</p>
 
-<h2>How do I see the devices on the router page?</h2>
-<ol class="steps">
-<li>Join your home Wi-Fi and <a href="/en/blog/open-router-page/">open the router page</a>.</li>
-<li>Sign in with the admin user name and password.</li>
-<li>Find the list. The table below gives its usual name.</li>
-<li>Take a photo of it, so you can compare next week.</li>
-</ol>
+<h2>Where is the list on the router?</h2>
+<p><a href="/en/blog/open-router-page/">Open the router page</a>, sign in, and look for these names:</p>
 <table>
-<thead><tr><th scope="col">Router family</th><th scope="col">Names to look for</th></tr></thead>
+<thead><tr><th scope="col">Router</th><th scope="col">Name of the list</th></tr></thead>
 <tbody>
 <tr><th scope="row">TP-Link</th><td>Clients, or DHCP Client List</td></tr>
-<tr><th scope="row">Huawei</th><td>Device management, Connected devices, or LAN information</td></tr>
-<tr><th scope="row">ZTE</th><td>Local Network, DHCP, or Associated Devices</td></tr>
+<tr><th scope="row">Huawei</th><td>Device management, or Connected devices</td></tr>
+<tr><th scope="row">ZTE</th><td>Local Network, or Associated Devices</td></tr>
 <tr><th scope="row">Others</th><td>Status, or Wireless Statistics</td></tr>
 </tbody>
 </table>
-<p>There are two kinds of list, and they answer different questions. The DHCP list shows everyone who was given an address, including people who left hours ago. The wireless list shows who’s connected now. Use the second when you’re looking for a stranger.</p>
+<p>The DHCP list also shows devices that left hours ago. For who’s on now, use the wireless list.</p>
 
 <h2>Which of these devices are mine?</h2>
-<p>The names are rarely helpful: a string of letters, a chip maker, or “Unknown”. This method works every time:</p>
 <ol class="flow">
 <li><i data-i="file"></i><strong>List what you own</strong><span>TV, printer, camera, watch</span></li>
 <li><i data-i="wifi"></i><strong>Turn one off</strong><span>Refresh the router’s list</span></li>
-<li><i data-i="search"></i><strong>See what vanished</strong><span>Write its name beside it</span></li>
+<li><i data-i="search"></i><strong>See what vanished</strong><span>Write its name down</span></li>
 <li><i data-i="repeat"></i><strong>Do the next one</strong><span>What’s left isn’t yours</span></li>
 </ol>
-<p>Do the phones first, since they’re quick. Then the TV and laptops, and last the things people forget.</p>
-<h3>Seven things you may have forgotten</h3>
-<ul>
-<li>A smart plug, bulb or air conditioner.</li>
-<li>The TV box, as well as the TV.</li>
-<li>A printer that has been asleep for a month.</li>
-<li>A child’s tablet in a drawer.</li>
-<li>The robot vacuum.</li>
-<li>A watch that joins Wi-Fi by itself.</li>
-<li>An extender, which can also hide the devices behind it.</li>
-</ul>
+<p>Before you suspect a neighbour, think of smart plugs, the TV box, a tablet in a drawer and the robot vacuum.</p>
 
-<h2>Why does my phone appear twice?</h2>
-<p>Every device has an identifier called a MAC address. Since Android 10, phones use a random one for each network to protect your privacy, and iPhones do something similar. Forget the network and join again, or switch from the main network to the guest one, and the router may list a new device.</p>
-<p>If you want the list to stay tidy, open your home network’s details on the phone and choose the phone’s own MAC address, for that network only. Keep the random one everywhere else.</p>
-
-<h2>How do I kick someone off my Wi-Fi?</h2>
+<h2>How do I remove a stranger?</h2>
 <table>
-<thead><tr><th scope="col">Method</th><th scope="col">How strong</th><th scope="col">The catch</th></tr></thead>
+<thead><tr><th scope="col">Method</th><th scope="col">Strength</th><th scope="col">The catch</th></tr></thead>
 <tbody>
-<tr><th scope="row">Block the device</th><td>Medium</td><td>It can return with a new address</td></tr>
-<tr><th scope="row">Allow only my devices</th><td>Better</td><td>You add every guest by hand</td></tr>
-<tr><th scope="row">Change the Wi-Fi password</th><td>Strongest</td><td>Every device needs the new one</td></tr>
+<tr><th scope="row">Block the device</th><td>Medium</td><td>Returns with a new address</td></tr>
+<tr><th scope="row">Allow only my devices</th><td>Better</td><td>Every guest added by hand</td></tr>
+<tr><th scope="row">Change the password</th><td>Strongest</td><td>Every device needs it</td></tr>
 </tbody>
 </table>
-<h3>Blocking from the router</h3>
-<ol class="steps">
-<li>Copy the stranger’s MAC address from the list.</li>
-<li>Open MAC Filter or Access Control.</li>
-<li>Choose Deny or Blacklist, then add the address.</li>
-<li>Turn the rule on and save. Forgetting that switch is the usual reason a block does nothing.</li>
-</ol>
-<aside class="tip warn"><p>If you choose the “allow only” list, add your own phone first. Otherwise you’ll lock yourself out and need a cable to get back in.</p></aside>
-<p>The full cure takes ten minutes: a new password, WPA2 or WPA3, and WPS off. The steps are in <a href="/en/blog/change-router-password/">how to change your Wi-Fi password</a>.</p>
-
-<h2>How did they get in?</h2>
-<p>Answer this before you change the password, or it will happen again.</p>
-<div class="cards">
-<div class="card"><i data-i="people"></i><strong>Someone told them</strong><span>The most common way. A guest network solves it kindly.</span></div>
-<div class="card"><i data-i="share"></i><strong>A password-sharing app</strong><span>Some apps upload the saved passwords of whoever installs them.</span></div>
-<div class="card"><i data-i="key"></i><strong>WPS or a weak password</strong><span>An eight-digit code or a phone number is easy to guess.</span></div>
-<div class="card"><i data-i="router"></i><strong>The factory password</strong><span>On some older models it can be worked out from the network name.</span></div>
-</div>
-<p>The US Federal Trade Commission suggests <a href="https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network" rel="nofollow">a guest network with its own name and password</a>, partly because fewer people then know your main one. It also keeps a guest’s infected phone away from your computers.</p>
-
-<h2>Signs that someone is using your Wi-Fi</h2>
-<ul>
-<li>Your data allowance ends early, with no change at home.</li>
-<li>The Wi-Fi light flickers fast while everything you own is off.</li>
-<li>The admin password has stopped working and you didn’t change it. This is the serious one, and it calls for a factory reset.</li>
-</ul>
-<p>None of these is proof alone. Open the list and count before you accuse anyone.</p>
-<p>Know the person? A quiet word usually does more than a block. If you decide to share, put them on the guest network, and remember that the line is in your name.</p>
-
-<h2>How many devices can a router handle?</h2>
-<p>The router’s menu may allow 32 or more, but the number that matters is how many are busy. Twenty sleeping gadgets hardly weigh anything. Three people on 4K video ask for 45 Mbps, going by <a href="https://help.netflix.com/en/node/306" rel="nofollow">Netflix’s 15 Mbps each</a>.</p>
-<p>If new devices can’t join at all, look for a client limit in the wireless settings. Someone may have set it low years ago.</p>
-<p>Restarting the router clears old entries from the list, so do that before you count. Wait three minutes, then refresh. What comes back is what’s really connected.</p>
-
-<h2>Slow internet but no stranger</h2>
-<p>Then the heavy user lives with you, and it’s often a machine: a camera sending video all day, a phone copying its photos, a console fetching an update. Pause them one by one while a speed test runs. For numbers instead of guesses, see <a href="/en/blog/router-data-usage/">how to check data usage on your router</a>.</p>
+<p><a href="/en/blog/change-router-password/">Change the Wi-Fi password</a>, use WPA2 or WPA3 and turn WPS off. If you choose the “allow only” list, add your own phone first, or you’ll lock yourself out.</p>
 
 <h2>See connected devices from your phone</h2>
-<p>In Mawja, open the Router tab, tap “Password and devices” and sign in. The app names each device and its type when it can work them out, and marks “This phone”. Tap one to give it a clear name, or use “Block device” if your router allows it.</p>
+<p>In Mawja, open the Router tab, tap “Password and devices” and sign in. The app names each device and its type when it can work them out.</p>
 <figure class="phone" data-shot="people" data-alt="Connected devices in Mawja with their names and types"></figure>
-<p>Turn on “Alert me about problems or new devices” and the phone tells you when something new joins. A phone that hides its real address may show up as new again, and the app says so on its page.</p>
-<p>Support for blocking depends on the model. It’s wider on TP-Link, Huawei, ZTE and Trendchip or Realtek routers. Everywhere else, changing the password still works, whatever the brand. More on the <a href="/en/connected-devices/">connected devices</a> page.</p>
+<p>“Block device” appears if your router allows it. Support is wider on TP-Link, Huawei, ZTE and Trendchip or Realtek routers.</p>
+<p>On any other model, changing the password still works. More on the <a href="/en/connected-devices/">connected devices</a> page.</p>
+
+<h2>More details</h2>
+<details class="more"><summary>Why does my phone appear twice?</summary>
+<p>Since Android 10, phones use a random address for each network to protect your privacy, and iPhones do something similar. Forget the network and rejoin, and the router may list a new device.</p>
+<p>For a tidy list, choose the phone’s own MAC address in your home network’s details. Keep the random one everywhere else.</p>
+</details>
+<details class="more"><summary>How did they get in?</summary>
+<ul>
+<li><strong>Someone told them.</strong> This is the most likely one.</li>
+<li><strong>A password-sharing app</strong> on a guest’s phone.</li>
+<li><strong>WPS,</strong> or a password that’s easy to guess.</li>
+</ul>
+<p>A guest network prevents most of it. The US Federal Trade Commission <a href="https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network" rel="nofollow">recommends one</a>, partly because fewer people then know your main password.</p>
+</details>
+<details class="more"><summary>Signs that someone is using my Wi-Fi</summary>
+<p>Your data ends early with no change at home, or the Wi-Fi light flickers fast while everything you own is off. Neither is proof, so count the devices first.</p>
+<p>If the admin password stopped working and you didn’t change it, take that seriously and do a factory reset. Get your internet account details from the provider first.</p>
+</details>
+<details class="more"><summary>Slow internet, but no stranger</summary>
+<p>The heavy user is often a machine at home: a camera sending video, a phone copying photos or a console fetching an update. Pause them one by one while a speed test runs.</p>
+<p>For figures, see <a href="/en/blog/router-data-usage/">data usage on your router</a>.</p>
+</details>
+<details class="more"><summary>How do I block a device on the router page?</summary>
+<ol class="steps">
+<li>Copy its MAC address from the list.</li>
+<li>Open MAC Filter or Access Control.</li>
+<li>Choose Deny or Blacklist and add the address.</li>
+<li>Turn the rule on and save.</li>
+</ol>
+<p>Forgetting to turn the rule on is the usual reason a block does nothing.</p>
+</details>
+<details class="more"><summary>Can Mawja warn me about new devices?</summary>
+<p>Yes. Turn on “Alert me about problems or new devices”. A phone that hides its real address may show up as new again, so check before you block it.</p>
+</details>
