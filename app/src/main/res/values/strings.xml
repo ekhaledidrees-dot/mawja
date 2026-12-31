@@ -766,6 +766,7 @@
     <string name="update_new">نسخة جديدة %1$s حُلّت فيها مشاكل</string>
     <string name="update_get">تنزيل</string>
     <string name="update_check">الإصدار وفحص التحديث</string>
+    <string name="update_failed">تعذّر فحص التحديث. حاول لاحقًا</string>
     <string name="update_none">عندك آخر نسخة</string>
     <string name="site">موقع التطبيق</string>
     <string name="language">اللغة</string>

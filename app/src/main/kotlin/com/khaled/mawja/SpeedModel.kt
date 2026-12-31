@@ -80,7 +80,7 @@ class SimRoute(context: Context) {
         // بلا تحديد قد يعطينا أندرويد الشريحة الأخرى أثناء التبديل.
         if (Build.VERSION.SDK_INT >= 30) request.setNetworkSpecifier(TelephonyNetworkSpecifier.Builder().setSubscriptionId(subId).build())
         return try {
-            connectivity.requestNetwork(request.build(), callback, 20_000)
+            if (Build.VERSION.SDK_INT >= 26) connectivity.requestNetwork(request.build(), callback, 20_000) else connectivity.requestNetwork(request.build(), callback)
             withTimeoutOrNull(21_000) { found.await() }?.let { block(it) }
         } finally {
             runCatching { connectivity.unregisterNetworkCallback(callback) }

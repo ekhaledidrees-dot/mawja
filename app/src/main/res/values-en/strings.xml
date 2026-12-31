@@ -755,6 +755,7 @@
     <string name="update_new">New version %1$s with fixes</string>
     <string name="update_get">Download</string>
     <string name="update_check">Version, check for updates</string>
+    <string name="update_failed">Couldn\'t check for updates. Try later</string>
     <string name="update_none">You have the latest version</string>
     <string name="site">App website</string>
     <string name="language">Language</string>

@@ -1,5 +1,6 @@
 package com.khaled.mawja
 
+import androidx.annotation.RequiresApi
 import androidx.annotation.Keep
 import java.io.Closeable
 import java.io.DataInputStream
@@ -186,6 +187,7 @@ object ShellMain {
         "CLASSPATH=$apk setsid app_process /system/bin --nice-name=mawja_shell ${ShellMain::class.java.name} " +
             "$port $secret $apk </dev/null >/dev/null 2>&1 &"
 
+    @RequiresApi(30) // لا تُشغَّل إلا بعد التفعيل.
     @JvmStatic
     fun main(args: Array<String>) {
         val port = args[0].toInt()
@@ -219,6 +221,7 @@ object ShellMain {
     }
 
     /** إن حُذف التطبيق لا تبقى خلفه عملية بصلاحية عالية. التحديث يغيّر المسار ولا يحذف الحزمة. */
+    @RequiresApi(30)
     private fun watchUninstall(apk: String, ops: ShellOps) {
         while (true) {
             Thread.sleep(60_000)

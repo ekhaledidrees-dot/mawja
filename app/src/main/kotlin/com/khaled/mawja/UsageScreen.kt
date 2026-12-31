@@ -105,7 +105,7 @@ fun ColumnScope.UsageScreen(
     val used = report.apps.filter { amount(it) > 0 }.sortedByDescending(::amount)
     val names = used.map { it.packageName }
     val apps = used + usage.blocked.filter { it.packageName in blocked && it.packageName !in names }
-    if (apps.isEmpty()) Quiet(stringResource(R.string.no_usage))
+    if (apps.isEmpty() && (if (wifi) report.wifi else report.mobile) != null) Quiet(stringResource(R.string.no_usage))
     val top = used.maxOfOrNull(::amount) ?: 1
     apps.forEach { app -> key(app.uid) { AppRow(app, amount(app), top, cut(app), actions.internet) } }
 }
@@ -125,7 +125,7 @@ private fun Restricted(label: String, onOpen: () -> Unit) {
 
 /** المجموع هو نفسه زر الفرز: يعرض استهلاك التطبيقات من هذا الطريق وحده. */
 @Composable
-private fun RowScope.Total(name: String, bytes: Long, selected: Boolean, onClick: () -> Unit) {
+private fun RowScope.Total(name: String, bytes: Long?, selected: Boolean, onClick: () -> Unit) {
     val scheme = MaterialTheme.colorScheme
     Surface(
         selected = selected,
@@ -136,7 +136,7 @@ private fun RowScope.Total(name: String, bytes: Long, selected: Boolean, onClick
     ) {
         Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
             Text(name, style = MaterialTheme.typography.bodyMedium)
-            Text(Format.bytes(bytes), style = MaterialTheme.typography.headlineSmall)
+            Text(bytes?.let(Format::bytes) ?: "–", style = MaterialTheme.typography.headlineSmall)
         }
     }
 }

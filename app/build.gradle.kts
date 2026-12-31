@@ -23,13 +23,15 @@ android {
 
     defaultConfig {
         applicationId = "com.khaled.mawja"
-        minSdk = 26
+        // أندرويد 7: أدنى ما تقبله Compose 1.13 وMaterial3 1.5 وDataStore 1.3.
+        minSdk = 24
         // 36 يكفي للمتجر، و37 يحجب الشبكة المحلية (فحص الراوتر) خلف إذن إضافي.
         targetSdk = 36
         // مكتبة التشفير أصلية: معماريات الهواتف، ومعها x86_64 للمحاكي.
-        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
-        versionCode = 9
-        versionName = "1.7.0"
+        // للتجربة على محاكي 32 بت: ‎-PextraAbi=x86. لا تُنشر هذه النسخة.
+        ndk { abiFilters += listOfNotNull("arm64-v8a", "armeabi-v7a", "x86_64", providers.gradleProperty("extraAbi").orNull) }
+        versionCode = 10
+        versionName = "1.8.0"
     }
 
     signingConfigs {
@@ -59,6 +61,8 @@ android {
     }
 
     compileOptions {
+        // التواريخ وBase64 على أندرويد 7.
+        isCoreLibraryDesugaringEnabled = true
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
@@ -70,6 +74,8 @@ android {
 
     androidResources {
         generateLocaleConfig = true
+        // نصوص المكتبات بلغتي التطبيق فقط: أندرويد 7 كان يختار منها لغة وهمية (en-XC) لقارئ الشاشة.
+        localeFilters += listOf("ar", "en")
     }
 
     // كتلة مشفّرة لا يقرؤها إلا Google Play، وتكسر البناء القابل للتكرار في F-Droid.
@@ -90,6 +96,7 @@ android {
 
     lint {
         abortOnError = true
+        error += "NewApi"
         // تنبيهات «يوجد إصدار أحدث» قرار ترقية لا خطأ في الكود.
         disable += setOf("GradleDependency", "AndroidGradlePluginVersion", "NewerVersionAvailable", "OldTargetApi")
     }
@@ -97,6 +104,7 @@ android {
 
 
 dependencies {
+    coreLibraryDesugaring(libs.desugar)
     implementation(platform(libs.compose.bom))
     implementation(libs.compose.material3)
     implementation(libs.compose.ui.tooling.preview)

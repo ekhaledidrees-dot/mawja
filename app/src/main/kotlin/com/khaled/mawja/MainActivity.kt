@@ -1,5 +1,7 @@
 package com.khaled.mawja
 
+import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.ModalBottomSheet
 import android.Manifest
 import android.content.ActivityNotFoundException
 import android.content.ComponentName
@@ -35,7 +37,6 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
@@ -43,7 +44,6 @@ import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
-import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.CompositionLocalProvider
@@ -142,7 +142,8 @@ class MainActivity : ComponentActivity() {
             }
             LaunchedEffect(dark) {
                 val bars = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { dark }
-                enableEdgeToEdge(statusBarStyle = bars, navigationBarStyle = bars)
+                // قبل أندرويد 8 أزرار الشريط السفلي بيضاء دائمًا، فتحتاج خلفية داكنة.
+                enableEdgeToEdge(bars, if (Build.VERSION.SDK_INT >= 26) bars else SystemBarStyle.dark(0x801B1B1B.toInt()))
             }
             AppTheme(dark) { App(ready, model, router, wifiCheck, speed, asked) { asked = false } }
         }
@@ -336,7 +337,7 @@ private fun App(state: AppState, model: AppViewModel, router: RouterModel, wifiC
         improve = { model.improve(router) },
         more = { more = true },
         router = { more = false; openRouter() },
-        vpn = { context.open(Intent(Settings.ACTION_VPN_SETTINGS)) },
+        vpn = { context.openVpn() },
         speed = { speeding = true },
         refresh = { controlled(model::refresh) },
         networks = { context.openInternetPanel() },
@@ -373,7 +374,7 @@ private fun App(state: AppState, model: AppViewModel, router: RouterModel, wifiC
                 scope.launch {
                     val text = Updates.read()
                     update = text?.let { Updates.parse(it, BuildConfig.VERSION_CODE) }
-                    if (update != null) context.open(Intent(Intent.ACTION_VIEW, Updates.PAGE.toUri())) else model.say(if (text == null) R.string.v_no_network else R.string.update_none)
+                    if (update != null) context.open(Intent(Intent.ACTION_VIEW, Updates.PAGE.toUri())) else model.say(if (text != null) R.string.update_none else if (Probe(context).online) R.string.update_failed else R.string.v_no_network)
                 }
             },
             onSite = { context.open(Intent(Intent.ACTION_VIEW, "https://mawja.khaledidrees.com/".toUri())) },
@@ -544,7 +545,7 @@ private fun App(state: AppState, model: AppViewModel, router: RouterModel, wifiC
                                 scope.launch { Houses.edit(context) { it.copy(held = it.held - device.mac) } }
                                 router.setBlocked(device, blocked)
                             },
-                            vpn = { context.open(Intent(Settings.ACTION_VPN_SETTINGS)) }, channel = router::setChannel,
+                            vpn = { context.openVpn() }, channel = router::setChannel,
                             fix = router::fix, family = router::setFamily, watch = router::setWatch,
                             set = router::set, undo = router::undo, guide = { hints -> router.guide(hints); page = true }, gate = router::setGate, speed = router::setSpeed,
                             reserve = router::reserve, reboot = router::reboot, forget = { Housekeeper.release(context, router, router::forget) },
@@ -725,6 +726,11 @@ private fun Context.openInternetPanel() {
     if (Build.VERSION.SDK_INT < 29 || !open(Intent(Settings.Panel.ACTION_INTERNET_CONNECTIVITY))) {
         open(Intent(Settings.ACTION_WIRELESS_SETTINGS))
     }
+}
+
+/** بعض الهواتف بلا صفحة VPN مستقلة. */
+private fun Context.openVpn() {
+    listOf(Settings.ACTION_VPN_SETTINGS, Settings.ACTION_WIRELESS_SETTINGS, Settings.ACTION_SETTINGS).any { open(Intent(it)) }
 }
 
 private fun Context.openUsageAccess() {

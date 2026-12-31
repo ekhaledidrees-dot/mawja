@@ -1,8 +1,6 @@
 package com.khaled.mawja
 
 import android.app.Notification
-import android.app.NotificationChannel
-import android.app.NotificationManager
 import android.app.PendingIntent
 import android.app.Service
 import android.content.BroadcastReceiver
@@ -16,6 +14,7 @@ import android.net.NetworkCapabilities
 import android.net.NetworkRequest
 import android.os.IBinder
 import androidx.core.app.ServiceCompat
+import androidx.core.content.ContextCompat
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -97,13 +96,10 @@ class HoldService : Service() {
     }
 
     private fun show(title: String, fix: Boolean) {
-        val notes = getSystemService(NotificationManager::class.java)
-        notes.createNotificationChannel(
-            NotificationChannel(CHANNEL, getString(R.string.hold_channel), NotificationManager.IMPORTANCE_LOW).apply { setShowBadge(false) },
-        )
+        Notes.channel(this, CHANNEL, R.string.hold_channel, quiet = true)
         val open = Intent(this, MainActivity::class.java).putExtra(Hold.FIX, fix).addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
         val stop = PendingIntent.getService(this, 6, Intent(this, HoldService::class.java).setAction(STOP), PendingIntent.FLAG_IMMUTABLE)
-        val note = Notification.Builder(this, CHANNEL)
+        val note = Notes.builder(this, CHANNEL, quiet = true)
             .setSmallIcon(R.drawable.ic_tile)
             .setColor(getColor(R.color.brand))
             .setContentTitle(title)
@@ -130,7 +126,7 @@ class HoldService : Service() {
 
         /** يرفض أندرويد البدء من الخلفية أحيانًا، وعند فتح التطبيق نعيد المحاولة. */
         fun start(context: Context) {
-            runCatching { context.startForegroundService(Intent(context, HoldService::class.java)) }
+            runCatching { ContextCompat.startForegroundService(context, Intent(context, HoldService::class.java)) }
         }
     }
 }

@@ -1,8 +1,9 @@
 package com.khaled.mawja.share
 
+import androidx.core.content.ContextCompat
+import com.khaled.mawja.Notes
 import com.khaled.mawja.Language
 import android.app.Notification
-import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.app.Service
@@ -60,6 +61,11 @@ class ShareService : Service() {
     private var shown: String? = null
 
     private val callback = object : ConnectivityManager.NetworkCallback() {
+        /** قبل أندرويد 8 لا يصل عند التسجيل غير هذا النداء، فنسأل عن العنوان بأنفسنا. */
+        override fun onAvailable(network: Network) {
+            if (Build.VERSION.SDK_INT < 26) connectivity.getLinkProperties(network)?.let { onLinkPropertiesChanged(network, it) }
+        }
+
         override fun onLinkPropertiesChanged(changed: Network, link: LinkProperties) {
             scope.launch {
                 network = changed
@@ -76,9 +82,7 @@ class ShareService : Service() {
 
     override fun onCreate() {
         Share.load(this)
-        notes.createNotificationChannel(
-            NotificationChannel(Share.CHANNEL, getString(R.string.share_channel), NotificationManager.IMPORTANCE_LOW).apply { setShowBadge(false) },
-        )
+        Notes.channel(this, Share.CHANNEL, R.string.share_channel, quiet = true)
         connectivity.registerNetworkCallback(NetworkRequest.Builder().addTransportType(NetworkCapabilities.TRANSPORT_WIFI).build(), callback)
         scope.launch { Share.state.collect { refresh(it) } }
         scope.launch {
@@ -200,8 +204,8 @@ class ShareService : Service() {
         val open = PendingIntent.getActivity(this, ID, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE)
         val stop = PendingIntent.getService(this, ID, intent(this).setAction(STOP), PendingIntent.FLAG_IMMUTABLE)
         // أندرويد 14 فأحدث يسمح بإزاحته، فيعود ما دامت المشاركة تعمل.
-        val again = PendingIntent.getForegroundService(this, ID + 1, intent(this), PendingIntent.FLAG_IMMUTABLE)
-        return Notification.Builder(this, Share.CHANNEL)
+        val again = if (Build.VERSION.SDK_INT >= 26) PendingIntent.getForegroundService(this, ID + 1, intent(this), PendingIntent.FLAG_IMMUTABLE) else null
+        return Notes.builder(this, Share.CHANNEL, quiet = true)
             .setSmallIcon(R.drawable.ic_tile)
             .setColor(getColor(R.color.brand))
             .setContentTitle(state.owner?.let { getString(R.string.share_note, isolate(it)) } ?: getString(R.string.share_note_waiting))
@@ -238,7 +242,7 @@ class ShareService : Service() {
         /** يبدأ الخدمة إن كان صاحب الهاتف قد شغّل المشاركة. */
         fun sync(context: Context) {
             Share.load(context)
-            if (Share.state.value.on) runCatching { context.startForegroundService(intent(context)) }
+            if (Share.state.value.on) runCatching { ContextCompat.startForegroundService(context, intent(context)) }
         }
     }
 }

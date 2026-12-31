@@ -1,5 +1,6 @@
 package com.khaled.mawja
 
+import android.provider.Settings
 import android.Manifest
 import android.annotation.SuppressLint
 import android.content.Context
@@ -53,7 +54,10 @@ class Cellular(private val context: Context) {
     val allowed get() = context.has(Manifest.permission.READ_PHONE_STATE)
 
     /** يكفيه إذن حالة الشبكة، وبعض الشركات تشترط إذن الهاتف. */
-    val dataOn get() = runCatching { telephony.isDataEnabled }.getOrDefault(false)
+    val dataOn get() = runCatching {
+        if (Build.VERSION.SDK_INT >= 26) telephony.isDataEnabled
+        else Settings.Global.getInt(context.contentResolver, "mobile_data", 1) == 1
+    }.getOrDefault(false)
 
     fun sims(): List<Sim> {
         if (!present || !allowed) return emptyList()
@@ -67,7 +71,7 @@ class Cellular(private val context: Context) {
                 val (gen, label) = network(info.subscriptionId, manager)
                 // الاتصال عبر الواي فاي يبدو «في الخدمة» والبرج مفقود، فلا نحسبه شبكة.
                 val inService = gen > 0 ||
-                    (data != TelephonyManager.NETWORK_TYPE_IWLAN && manager.serviceState?.state == ServiceState.STATE_IN_SERVICE)
+                    (data != TelephonyManager.NETWORK_TYPE_IWLAN && registered(manager))
                 Sim(
                     subId = info.subscriptionId,
                     slot = info.simSlotIndex,
@@ -88,6 +92,10 @@ class Cellular(private val context: Context) {
         @Suppress("DEPRECATION")
         telephony.callState != TelephonyManager.CALL_STATE_IDLE
     }.getOrDefault(false)
+
+    private fun registered(manager: TelephonyManager) =
+        if (Build.VERSION.SDK_INT >= 26) manager.serviceState?.state == ServiceState.STATE_IN_SERVICE
+        else !manager.networkOperator.isNullOrEmpty()
 
     private fun network(subId: Int, manager: TelephonyManager): Pair<Int, String> {
         var type = manager.dataNetworkType

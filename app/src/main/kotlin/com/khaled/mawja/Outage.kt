@@ -1,5 +1,6 @@
 package com.khaled.mawja
 
+import android.os.Build
 import android.annotation.SuppressLint
 import android.content.Context
 import android.content.res.Configuration
@@ -138,6 +139,11 @@ object Outages {
     private suspend fun watch() {
         val valid = MutableStateFlow(emptyMap<Network, Boolean>())
         val callback = object : ConnectivityManager.NetworkCallback() {
+            /** قبل أندرويد 8 لا يصل عند التسجيل غير هذا النداء. */
+            override fun onAvailable(network: Network) {
+                if (Build.VERSION.SDK_INT < 26) connectivity.capabilities(network)?.let { onCapabilitiesChanged(network, it) }
+            }
+
             override fun onCapabilitiesChanged(network: Network, networkCapabilities: NetworkCapabilities) {
                 valid.update { it + (network to networkCapabilities.hasCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED)) }
             }

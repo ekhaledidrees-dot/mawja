@@ -1,5 +1,6 @@
 package com.khaled.mawja
 
+import androidx.annotation.RequiresApi
 import android.annotation.SuppressLint
 import android.os.Build
 import android.os.IBinder
@@ -64,6 +65,7 @@ interface Shell {
  * الأوامر ثابتة ومأخوذة من كود أندرويد: TelephonyShellCommand وConnectivityService.
  */
 @SuppressLint("PrivateApi")
+@RequiresApi(30)
 class ShellOps : Shell {
     override fun getAllowed(slot: Int, subId: Int): Long {
         if (Build.VERSION.SDK_INT >= 31) {

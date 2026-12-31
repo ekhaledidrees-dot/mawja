@@ -1,5 +1,9 @@
 package com.khaled.mawja
 
+import androidx.compose.ui.platform.LocalContext
+import android.provider.Settings
+import android.os.Build
+import android.content.Context
 import android.animation.ValueAnimator
 import androidx.annotation.DrawableRes
 import androidx.compose.animation.core.LinearEasing
@@ -52,12 +56,17 @@ val Quality.label: Int
         Quality.Excellent -> R.string.q_excellent
     }
 
+/** إعداد «إزالة الحركات» في الهاتف. */
+private fun animates(context: Context) =
+    if (Build.VERSION.SDK_INT >= 26) ValueAnimator.areAnimatorsEnabled()
+    else Settings.Global.getFloat(context.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) != 0f
+
 /** الموجة: ارتفاعها هو قوة الإشارة نفسها، فتُقرأ الحالة قبل الكلام. */
 @Composable
 fun Wave(quality: Quality, modifier: Modifier = Modifier) {
     val color = quality.color()
     val height by animateFloatAsState(quality.ordinal / 5f, tween(700), label = "height")
-    val moving = quality != Quality.None && ValueAnimator.areAnimatorsEnabled()
+    val moving = quality != Quality.None && animates(LocalContext.current)
     val phase = if (moving) {
         rememberInfiniteTransition(label = "wave").animateFloat(
             0f, (2 * PI).toFloat(), infiniteRepeatable(tween(3_200, easing = LinearEasing), RepeatMode.Restart), label = "phase",

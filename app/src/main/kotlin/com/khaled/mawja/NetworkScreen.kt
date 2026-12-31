@@ -277,7 +277,7 @@ private fun SimSection(sim: Sim, several: Boolean, wanted: NetMode?, outcome: Sw
             }
         }
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            OutlinedButton(onClick = { actions.speed(sim) }, Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.start_speed)) }
+            if (canMeasure(sim, several)) OutlinedButton(onClick = { actions.speed(sim) }, Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.start_speed)) }
             if (several && !sim.usesData) {
                 OutlinedButton(onClick = { actions.dataSim(sim) }, Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.use_for_data)) }
             }

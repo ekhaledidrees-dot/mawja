@@ -4,7 +4,7 @@
 
 - الموقع والتنزيل: https://mawja.khaledidrees.com
 - المعرّف: `com.khaled.mawja`
-- الأدنى: أندرويد 8
+- الأدنى: أندرويد 7 (‏32 و64 بت)
 - التحكم المباشر: أندرويد 11 فأحدث، يُفعّل مرة واحدة من داخل التطبيق
 
 ## البناء
@@ -44,4 +44,4 @@
 
 ---
 
-**Mawja** is an ad-free Android app to control Wi-Fi, 4G/5G, SIMs and your router, in Arabic and English. No ads, no tracking. Android 8+; direct network control needs Android 11+. Site and download: https://mawja.khaledidrees.com/en/
+**Mawja** is an ad-free Android app to control Wi-Fi, 4G/5G, SIMs and your router, in Arabic and English. No ads, no tracking. Android 7+ (32-bit and 64-bit); direct network control needs Android 11+. Site and download: https://mawja.khaledidrees.com/en/

@@ -2,7 +2,6 @@ package com.khaled.mawja
 
 import android.annotation.SuppressLint
 import android.app.Notification
-import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.app.usage.NetworkStatsManager
@@ -202,7 +201,7 @@ object Planner {
         }
         @Suppress("DEPRECATION") val mobile = ConnectivityManager.TYPE_MOBILE
         val added = runCatching {
-            stats.registerUsageCallback(mobile, null, left.coerceAtLeast(SMALLEST), next, Handler(Looper.getMainLooper()))
+            stats.registerUsageCallback(mobile, Subscriber.ofData(app), left.coerceAtLeast(SMALLEST), next, Handler(Looper.getMainLooper()))
         }
         if (added.isSuccess) callback = next
     }
@@ -210,8 +209,8 @@ object Planner {
     fun failed() = post(R.string.plan_failed, null, null)
 
     private fun post(@StringRes title: Int, plan: Plan?, used: Long?, action: Boolean = false) {
-        notes.createNotificationChannel(NotificationChannel(CHANNEL, app.getString(R.string.plan_channel), NotificationManager.IMPORTANCE_DEFAULT))
-        val builder = Notification.Builder(app, CHANNEL)
+        Notes.channel(app, CHANNEL, R.string.plan_channel)
+        val builder = Notes.builder(app, CHANNEL)
             .setSmallIcon(R.drawable.ic_tile)
             .setColor(app.getColor(R.color.brand))
             .setContentTitle(app.getString(title))

@@ -7,6 +7,8 @@
     <base-config cleartextTrafficPermitted="true" tools:ignore="InsecureBaseConfiguration">
         <trust-anchors>
             <certificates src="system" />
+            <!-- أندرويد 7.0 لا يعرف الجذور الحديثة (Let's Encrypt وGoogle). مصدرها حزمة Mozilla. من أندرويد 8 يكفي ما في النظام: xml-v26. -->
+            <certificates src="@raw/roots" />
         </trust-anchors>
     </base-config>
 </network-security-config>

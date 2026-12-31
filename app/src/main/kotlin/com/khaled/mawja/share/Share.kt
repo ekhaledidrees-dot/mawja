@@ -225,7 +225,7 @@ object Share : Host {
 
     private fun visible(): Boolean {
         val notes = app.getSystemService(NotificationManager::class.java)
-        return notes.areNotificationsEnabled() && notes.getNotificationChannel(CHANNEL)?.importance != NotificationManager.IMPORTANCE_NONE
+        return notes.areNotificationsEnabled() && (Build.VERSION.SDK_INT < 26 || notes.getNotificationChannel(CHANNEL)?.importance != NotificationManager.IMPORTANCE_NONE)
     }
 
     const val CHANNEL = "share"

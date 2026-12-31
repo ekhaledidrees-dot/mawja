@@ -1,5 +1,6 @@
 package com.khaled.mawja.router
 
+import androidx.annotation.RequiresApi
 import android.annotation.SuppressLint
 import android.net.ConnectivityManager
 import android.net.Network
@@ -127,18 +128,23 @@ fun RouterPage(
         var typed: Pair<String, String>? = null
         while (step != Step.Inside) {
             if (step == Step.Broken) return@LaunchedEffect
+            // خرجت الصفحة إلى موقع آخر: لا نقرأ منها ولا نكتب فيها كلمة سر.
+            if (!isRouter(page.url, address)) {
+                delay(800)
+                continue
+            }
             val pass = saved()
             // نظرات سريعة، فآخر حرف يُكتب قبل ضغط الدخول بلحظة.
             repeat(4) {
                 delay(200)
-                typed(page.ask(TYPED))?.takeIf { it.second != pass?.password }?.let { typed = it }
+                typed(page.ask(only(address, TYPED)))?.takeIf { it.second != pass?.password }?.let { typed = it }
             }
-            if (login.see(page.ask(LOOK), pass != null, basic[0])) page.ask(enter(pass!!))
+            if (login.see(page.ask(LOOK), pass != null, basic[0])) page.ask(only(address, enter(pass!!)))
             if (step == Step.Entering && login.step == Step.Refused) onRefused()
             if (step != Step.Broken) step = login.step
         }
         typed?.let { onTyped(it.first, it.second) }
-        val url = page.url?.takeIf { it.toUri().host == address } ?: "http://$address/"
+        val url = page.url?.takeIf { isRouter(it, address) } ?: "http://$address/"
         if (hints.isEmpty()) onInside(url, CookieManager.getInstance().getCookie(url), basic[0])
     }
     var turn by remember { mutableIntStateOf(0) }
@@ -188,7 +194,7 @@ fun RouterPage(
                     if (placed != null) Text(stringResource(when (placed) { "ok" -> R.string.guide_save; "locked" -> R.string.guide_locked; else -> R.string.guide_missing }), style = MaterialTheme.typography.bodyLarge)
                     TextButton({
                         if (turn < hints.lastIndex) turn++ else {
-                            val url = view?.url?.takeIf { it.toUri().host == address } ?: "http://$address/"
+                            val url = view?.url?.takeIf { isRouter(it, address) } ?: "http://$address/"
                             onGuided(url, CookieManager.getInstance().getCookie(url), basic[0])
                             onBack()
                         }
@@ -245,6 +251,7 @@ private fun page(context: android.content.Context, address: String, saved: () ->
         }
 
         /** تعطّل محرك الصفحات: بلا هذا الرد يغلق أندرويد التطبيق كله. */
+        @RequiresApi(26)
         override fun onRenderProcessGone(view: WebView, detail: RenderProcessGoneDetail): Boolean {
             Trace.add("page engine gone, crashed ${detail.didCrash()}")
             (view.parent as? ViewGroup)?.removeView(view)
@@ -303,6 +310,15 @@ internal const val TYPED = "(function () { $DOCS var out = ''; docs(document, []
 
 internal fun typed(answer: String): Pair<String, String>? =
     runCatching { org.json.JSONArray(answer).let { it.getString(0) to it.getString(1) } }.getOrNull()?.takeIf { it.second.isNotEmpty() }
+
+/** صفحة الراوتر نفسه، لا موقع يشبه عنوانه. */
+internal fun isRouter(url: String?, address: String): Boolean {
+    val uri = url?.toUri() ?: return false
+    return (uri.scheme == "http" || uri.scheme == "https") && uri.host == address
+}
+
+/** قد تتغير الصفحة بين سؤالنا ووصول الأمر، فيفحص الأمر العنوان بنفسه لحظة تنفيذه. */
+internal fun only(address: String, script: String) = "location.hostname === ${JSONObject.quote(address)} ? (${script.trim().removeSuffix(";")}) : 'away'"
 
 /** يملأ الخانتين ثم يضغط زر الدخول كما يفعل المستخدم. */
 internal fun enter(pass: Pass): String {

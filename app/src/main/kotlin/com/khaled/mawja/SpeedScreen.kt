@@ -1,5 +1,6 @@
 package com.khaled.mawja
 
+import android.os.Build
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Arrangement
@@ -52,10 +53,13 @@ class SpeedActions(
     val pick: (Sim, NetMode) -> Unit = { _, _ -> },
 )
 
+/** قبل أندرويد 11 لا طريق إلى شريحة ليست للإنترنت، فقياسها يقيس الأخرى. */
+fun canMeasure(sim: Sim, several: Boolean) = sim.usesData || !several || Build.VERSION.SDK_INT >= 30
+
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ColumnScope.SpeedScreen(state: SpeedState, net: NetState, actions: SpeedActions) {
-    val lines = net.sims.map { Target.OfSim(it.subId) } + listOfNotNull(Target.Wifi.takeIf { net.onWifi })
+    val lines = net.sims.filter { canMeasure(it, net.sims.size > 1) }.map { Target.OfSim(it.subId) } + listOfNotNull(Target.Wifi.takeIf { net.onWifi })
     val line = state.line?.takeIf { it in lines || state.running } ?: lines.firstOrNull { it is Target.OfSim && net.sims.any { sim -> sim.subId == it.subId && sim.usesData } } ?: lines.firstOrNull() ?: Target.Wifi
     val sim = net.sims.firstOrNull { line == Target.OfSim(it.subId) }
     if (lines.size > 1) {
