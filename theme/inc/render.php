@@ -79,7 +79,7 @@ function mawja_download_box() {
 		array( mawja_t( 'الإصدار', 'Version' ), mawja_release( 'version' ) ),
 		array( mawja_t( 'التاريخ', 'Date' ), mawja_date( mawja_release( 'date' ) ) ),
 		array( mawja_t( 'الحجم', 'Size' ), mawja_t( 'نحو ' . mawja_release( 'size_mb' ) . ' ميغابايت', 'About ' . mawja_release( 'size_mb' ) . ' MB' ) ),
-		array( mawja_t( 'النظام', 'System' ), mawja_t( 'أندرويد 8 فأحدث', 'Android 8 or newer' ) ),
+		array( mawja_t( 'النظام', 'System' ), mawja_t( 'أندرويد 7 فأحدث', 'Android 7 or newer' ) ),
 	);
 	$h = '<div class="getbox"><a class="btn big" href="' . esc_url( home_url( mawja_release( 'apk' ) ) ) . '" download>' . mawja_t( 'تنزيل ملف APK', 'Get the APK file' ) . '</a><dl>';
 	foreach ( $rows as $r ) {

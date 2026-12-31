@@ -142,7 +142,7 @@ function mawja_schema() {
 			'name'                => mawja_t( 'موجة', 'Mawja' ),
 			'alternateName'       => mawja_t( 'Mawja', 'موجة' ),
 			'description'         => $h['description'],
-			'operatingSystem'     => 'Android 8.0+',
+			'operatingSystem'     => 'Android 7.0+',
 			'applicationCategory' => 'UtilitiesApplication',
 			'softwareVersion'     => mawja_release( 'version' ),
 			'datePublished'       => mawja_release( 'date' ),
