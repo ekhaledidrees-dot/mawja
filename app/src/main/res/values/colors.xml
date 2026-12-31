@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- لون العلامة الوحيد: منه تُشتق ألوان الواجهة وخلفية الأيقونة. -->
+    <color name="brand">#2B4ACB</color>
+    <color name="on_brand">#FFFFFF</color>
+</resources>

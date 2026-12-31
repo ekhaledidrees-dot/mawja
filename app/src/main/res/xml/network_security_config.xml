@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config xmlns:tools="http://schemas.android.com/tools">
+    <!--
+        صفحات الراوترات المنزلية بلا تشفير، وأندرويد لا يقبل هنا نطاق عناوين.
+        الكود نفسه يرفض أي عنوان خارج الشبكة المنزلية (Web.isHome)، وكل اتصال بالإنترنت مشفّر.
+    -->
+    <base-config cleartextTrafficPermitted="true" tools:ignore="InsecureBaseConfiguration">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

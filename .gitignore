@@ -1,0 +1,21 @@
+# مخرجات البناء
+.gradle/
+.kotlin/
+build/
+dist/
+captures/
+.cxx/
+
+# إعدادات الجهاز
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# أسرار التوقيع: لا تُرفع أبدًا
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.base64
